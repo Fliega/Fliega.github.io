@@ -211,6 +211,16 @@ svg.fill { fill: currentColor; stroke: none; }
 .empty { text-align: center; padding: 64px 20px 96px; color: var(--muted); }
 .empty-title { font-size: 18px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
 
+.about {
+  display: flex; gap: 20px; align-items: flex-start; margin-bottom: 64px; padding: 28px;
+  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.about h2 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+.about p { margin: 0 0 8px; max-width: 62ch; }
+.about .links { margin: 16px 0 12px; }
+.avatar { width: 72px; height: 72px; flex: none; border-radius: 18px; }
+@media (max-width: 640px) { .about { flex-direction: column; padding: 20px; } }
+
 .footer { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 13.5px; color: var(--muted); }
 .footer p { margin: 0 0 4px; }
 
