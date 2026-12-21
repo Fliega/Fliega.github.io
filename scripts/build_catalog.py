@@ -338,7 +338,7 @@ def load_json(path: Path, default: Any) -> Any:
 
 
 def apply_overrides(entry: dict, override: dict) -> dict:
-    for key in ("title", "category", "summary", "features", "moodle", "release", "tags"):
+    for key in ("title", "category", "summary", "features", "moodle", "release", "tags", "featured"):
         if key in override:
             entry[key] = override[key]
     if entry["category"] not in CATEGORIES:
@@ -408,6 +408,12 @@ def resolve_icon(gh: GitHub | None, owner: str, entry: dict) -> str:
     return write_icon(slug, svg, "svg")
 
 
+def icon_is_tile(icon: str) -> bool:
+    """True when the icon is a generated gradient tile (drawn edge to edge, no padding)."""
+    path = ROOT / icon
+    return path.suffix == ".svg" and path.exists() and b'<linearGradient id="g-' in path.read_bytes()
+
+
 def select_repos(repos: list[dict], overrides: dict) -> list[dict]:
     chosen = []
     for repo in repos:
@@ -439,6 +445,7 @@ def build(owner: str, offline: bool) -> dict:
         for e in current["plugins"]:
             e = apply_overrides(dict(e), overrides.get(e["slug"], {}))
             e["icon"] = resolve_icon(None, owner, e)
+            e["icon_tile"] = icon_is_tile(e["icon"])
             entries.append(e)
     else:
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -450,6 +457,7 @@ def build(owner: str, offline: bool) -> dict:
             e = build_entry(gh, owner, repo)
             e = apply_overrides(e, overrides.get(e["slug"], {}))
             e["icon"] = resolve_icon(gh, owner, e)
+            e["icon_tile"] = icon_is_tile(e["icon"])
             e.pop("_ref", None)
             entries.append(e)
         # Drop icons of repos that are no longer public.

@@ -6,11 +6,13 @@ Source of the static showcase for Fliega's open-source Moodle plugins, served wi
 
 | Path | Purpose |
 | --- | --- |
+| `index.html`, `assets/styles.css`, `assets/app.js` | The site: plain HTML, CSS and ES modules, no build step. |
 | `data/plugins.json` | Generated catalog: one entry per public plugin repository. |
-| `data/overrides.json` | Hand-maintained corrections (title, category, summary, features, include/exclude). |
+| `data/overrides.json` | Hand-maintained corrections (title, category, summary, features, featured, include/exclude). |
 | `assets/icons/` | Plugin icons, copied from each repository's `pix/icon.svg` or `pix/icon.png`, or generated. |
 | `scripts/build_catalog.py` | Rebuilds the catalog and icons from the GitHub API. |
-| `tests/` | Unit tests for the catalog builder. |
+| `tests/` | Unit tests for the catalog builder, static checks for the page, and tests for the front-end helpers. |
+| `.github/workflows/sync-catalog.yml` | Rebuilds the catalog daily, on demand, and when a plugin is published. |
 
 ## Rebuilding the catalog
 
@@ -34,8 +36,36 @@ To preview an overrides change without touching the network:
 python3 scripts/build_catalog.py --offline
 ```
 
+Set `"featured": true` on a plugin to rank it first under the Featured sort.
+
+## Automatic sync
+
+`sync-catalog.yml` runs every day, from the Actions tab, and on a `plugin-published` dispatch, which
+a plugin's release process can send right after the repository goes public:
+
+```bash
+gh api repos/Fliega/Fliega.github.io/dispatches -f event_type=plugin-published
+```
+
+The workflow commits only when the catalog or an icon actually changed.
+
+## Local preview
+
+The page loads `data/plugins.json` with `fetch`, so open it through a web server rather than as a file:
+
+```bash
+python3 -m http.server 8000
+```
+
+Filters live in the query string (`?category=security&q=examguard&sort=updated`) and an open plugin in
+the hash (`#plugin=moodle-qtype_timeline`), so any view can be linked.
+
 ## Tests
 
 ```bash
 python3 -m unittest discover -s tests
+```
+
+```bash
+node --test tests/*.test.mjs
 ```

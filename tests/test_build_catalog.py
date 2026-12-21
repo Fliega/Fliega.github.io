@@ -187,6 +187,15 @@ class DataFilesTest(unittest.TestCase):
             if "category" in ov:
                 self.assertIn(ov["category"], bc.CATEGORIES, slug)
 
+    def test_icon_tile_flag_matches_icon_file(self):
+        catalog = json.loads((ROOT / "data" / "plugins.json").read_text(encoding="utf-8"))
+        for p in catalog["plugins"]:
+            self.assertEqual(p.get("icon_tile"), bc.icon_is_tile(p["icon"]), p["slug"])
+
+    def test_featured_override_is_applied(self):
+        entry = {"slug": "s", "title": "A", "category": bc.CATEGORIES[0]}
+        self.assertTrue(bc.apply_overrides(dict(entry), {"featured": True})["featured"])
+
     def test_icons_are_safe(self):
         for icon in (ROOT / "assets" / "icons").glob("*.svg"):
             self.assertTrue(bc.is_safe_svg(icon.read_bytes()), icon.name)

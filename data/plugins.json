@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-21T22:28:26Z",
+  "generated": "2026-12-21T22:32:44Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -29,7 +29,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_algebrapro/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-qtype_algebrapro.svg"
+      "icon": "assets/icons/moodle-qtype_algebrapro.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_annotate",
@@ -51,7 +52,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_annotate/releases",
       "topics": [],
       "updated": "2026-12-21",
-      "icon": "assets/icons/moodle-qtype_annotate.svg"
+      "icon": "assets/icons/moodle-qtype_annotate.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_confidence",
@@ -67,7 +69,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_confidence/releases",
       "topics": [],
       "updated": "2026-12-21",
-      "icon": "assets/icons/moodle-qtype_confidence.svg"
+      "icon": "assets/icons/moodle-qtype_confidence.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_graphplot",
@@ -89,7 +92,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_graphplot/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-qtype_graphplot.svg"
+      "icon": "assets/icons/moodle-qtype_graphplot.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_mediatag",
@@ -111,7 +115,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_mediatag/releases",
       "topics": [],
       "updated": "2026-12-21",
-      "icon": "assets/icons/moodle-qtype_mediatag.svg"
+      "icon": "assets/icons/moodle-qtype_mediatag.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_multistage",
@@ -133,7 +138,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_multistage/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-qtype_multistage.svg"
+      "icon": "assets/icons/moodle-qtype_multistage.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_sketch",
@@ -155,7 +161,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_sketch/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-qtype_sketch.svg"
+      "icon": "assets/icons/moodle-qtype_sketch.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_sandbox",
@@ -177,7 +184,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_sandbox/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-qtype_sandbox.svg"
+      "icon": "assets/icons/moodle-qtype_sandbox.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-qtype_timeline",
@@ -199,7 +207,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qtype_timeline/releases",
       "topics": [],
       "updated": "2026-12-21",
-      "icon": "assets/icons/moodle-qtype_timeline.svg"
+      "icon": "assets/icons/moodle-qtype_timeline.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-local_examheartbeat",
@@ -221,7 +230,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_examheartbeat/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-local_examheartbeat.svg"
+      "icon": "assets/icons/moodle-local_examheartbeat.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-quiz_examheartbeat",
@@ -237,7 +247,8 @@
       "releases_url": "https://github.com/Fliega/moodle-quiz_examheartbeat/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-quiz_examheartbeat.svg"
+      "icon": "assets/icons/moodle-quiz_examheartbeat.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-local_quiztimersync",
@@ -253,7 +264,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_quiztimersync/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-local_quiztimersync.svg"
+      "icon": "assets/icons/moodle-local_quiztimersync.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-quizaccess_shield",
@@ -275,7 +287,8 @@
       "releases_url": "https://github.com/Fliega/moodle-quizaccess_shield/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-quizaccess_shield.svg"
+      "icon": "assets/icons/moodle-quizaccess_shield.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-local_aibridge",
@@ -297,7 +310,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_aibridge/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-local_aibridge.svg"
+      "icon": "assets/icons/moodle-local_aibridge.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-local_annotator",
@@ -319,7 +333,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_annotator/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-local_annotator.svg"
+      "icon": "assets/icons/moodle-local_annotator.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-mod_collabwhiteboard",
@@ -341,7 +356,8 @@
       "releases_url": "https://github.com/Fliega/moodle-mod_collabwhiteboard/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-mod_collabwhiteboard.svg"
+      "icon": "assets/icons/moodle-mod_collabwhiteboard.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-local_oercourses",
@@ -363,7 +379,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_oercourses/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-local_oercourses.svg"
+      "icon": "assets/icons/moodle-local_oercourses.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-assignfeedback_quickclip",
@@ -385,7 +402,8 @@
       "releases_url": "https://github.com/Fliega/moodle-assignfeedback_quickclip/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-assignfeedback_quickclip.svg"
+      "icon": "assets/icons/moodle-assignfeedback_quickclip.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-local_readassist",
@@ -407,7 +425,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_readassist/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-local_readassist.svg"
+      "icon": "assets/icons/moodle-local_readassist.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-local_studenthub",
@@ -429,7 +448,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_studenthub/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-local_studenthub.svg"
+      "icon": "assets/icons/moodle-local_studenthub.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-format_pathway",
@@ -451,7 +471,8 @@
       "releases_url": "https://github.com/Fliega/moodle-format_pathway/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-format_pathway.svg"
+      "icon": "assets/icons/moodle-format_pathway.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-format_skilltree",
@@ -467,7 +488,8 @@
       "releases_url": "https://github.com/Fliega/moodle-format_skilltree/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-format_skilltree.svg"
+      "icon": "assets/icons/moodle-format_skilltree.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-block_spacedeck",
@@ -489,7 +511,8 @@
       "releases_url": "https://github.com/Fliega/moodle-block_spacedeck/releases",
       "topics": [],
       "updated": "2026-12-20",
-      "icon": "assets/icons/moodle-block_spacedeck.svg"
+      "icon": "assets/icons/moodle-block_spacedeck.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-qbank_academictoolkit",
@@ -511,7 +534,8 @@
       "releases_url": "https://github.com/Fliega/moodle-qbank_academictoolkit/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-qbank_academictoolkit.svg"
+      "icon": "assets/icons/moodle-qbank_academictoolkit.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-tool_configkeeper",
@@ -527,7 +551,8 @@
       "releases_url": "https://github.com/Fliega/moodle-tool_configkeeper/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-tool_configkeeper.svg"
+      "icon": "assets/icons/moodle-tool_configkeeper.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-local_confluencebridge",
@@ -543,7 +568,8 @@
       "releases_url": "https://github.com/Fliega/moodle-local_confluencebridge/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-local_confluencebridge.svg"
+      "icon": "assets/icons/moodle-local_confluencebridge.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-tool_turbo",
@@ -565,7 +591,8 @@
       "releases_url": "https://github.com/Fliega/moodle-tool_turbo/releases",
       "topics": [],
       "updated": "2026-12-16",
-      "icon": "assets/icons/moodle-tool_turbo.svg"
+      "icon": "assets/icons/moodle-tool_turbo.svg",
+      "icon_tile": true
     }
   ]
 }

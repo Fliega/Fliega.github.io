@@ -1,5 +1,5 @@
 {
-  "_comment": "Manual corrections applied on top of the generated catalog. Keys are repository names. Supported fields: title, category, summary, features, moodle, release, tags, include, exclude.",
+  "_comment": "Manual corrections applied on top of the generated catalog. Keys are repository names. Supported fields: title, category, summary, features, moodle, release, tags, featured (ranked first under the Featured sort), include, exclude.",
   "plugins": {
     "moodle-local_examheartbeat": {
       "title": "Exam Heartbeat",

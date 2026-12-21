@@ -1,0 +1,47 @@
+name: Sync catalog
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  # Sent by a plugin's publish step: gh api repos/Fliega/Fliega.github.io/dispatches -f event_type=plugin-published
+  repository_dispatch:
+    types: [plugin-published]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild catalog
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_catalog.py
+
+      - name: Test
+        run: python3 -m unittest discover -s tests
+
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain -- data assets/icons)" ]; then
+            echo "Catalog unchanged."
+            exit 0
+          fi
+          git config user.name "Fliega"
+          git config user.email "369595715+Fliega@users.noreply.github.com"
+          git add data assets/icons
+          git commit -m "Sync plugin catalog"
+          git push

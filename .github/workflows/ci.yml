@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Catalog and site tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Front-end tests
+        run: node --test tests/*.test.mjs
+
+      - name: Rebuild catalog offline
+        run: |
+          python3 scripts/build_catalog.py --offline
+          git diff --exit-code -- data
+
+  ci-result:
+    if: always()
+    needs: [test]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check results
+        run: test "${{ needs.test.result }}" = "success"
