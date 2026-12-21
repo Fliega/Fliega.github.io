@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- qtype_timeline icon. @copyright 2026 Fliega {@link https://github.com/Fliega} @license GPL v3 or later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f6cbf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" preserveAspectRatio="xMinYMid meet">
+  <line x1="2" y1="19" x2="22" y2="19"/>
+  <line x1="5" y1="17" x2="5" y2="21"/>
+  <line x1="12" y1="17" x2="12" y2="21"/>
+  <line x1="19" y1="17" x2="19" y2="21"/>
+  <rect x="2.5" y="3" width="7" height="5" rx="1"/>
+  <rect x="14.5" y="9" width="7" height="5" rx="1"/>
+  <path d="M9.5 5.5 C 13 5.5, 12 11.5, 14.5 11.5"/>
+  <line x1="6" y1="8" x2="5" y2="19"/>
+  <line x1="18" y1="14" x2="19" y2="19"/>
+</svg>

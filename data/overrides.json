@@ -1,0 +1,32 @@
+{
+  "_comment": "Manual corrections applied on top of the generated catalog. Keys are repository names. Supported fields: title, category, summary, features, moodle, release, tags, include, exclude.",
+  "plugins": {
+    "moodle-local_examheartbeat": {
+      "title": "Exam Heartbeat",
+      "category": "Exam Security & Proctoring",
+      "summary": "Mission control for Moodle exams: watch every learner live, catch problems before they become complaints and hand over a finished report when the room empties."
+    },
+    "moodle-quiz_examheartbeat": {
+      "title": "Exam Heartbeat report",
+      "category": "Exam Security & Proctoring",
+      "summary": "Quiz report companion to Exam Heartbeat: opens the live exam dashboard straight from each quiz's Results menu."
+    },
+    "moodle-local_quiztimersync": {
+      "category": "Exam Security & Proctoring",
+      "summary": "Pushes user and group time extensions to the quiz timer of students mid-attempt, without a page reload."
+    },
+    "moodle-local_confluencebridge": {
+      "category": "Admin & Dev Utilities",
+      "summary": "Connects Moodle to one or more Confluence Cloud sites and keeps course content in step with the pages it is built from."
+    },
+    "moodle-tool_configkeeper": {
+      "summary": "Remembers which settings belong to a system, so a Moodle site can move between environments without carrying the wrong configuration along."
+    },
+    "moodle-mod_collabwhiteboard": {
+      "title": "Collaborative whiteboard"
+    },
+    "moodle-local_aibridge": {
+      "title": "AIBridge"
+    }
+  }
+}
