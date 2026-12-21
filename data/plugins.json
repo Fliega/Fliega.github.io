@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-21T22:32:44Z",
+  "generated": "2026-12-21T22:47:39Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -77,21 +77,21 @@
       "component": "qtype_graphplot",
       "title": "Graph plot",
       "category": "Assessment & Question Types",
-      "summary": "Interactive graph questions with server-side grading: students plot points and vectors, reshape or sketch curves, shape bar charts or shade regions, and Moodle…",
+      "summary": "Interactive graph questions graded on the server: students plot points, vectors, segments and rays, reshape or sketch curves, build bar charts, box plots and pie charts, or shade regions.",
       "features": [
-        "Five interaction modes: points and vectors, curve manipulation with parameter sliders, freehand sketch, bars and",
+        "Five interaction modes: points, vectors, segments and rays (any mix of tools per question), curve manipulation",
         "Five grading methods:",
         "Answer key in plain text with weights and a feedback callout per element",
         "Random variables per variant ({a} and {=2*a} in the question text, bare names in definitions)",
         "Reference layers: fixed functions, vertical asymptotes and data points"
       ],
-      "release": "v0.1.0",
-      "maturity": "alpha",
+      "release": "v0.5.0-beta",
+      "maturity": "beta",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_graphplot",
       "releases_url": "https://github.com/Fliega/moodle-qtype_graphplot/releases",
       "topics": [],
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "icon": "assets/icons/moodle-qtype_graphplot.svg",
       "icon_tile": false
     },

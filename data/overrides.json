@@ -27,6 +27,11 @@
     },
     "moodle-local_aibridge": {
       "title": "AIBridge"
+    },
+    "moodle-qtype_graphplot": {
+      "title": "Graph plot",
+      "category": "Assessment & Question Types",
+      "summary": "Interactive graph questions graded on the server: students plot points, vectors, segments and rays, reshape or sketch curves, build bar charts, box plots and pie charts, or shade regions."
     }
   }
 }
