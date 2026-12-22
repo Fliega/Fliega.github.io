@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-22T18:58:29Z",
+  "generated": "2026-12-22T23:03:38Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -76,6 +76,29 @@
       "topics": [],
       "updated": "2026-12-22",
       "icon": "assets/icons/moodle-qtype_unibio.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-qtype_unichem",
+      "component": "qtype_unichem",
+      "title": "Chemistry",
+      "category": "Assessment & Question Types",
+      "summary": "University chemistry in quizzes: students draw structures and mechanisms, assign spectra, read titration curves, build complexes and calculate with units, graded on the server with partial credit.",
+      "features": [
+        "Structures, mechanisms and syntheses, drawn with the mouse, a finger or the keyboard",
+        "Spectra, titration curves, complexes, energy profiles, rate laws and phase diagrams",
+        "45 templates and a visual editor with a preview",
+        "Random variants with calculated values",
+        "Review that marks what differs from the right answer"
+      ],
+      "release": "v1.0.1",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-qtype_unichem",
+      "releases_url": "https://github.com/Fliega/moodle-qtype_unichem/releases",
+      "topics": [],
+      "updated": "2026-12-22",
+      "icon": "assets/icons/moodle-qtype_unichem.svg",
       "icon_tile": false
     },
     {

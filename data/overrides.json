@@ -73,6 +73,18 @@
         "Templates for many courses, with results compared across them",
         "Export as an Excel workbook, CSV or PDF summary"
       ]
+    },
+    "moodle-qtype_unichem": {
+      "title": "Chemistry",
+      "category": "Assessment & Question Types",
+      "summary": "University chemistry in quizzes: students draw structures and mechanisms, assign spectra, read titration curves, build complexes and calculate with units, graded on the server with partial credit.",
+      "features": [
+        "Structures, mechanisms and syntheses, drawn with the mouse, a finger or the keyboard",
+        "Spectra, titration curves, complexes, energy profiles, rate laws and phase diagrams",
+        "45 templates and a visual editor with a preview",
+        "Random variants with calculated values",
+        "Review that marks what differs from the right answer"
+      ]
     }
   }
 }
