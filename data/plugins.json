@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-22T16:12:01Z",
+  "generated": "2026-12-22T18:58:29Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -335,6 +335,29 @@
       "updated": "2026-12-16",
       "icon": "assets/icons/moodle-quizaccess_shield.svg",
       "icon_tile": true
+    },
+    {
+      "slug": "moodle-mod_academicsurvey",
+      "component": "mod_academicsurvey",
+      "title": "Academic Survey",
+      "category": "AI & Study Tools",
+      "summary": "Surveys inside a Moodle course: course evaluations, feedback and research, with conditions, anonymous responses, reports that hide small groups, and exports.",
+      "features": [
+        "Twelve question types with conditions, calculated fields and random order",
+        "Store names, a pseudonym or neither, locked once somebody has started to answer",
+        "Drafts, published versions and a test mode",
+        "Templates for many courses, with results compared across them",
+        "Export as an Excel workbook, CSV or PDF summary"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_academicsurvey",
+      "releases_url": "https://github.com/Fliega/moodle-mod_academicsurvey/releases",
+      "topics": [],
+      "updated": "2026-12-22",
+      "icon": "assets/icons/moodle-mod_academicsurvey.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-local_aibridge",

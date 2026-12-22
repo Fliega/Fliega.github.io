@@ -61,6 +61,18 @@
         "Visual editor with a live student view",
         "Works with the keyboard and makes no calls to other sites"
       ]
+    },
+    "moodle-mod_academicsurvey": {
+      "title": "Academic Survey",
+      "category": "AI & Study Tools",
+      "summary": "Surveys inside a Moodle course: course evaluations, feedback and research, with conditions, anonymous responses, reports that hide small groups, and exports.",
+      "features": [
+        "Twelve question types with conditions, calculated fields and random order",
+        "Store names, a pseudonym or neither, locked once somebody has started to answer",
+        "Drafts, published versions and a test mode",
+        "Templates for many courses, with results compared across them",
+        "Export as an Excel workbook, CSV or PDF summary"
+      ]
     }
   }
 }
