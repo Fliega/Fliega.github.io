@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-22T07:36:16Z",
+  "generated": "2026-12-22T16:12:01Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -53,6 +53,29 @@
       "topics": [],
       "updated": "2026-12-22",
       "icon": "assets/icons/moodle-qtype_annotate.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-qtype_unibio",
+      "component": "qtype_unibio",
+      "title": "Biology",
+      "category": "Assessment & Question Types",
+      "summary": "Biology tasks students work on instead of ticking boxes: genes, plasmid maps, labelled images, pathways, trees, gels, enzyme kinetics and clinical cases, graded on the server with partial credit.",
+      "features": [
+        "Eight task types, from transcription and translation to clinical cases",
+        "51 templates to start from, 31 of them with a drawing",
+        "Partial credit, with errors carried forward in sequence tasks",
+        "Visual editor with a live student view",
+        "Works with the keyboard and makes no calls to other sites"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-qtype_unibio",
+      "releases_url": "https://github.com/Fliega/moodle-qtype_unibio/releases",
+      "topics": [],
+      "updated": "2026-12-22",
+      "icon": "assets/icons/moodle-qtype_unibio.svg",
       "icon_tile": false
     },
     {

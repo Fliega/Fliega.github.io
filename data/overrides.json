@@ -49,6 +49,18 @@
         "SQL editor with name completion, line numbers, sortable results and query plans",
         "Structural rules, random variables and three grading strategies"
       ]
+    },
+    "moodle-qtype_unibio": {
+      "title": "Biology",
+      "category": "Assessment & Question Types",
+      "summary": "Biology tasks students work on instead of ticking boxes: genes, plasmid maps, labelled images, pathways, trees, gels, enzyme kinetics and clinical cases, graded on the server with partial credit.",
+      "features": [
+        "Eight task types, from transcription and translation to clinical cases",
+        "51 templates to start from, 31 of them with a drawing",
+        "Partial credit, with errors carried forward in sequence tasks",
+        "Visual editor with a live student view",
+        "Works with the keyboard and makes no calls to other sites"
+      ]
     }
   }
 }
