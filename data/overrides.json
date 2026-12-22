@@ -85,6 +85,28 @@
         "Random variants with calculated values",
         "Review that marks what differs from the right answer"
       ]
+    },
+    "moodle-tool_certledger": {
+      "title": "CertLedger",
+      "category": "Admin & Dev Utilities",
+      "summary": "Issues credentials into a ledger that shows when a record was changed, and lets anyone check them with a code, a QR code or the PDF file. Needs no other services.",
+      "features": [
+        "Issue by hand, on course completion, from CSV or by web service, with approval in stages",
+        "PDF files designed in the browser, optionally signed and time stamped",
+        "Open Badges 3.0, SD-JWT, Apple Wallet, Google Wallet and OpenID4VCI",
+        "Expiry messages, grace period, renewal and revocation",
+        "Alerts and a binder that auditors can check without the site"
+      ]
+    },
+    "moodle-mod_certledger": {
+      "title": "Credential activity",
+      "category": "Admin & Dev Utilities",
+      "summary": "Shows learners their CertLedger credential inside a course and lets other activities depend on it.",
+      "features": [
+        "Validity, PDF file, public check and renewal for the learner",
+        "List of learners with a valid credential for teachers",
+        "Activity completion while the credential is valid"
+      ]
     }
   }
 }

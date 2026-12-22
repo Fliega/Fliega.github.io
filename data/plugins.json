@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-22T23:03:38Z",
+  "generated": "2026-12-22T23:13:18Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -630,6 +630,29 @@
       "icon_tile": true
     },
     {
+      "slug": "moodle-tool_certledger",
+      "component": "tool_certledger",
+      "title": "CertLedger",
+      "category": "Admin & Dev Utilities",
+      "summary": "Issues credentials into a ledger that shows when a record was changed, and lets anyone check them with a code, a QR code or the PDF file. Needs no other services.",
+      "features": [
+        "Issue by hand, on course completion, from CSV or by web service, with approval in stages",
+        "PDF files designed in the browser, optionally signed and time stamped",
+        "Open Badges 3.0, SD-JWT, Apple Wallet, Google Wallet and OpenID4VCI",
+        "Expiry messages, grace period, renewal and revocation",
+        "Alerts and a binder that auditors can check without the site"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-tool_certledger",
+      "releases_url": "https://github.com/Fliega/moodle-tool_certledger/releases",
+      "topics": [],
+      "updated": "2026-12-22",
+      "icon": "assets/icons/moodle-tool_certledger.svg",
+      "icon_tile": false
+    },
+    {
       "slug": "moodle-tool_configkeeper",
       "component": "tool_configkeeper",
       "title": "Config Keeper",
@@ -661,6 +684,27 @@
       "topics": [],
       "updated": "2026-12-16",
       "icon": "assets/icons/moodle-local_confluencebridge.svg",
+      "icon_tile": true
+    },
+    {
+      "slug": "moodle-mod_certledger",
+      "component": "mod_certledger",
+      "title": "Credential activity",
+      "category": "Admin & Dev Utilities",
+      "summary": "Shows learners their CertLedger credential inside a course and lets other activities depend on it.",
+      "features": [
+        "Validity, PDF file, public check and renewal for the learner",
+        "List of learners with a valid credential for teachers",
+        "Activity completion while the credential is valid"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_certledger",
+      "releases_url": "https://github.com/Fliega/moodle-mod_certledger/releases",
+      "topics": [],
+      "updated": "2026-12-22",
+      "icon": "assets/icons/moodle-mod_certledger.svg",
       "icon_tile": true
     },
     {
