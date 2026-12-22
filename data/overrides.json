@@ -37,6 +37,18 @@
       "title": "Scenario",
       "category": "Assessment & Question Types",
       "summary": "Branching case simulations in quizzes: every decision reveals new evidence, costs time or money and has consequences. Graded on the server, with a full debrief on review."
+    },
+    "moodle-qtype_sandbox": {
+      "title": "SQL and terminal sandbox",
+      "category": "Assessment & Question Types",
+      "summary": "Hands-on SQL and Linux command line questions that run in the browser and are graded on the server against hidden datasets.",
+      "features": [
+        "Four modes: SQL queries, SQL data changes, terminal investigation and terminal repair",
+        "SQLite and a POSIX shell emulator in the browser, offline and Safe Exam Browser ready",
+        "Server-side grading on visible and hidden edge-case datasets",
+        "SQL editor with name completion, line numbers, sortable results and query plans",
+        "Structural rules, random variables and three grading strategies"
+      ]
     }
   }
 }

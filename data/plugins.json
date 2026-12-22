@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-22T07:09:45Z",
+  "generated": "2026-12-22T07:36:16Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -192,21 +192,21 @@
       "component": "qtype_sandbox",
       "title": "SQL and terminal sandbox",
       "category": "Assessment & Question Types",
-      "summary": "Moodle question type: browser-native SQL and Linux terminal sandbox with server-side grading",
+      "summary": "Hands-on SQL and Linux command line questions that run in the browser and are graded on the server against hidden datasets.",
       "features": [
-        "Four modes. Write an SQL query graded on its result table; change data or schema with SQL graded on the final",
-        "Runs in the browser. SQLite (sql.js, bundled with the plugin) and a virtual filesystem with a POSIX shell",
-        "Graded on the server, never in the browser. SQL runs in an in-memory SQLite database (optionally in a separate",
-        "Hidden datasets. Up to five extra datasets (empty tables, NULLs, ties, missing files) make hardcoded answers fail",
-        "Structural rules. Require or forbid constructs such as JOIN, window functions, SELECT * or rm -rf, each with"
+        "Four modes: SQL queries, SQL data changes, terminal investigation and terminal repair",
+        "SQLite and a POSIX shell emulator in the browser, offline and Safe Exam Browser ready",
+        "Server-side grading on visible and hidden edge-case datasets",
+        "SQL editor with name completion, line numbers, sortable results and query plans",
+        "Structural rules, random variables and three grading strategies"
       ],
-      "release": "v0.1.0",
-      "maturity": "alpha",
+      "release": "v1.0.0-beta2",
+      "maturity": "beta",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_sandbox",
       "releases_url": "https://github.com/Fliega/moodle-qtype_sandbox/releases",
       "topics": [],
-      "updated": "2026-12-20",
+      "updated": "2026-12-22",
       "icon": "assets/icons/moodle-qtype_sandbox.svg",
       "icon_tile": false
     },
@@ -219,17 +219,17 @@
       "features": [
         "Visual answer key. Drag cards to their target, drag the handles to widen the tolerance, draw the expected arrows. The same values can be typed into the form",
         "Fair grading. Full credit inside the tolerance, falling credit outside it, optional credit for the right order, reduced credit for the wrong lane. Arrows are graded by precision and recall, with optional credit for a wrong label or an indirect link",
-        "Distractor cards. Plausible cards that should stay in the bank, with a penalty you choose",
-        "Rich cards. Images, audio and formulas in card content",
-        "Readable when crowded. Cards that are close together stack above their pins. Zoom, pan and an overview strip help with dense timelines"
+        "Times of day. A date and time axis measures exact minutes, from a single day (08:00 to 18:00) to several weeks, with intervals such as 15 min, 2 h or 1 d",
+        "Periods. A card with an end stands for a shift, a reign or an incubation period. Students drag both ends, or use the keyboard, and each end has its own tolerance",
+        "Distractor cards. Plausible cards that should stay in the bank, with a penalty you choose"
       ],
-      "release": "v1.0.0",
+      "release": "v2.0.0",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_timeline",
       "releases_url": "https://github.com/Fliega/moodle-qtype_timeline/releases",
       "topics": [],
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "icon": "assets/icons/moodle-qtype_timeline.svg",
       "icon_tile": false
     },
