@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-22T01:11:59Z",
+  "generated": "2026-12-22T07:09:45Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -139,6 +139,29 @@
       "topics": [],
       "updated": "2026-12-16",
       "icon": "assets/icons/moodle-qtype_multistage.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-qtype_scenario",
+      "component": "qtype_scenario",
+      "title": "Scenario",
+      "category": "Assessment & Question Types",
+      "summary": "Branching case simulations in quizzes: every decision reveals new evidence, costs time or money and has consequences. Graded on the server, with a full debrief on review.",
+      "features": [
+        "Four simulation modes: investigation (hub and spoke), sequential decision tree, limited resources, and dialogue",
+        "No spoilers: the browser only receives the states a student has reached. Media files of other states stay locked",
+        "Step by step play: the current state with the feedback on the last action, action cards, a box for typed answers",
+        "Going back: not allowed, allowed with a penalty, or free for practice",
+        "Case profiles: each attempt can get its own values, such as symptoms or error codes, in the same scenario"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-qtype_scenario",
+      "releases_url": "https://github.com/Fliega/moodle-qtype_scenario/releases",
+      "topics": [],
+      "updated": "2026-12-22",
+      "icon": "assets/icons/moodle-qtype_scenario.svg",
       "icon_tile": false
     },
     {

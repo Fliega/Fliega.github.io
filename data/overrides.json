@@ -32,6 +32,11 @@
       "title": "Graph plot",
       "category": "Assessment & Question Types",
       "summary": "Interactive graph questions graded on the server: students plot points, vectors, segments and rays, reshape or sketch curves, build bar charts, box plots and pie charts, or shade regions."
+    },
+    "moodle-qtype_scenario": {
+      "title": "Scenario",
+      "category": "Assessment & Question Types",
+      "summary": "Branching case simulations in quizzes: every decision reveals new evidence, costs time or money and has consequences. Graded on the server, with a full debrief on review."
     }
   }
 }
