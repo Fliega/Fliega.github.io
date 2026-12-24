@@ -107,6 +107,18 @@
         "List of learners with a valid credential for teachers",
         "Activity completion while the credential is valid"
       ]
+    },
+    "moodle-qtype_studylab": {
+      "title": "Design a study",
+      "category": "Assessment & Question Types",
+      "summary": "Students plan a study, run it and draw a conclusion. The data are simulated to fit exactly their plan, so a poor plan misleads, as in real life. Graded on the server.",
+      "features": [
+        "One plain choice per screen: who gets what, who knows, how many take part",
+        "Data drawn from a hidden model for each student's own plan",
+        "Marks for the plan and for a conclusion that fits the data",
+        "20 templates from medicine to engineering, ready to use",
+        "Review with the real effect and the study repeated many times"
+      ]
     }
   }
 }

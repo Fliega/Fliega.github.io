@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-24T04:59:34Z",
+  "generated": "2026-12-24T14:12:17Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -173,6 +173,39 @@
       ],
       "updated": "2026-12-23",
       "icon": "assets/icons/moodle-qtype_confidence.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-qtype_studylab",
+      "component": "qtype_studylab",
+      "title": "Design a study",
+      "category": "Assessment & Question Types",
+      "summary": "Students plan a study, run it and draw a conclusion. The data are simulated to fit exactly their plan, so a poor plan misleads, as in real life. Graded on the server.",
+      "features": [
+        "One plain choice per screen: who gets what, who knows, how many take part",
+        "Data drawn from a hidden model for each student's own plan",
+        "Marks for the plan and for a conclusion that fits the data",
+        "20 templates from medicine to engineering, ready to use",
+        "Review with the real effect and the study repeated many times"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-qtype_studylab",
+      "releases_url": "https://github.com/Fliega/moodle-qtype_studylab/releases",
+      "topics": [
+        "e-assessment",
+        "moodle",
+        "moodle-plugin",
+        "moodle-qtype",
+        "quiz",
+        "research-methods",
+        "simulation",
+        "statistics",
+        "study-design"
+      ],
+      "updated": "2026-12-24",
+      "icon": "assets/icons/moodle-qtype_studylab.svg",
       "icon_tile": false
     },
     {
