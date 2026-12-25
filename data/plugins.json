@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-25T10:59:14Z",
+  "generated": "2026-12-25T12:18:13Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -453,7 +453,7 @@
         "Device information: Safe Exam Browser, own or exam room device, platform, battery, connection, browser freezes, restarts",
         "Operations center with all exams that are running, start within 24 hours or finished recently"
       ],
-      "release": "v1.4.2",
+      "release": "v1.4.3",
       "maturity": "beta",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_examheartbeat",
@@ -469,7 +469,7 @@
         "quiz",
         "safe-exam-browser"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "icon": "assets/icons/moodle-local_examheartbeat.svg",
       "icon_tile": true
     },
@@ -613,7 +613,7 @@
         "Request routing: rate limit, replacement of personal data, cache, a fast and a large model, and a fallback backend",
         "Cache: identical and nearly identical prompts are answered without another model call. Personal drafts are not cached"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_aibridge",
@@ -630,7 +630,7 @@
         "self-hosted",
         "xapi"
       ],
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "icon": "assets/icons/moodle-local_aibridge.svg",
       "icon_tile": true
     },
@@ -922,7 +922,7 @@
         "progress-tracking",
         "spaced-repetition"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "icon": "assets/icons/moodle-format_pathway.svg",
       "icon_tile": true
     },
