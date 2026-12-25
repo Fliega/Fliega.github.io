@@ -1,5 +1,12 @@
 {
-  "_comment": "Manual corrections applied on top of the generated catalog. Keys are repository names. Supported fields: title, category, summary, features, moodle, release, tags, featured (ranked first under the Featured sort), include, exclude.",
+  "_comment": "Manual corrections applied on top of the generated catalog. Keys are repository names. Supported fields: title, category, summary, features, moodle, release, tags, featured (ranked first under the Featured sort), include, exclude. Suites are repositories with several plugins, each in a folder of its own.",
+  "suites": {
+    "MMSS": [
+      "courseforge",
+      "gradeflow",
+      "pulseboard"
+    ]
+  },
   "plugins": {
     "moodle-local_examheartbeat": {
       "title": "Exam Heartbeat",
@@ -147,6 +154,39 @@
       "title": "Study notebook",
       "category": "AI & Study Tools",
       "summary": "A private notebook next to every page of a course: learners quote, stamp videos and study with flashcards, teachers set prompts, comment on shared notes and grade them."
+    },
+    "moodle-local_courseforge": {
+      "category": "AI & Study Tools",
+      "summary": "Turns teaching material into a course blueprint with the AI provider of the site. Teachers review and edit it before it is written into the course.",
+      "features": [
+        "Reads PDF, DOCX, PPTX, ODT, ODP, HTML, Markdown and plain text on the server",
+        "Canvas on which every item can be edited, regenerated or removed",
+        "Creates sections, pages, books, assignments with rubrics and questions",
+        "Redaction of personal data, and allowances for cost and items per role",
+        "Audit ledger with verification and CSV export"
+      ]
+    },
+    "moodle-local_gradeflow": {
+      "category": "Assessment & Question Types",
+      "summary": "Grading workspace for assignments with submission and rubric side by side and full keyboard control. Grades are saved through the assignment API of Moodle.",
+      "features": [
+        "PDF files and online text next to the rubric or grade field",
+        "The next submissions are loaded ahead while the current one is read",
+        "Comment bank with personal, course and site snippets",
+        "Calibration report that compares the graders per rubric criterion",
+        "Support for blind marking; AI drafts of feedback are optional"
+      ]
+    },
+    "moodle-local_pulseboard": {
+      "category": "Admin & Dev Utilities",
+      "summary": "Learning analytics dashboards for courses, categories and the site, calculated on the Moodle server from data that Moodle already stores.",
+      "features": [
+        "Watchlist with a risk score that shows the factors behind it",
+        "Engagement trend and mastery per Bloom level",
+        "Messages to selected students, with a waiting period per course",
+        "Dashboards for categories and the site, with PDF and CSV export",
+        "No model is trained; the figures are calculated on the Moodle server"
+      ]
     }
   }
 }

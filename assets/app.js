@@ -63,6 +63,14 @@ export function installPath(component) {
   return `${TYPE_DIRS[type] || type}/${name}`;
 }
 
+// A plugin of a suite repository lives in a folder: clone the suite, copy that folder.
+export function installCommand(p) {
+  const target = installPath(p.component);
+  if (!p.path) return `git clone ${p.repo_url}.git ${target}`;
+  const temp = `/tmp/${p.repo_url.split('/').pop()}`;
+  return `git clone ${p.repo_url}.git ${temp} && cp -R ${temp}/${p.path} ${target}`;
+}
+
 export function matches(p, q) {
   if (!q) return true;
   const hay = [p.title, p.component, p.summary, p.category, ...(p.features || []), ...(p.topics || [])]
@@ -120,7 +128,7 @@ function card(p, i) {
   el('div', { class: 'chips', 'aria-label': 'Release and supported Moodle versions' }, versionChips(p)),
   el('div', { class: 'card-foot' },
     el('button', { class: 'btn sm', type: 'button', 'data-open': p.slug, 'aria-label': `Details for ${p.title}` }, 'Details'),
-    el('a', { class: 'btn sm', href: p.repo_url, rel: 'noopener', 'aria-label': `${p.title} on GitHub` }, 'GitHub'),
+    el('a', { class: 'btn sm', href: p.source_url || p.repo_url, rel: 'noopener', 'aria-label': `${p.title} on GitHub` }, 'GitHub'),
     p.updated && el('span', { class: 'updated' }, `Updated ${p.updated}`)));
   return node;
 }
@@ -204,10 +212,11 @@ function openDrawer(slug, { push = true } = {}) {
   const features = p.features || [];
   $('d-features').replaceChildren(...features.map(featureItem));
   $('d-features').previousElementSibling.hidden = features.length === 0;
-  $('d-cmd').textContent = `git clone ${p.repo_url}.git ${installPath(p.component)}`;
+  $('d-cmd').textContent = installCommand(p);
   $('d-copy').textContent = 'Copy';
-  $('d-repo').href = p.repo_url;
-  $('d-releases').href = p.releases_url || `${p.repo_url}/releases`;
+  $('d-repo').href = p.source_url || p.repo_url;
+  $('d-releases').hidden = !p.releases_url;
+  $('d-releases').href = p.releases_url || '';
   $('d-issues').href = `${p.repo_url}/issues`;
 
   if (drawer.hidden) lastFocus = document.activeElement;

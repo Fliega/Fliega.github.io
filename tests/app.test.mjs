@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { moodleChips, installPath, matches, sortPlugins } from '../assets/app.js';
+import { moodleChips, installPath, installCommand, matches, sortPlugins } from '../assets/app.js';
 
 test('moodleChips expands ranges', () => {
   assert.deepEqual(moodleChips('5.0–5.3'), ['5.0', '5.1', '5.2', '5.3']);
@@ -19,6 +19,13 @@ test('installPath maps frankenstyle types', () => {
   assert.equal(installPath('assignfeedback_quickclip'), 'mod/assign/feedback/quickclip');
   assert.equal(installPath('local_aibridge'), 'local/aibridge');
   assert.equal(installPath('newtype_x_y'), 'newtype/x_y');
+});
+
+test('installCommand copies the folder of a suite plugin', () => {
+  assert.equal(installCommand({ component: 'tool_turbo', repo_url: 'https://github.com/F/moodle-tool_turbo' }),
+    'git clone https://github.com/F/moodle-tool_turbo.git admin/tool/turbo');
+  assert.equal(installCommand({ component: 'local_a', repo_url: 'https://github.com/F/Suite', path: 'a' }),
+    'git clone https://github.com/F/Suite.git /tmp/Suite && cp -R /tmp/Suite/a local/a');
 });
 
 test('matches requires every search term', () => {
