@@ -166,6 +166,45 @@ class SelectionTest(unittest.TestCase):
             bc.apply_overrides(dict(entry), {"category": "Nope"})
 
 
+class SuiteTest(unittest.TestCase):
+    """A repository with several plugins, each in a folder."""
+
+    class FakeGitHub:
+        files = {
+            "alpha/version.php": VERSION_PHP.replace("qtype_confidence", "local_alpha"),
+            "alpha/lang/en/local_alpha.php": "$string['pluginname'] = 'AlphaPlugin';",
+            "alpha/README.md": README,
+            "README.md": "A text about the whole suite, not about one plugin.",
+        }
+
+        def raw(self, owner, repo, ref, path):
+            text = self.files.get(path)
+            return text.encode() if text else None
+
+        def latest_release(self, owner, repo):
+            return "v9.9.9"
+
+    REPO = {"name": "Suite", "html_url": "https://github.com/Fliega/Suite", "description": "The suite"}
+
+    def test_entry_of_a_folder(self):
+        e = bc.build_entry(self.FakeGitHub(), "Fliega", self.REPO, "alpha")
+        self.assertEqual(e["slug"], "moodle-local_alpha")
+        self.assertEqual(e["title"], "AlphaPlugin")
+        self.assertEqual(e["release"], "v1.0.0")
+        self.assertEqual(e["repo_url"], "https://github.com/Fliega/Suite")
+        self.assertEqual(e["source_url"], "https://github.com/Fliega/Suite/tree/main/alpha")
+        self.assertIsNone(e["releases_url"])
+        self.assertTrue(e["summary"].startswith("Does one thing"))
+
+    def test_missing_folder_is_an_error(self):
+        with self.assertRaises(RuntimeError):
+            bc.build_entry(self.FakeGitHub(), "Fliega", self.REPO, "gone")
+
+    def test_suite_paths(self):
+        self.assertEqual(bc.suite_paths({"name": "Suite"}, {"Suite": ["a", "b"]}), ["a", "b"])
+        self.assertEqual(bc.suite_paths({"name": "moodle-local_x"}, {"Suite": ["a"]}), [""])
+
+
 class DataFilesTest(unittest.TestCase):
     def test_catalog_is_consistent(self):
         catalog = json.loads((ROOT / "data" / "plugins.json").read_text(encoding="utf-8"))

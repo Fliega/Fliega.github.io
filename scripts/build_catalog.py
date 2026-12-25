@@ -346,35 +346,41 @@ def apply_overrides(entry: dict, override: dict) -> dict:
     return entry
 
 
-def build_entry(gh: GitHub, owner: str, repo: dict) -> dict:
+def build_entry(gh: GitHub, owner: str, repo: dict, path: str = "") -> dict:
+    """Catalog entry of a repository, or of the plugin in the folder path of a suite repository."""
     name = repo["name"]
     ref = repo.get("default_branch") or "main"
     component = component_from_repo(name)
+    base = f"{path}/" if path else ""
 
     meta: dict = {}
-    version_php = gh.raw(owner, name, ref, "version.php")
+    version_php = gh.raw(owner, name, ref, f"{base}version.php")
     if version_php:
         meta = parse_version_php(version_php.decode("utf-8", errors="replace"))
         component = meta.get("component", component)
+    if path and not component:
+        raise RuntimeError(f"{name}/{path}: no plugin found")
 
     title = None
     if component:
-        lang = gh.raw(owner, name, ref, f"lang/en/{component}.php")
+        lang = gh.raw(owner, name, ref, f"{base}lang/en/{component}.php")
         if lang:
             title = parse_pluginname(lang.decode("utf-8", errors="replace"))
     title = title or (humanize(component) if component else name)
 
-    readme_raw = gh.raw(owner, name, ref, "README.md")
+    readme_raw = gh.raw(owner, name, ref, f"{base}README.md")
     readme = readme_raw.decode("utf-8", errors="replace") if readme_raw else ""
-    summary = (repo.get("description") or "").strip() or readme_summary(readme) or ""
+    description = "" if path else (repo.get("description") or "").strip()
+    summary = description or readme_summary(readme) or ""
 
-    release = clean_tag(gh.latest_release(owner, name))
+    # Tags of a suite repository do not belong to a single plugin.
+    release = None if path else clean_tag(gh.latest_release(owner, name))
     if not release and meta.get("release"):
         release = clean_tag(f"v{meta['release'].lstrip('v')}")
 
     category = category_for(component)
-    return {
-        "slug": name,
+    entry = {
+        "slug": f"moodle-{component}" if path else name,
         "component": component,
         "title": title,
         "category": category,
@@ -389,16 +395,23 @@ def build_entry(gh: GitHub, owner: str, repo: dict) -> dict:
         "updated": (repo.get("pushed_at") or "")[:10],
         "_ref": ref,
     }
+    if path:
+        entry["path"] = path
+        entry["source_url"] = f"{repo['html_url']}/tree/{ref}/{path}"
+        entry["releases_url"] = None
+    return entry
 
 
 def resolve_icon(gh: GitHub | None, owner: str, entry: dict) -> str:
     slug = entry["slug"]
     if gh is not None:
         ref = entry.get("_ref", "main")
-        svg = gh.raw(owner, slug, ref, "pix/icon.svg")
+        repo = entry["repo_url"].rsplit("/", 1)[-1]
+        base = f"{entry['path']}/" if entry.get("path") else ""
+        svg = gh.raw(owner, repo, ref, f"{base}pix/icon.svg")
         if svg and is_safe_svg(svg):
             return write_icon(slug, svg, "svg")
-        png = gh.raw(owner, slug, ref, "pix/icon.png")
+        png = gh.raw(owner, repo, ref, f"{base}pix/icon.png")
         if png and png.startswith(b"\x89PNG"):
             return write_icon(slug, png, "png")
     existing = sorted(ICON_DIR.glob(f"{slug}.*"))
@@ -412,6 +425,11 @@ def icon_is_tile(icon: str) -> bool:
     """True when the icon is a generated gradient tile (drawn edge to edge, no padding)."""
     path = ROOT / icon
     return path.suffix == ".svg" and path.exists() and b'<linearGradient id="g-' in path.read_bytes()
+
+
+def suite_paths(repo: dict, suites: dict) -> list[str]:
+    """Plugin folders of a repository; a repository with a single plugin has the empty path."""
+    return suites.get(repo["name"]) or [""]
 
 
 def select_repos(repos: list[dict], overrides: dict) -> list[dict]:
@@ -450,16 +468,19 @@ def build(owner: str, offline: bool) -> dict:
     else:
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
         gh = GitHub(token)
-        repos = select_repos(gh.public_repos(owner), overrides)
+        suites = overrides_doc.get("suites", {})
+        listed = {**overrides, **{name: {"include": True, **overrides.get(name, {})} for name in suites}}
+        repos = select_repos(gh.public_repos(owner), listed)
         entries = []
         for repo in repos:
-            print(f"  {repo['name']}", file=sys.stderr)
-            e = build_entry(gh, owner, repo)
-            e = apply_overrides(e, overrides.get(e["slug"], {}))
-            e["icon"] = resolve_icon(gh, owner, e)
-            e["icon_tile"] = icon_is_tile(e["icon"])
-            e.pop("_ref", None)
-            entries.append(e)
+            for path in suite_paths(repo, suites):
+                print(f"  {repo['name']}/{path}".rstrip("/"), file=sys.stderr)
+                e = build_entry(gh, owner, repo, path)
+                e = apply_overrides(e, overrides.get(e["slug"], {}))
+                e["icon"] = resolve_icon(gh, owner, e)
+                e["icon_tile"] = icon_is_tile(e["icon"])
+                e.pop("_ref", None)
+                entries.append(e)
         # Drop icons of repos that are no longer public.
         keep = {e["slug"] for e in entries}
         for icon in ICON_DIR.glob("*.*"):

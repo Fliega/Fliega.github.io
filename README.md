@@ -26,6 +26,14 @@ Only public, non-archived, non-fork repositories named `moodle-<component>` are 
 repositories can be added with `"include": true` in `data/overrides.json`, and any repository can be
 hidden with `"exclude": true`.
 
+A repository with several plugins is named under `suites` in `data/overrides.json`, with the folder of
+each plugin. Every folder becomes an entry of its own (`moodle-<component>`), and its version comes from
+`version.php`:
+
+```json
+"suites": { "MMSS": ["courseforge", "gradeflow", "pulseboard"] }
+```
+
 Categories follow the frankenstyle prefix of the component (`qtype_` is Assessment & Question Types,
 `quizaccess_` is Exam Security & Proctoring, and so on); `data/overrides.json` wins where a plugin fits
 a different category.
