@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-25T22:59:45Z",
+  "generated": "2026-12-25T23:19:56Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1007,9 +1007,9 @@
         "Details for each skill: summary, prerequisites, activities with their completion, and the skills it unlocks",
         "Search, zoom, and a structured list with the same content as the map. The choice of view is remembered",
         "Tiers (foundation, core, elective, capstone) that are recorded as achievements when every visible skill is mastered",
-        "A Skills tab in the Moodle App"
+        "Side-quests: optional skills with bonus XP that never block the main path"
       ],
-      "release": "v2.0.2",
+      "release": "v2.1.0",
       "maturity": "stable",
       "moodle": "4.5+",
       "repo_url": "https://github.com/Fliega/moodle-format_skilltree",
@@ -1027,7 +1027,7 @@
       ],
       "updated": "2026-12-25",
       "icon": "assets/icons/moodle-format_skilltree.svg",
-      "icon_tile": true
+      "icon_tile": false
     },
     {
       "slug": "moodle-block_spacedeck",
