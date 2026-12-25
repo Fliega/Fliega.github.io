@@ -119,6 +119,17 @@
         "20 templates from medicine to engineering, ready to use",
         "Review with the real effect and the study repeated many times"
       ]
+    },
+    "moodle-local_coursearchitect": {
+      "title": "Course Architect",
+      "category": "AI & Study Tools",
+      "summary": "Builds and checks a course in editing mode: patterns, outlines, saved blueprints or a syllabus become a preview, and the selected sections, activities, rubrics and questions are added in one step.",
+      "features": [
+        "Four course patterns, a parser for text outlines, and import and export of blueprints",
+        "Preview with a checkbox for every item, and undo of the last addition",
+        "AI drafts through the AI subsystem of Moodle, never required",
+        "Health audit for accessibility, grading, completion and student workload"
+      ]
     }
   }
 }
