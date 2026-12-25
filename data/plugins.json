@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-25T16:05:52Z",
+  "generated": "2026-12-25T16:39:04Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -287,7 +287,7 @@
         "Validation while editing: empty or duplicated names, rules that are never reached, invalid values and patterns, loops",
         "Rules: always, score at least or below a value, answer matches a pattern, or an expression over the variables. The"
       ],
-      "release": "v1.0.11",
+      "release": "v1.0.12",
       "maturity": "beta",
       "moodle": "5.1–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_multistage",
