@@ -142,6 +142,11 @@
         "The same task error shown once, with an optional explanation by the AI provider of the site",
         "New and unused far-reaching rights in one list"
       ]
+    },
+    "moodle-mod_studynote": {
+      "title": "Study notebook",
+      "category": "AI & Study Tools",
+      "summary": "A private notebook next to every page of a course: learners quote, stamp videos and study with flashcards, teachers set prompts, comment on shared notes and grade them."
     }
   }
 }

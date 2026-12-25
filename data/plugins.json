@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-25T10:58:27Z",
+  "generated": "2026-12-25T10:59:14Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -866,9 +866,9 @@
     {
       "slug": "moodle-mod_studynote",
       "component": "mod_studynote",
-      "title": "Studynote",
+      "title": "Study notebook",
       "category": "AI & Study Tools",
-      "summary": "Moodle activity module: a private notebook next to every page of a course, with quotes, video time stamps, flashcards, PDF export and teacher feedback",
+      "summary": "A private notebook next to every page of a course: learners quote, stamp videos and study with flashcards, teachers set prompts, comment on shared notes and grade them.",
       "features": [
         "Drawer next to the content with the text editor of the site; notes are saved 0.8 seconds after the last key",
         "Quotes: select text in a page, book, lesson or assignment and choose Save quote to notebook",
