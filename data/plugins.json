@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-24T14:12:17Z",
+  "generated": "2026-12-25T10:49:30Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -700,6 +700,37 @@
       "icon_tile": false
     },
     {
+      "slug": "moodle-local_coursearchitect",
+      "component": "local_coursearchitect",
+      "title": "Course Architect",
+      "category": "AI & Study Tools",
+      "summary": "Builds and checks a course in editing mode: patterns, outlines, saved blueprints or a syllabus become a preview, and the selected sections, activities, rubrics and questions are added in one step.",
+      "features": [
+        "Four course patterns, a parser for text outlines, and import and export of blueprints",
+        "Preview with a checkbox for every item, and undo of the last addition",
+        "AI drafts through the AI subsystem of Moodle, never required",
+        "Health audit for accessibility, grading, completion and student workload"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-local_coursearchitect",
+      "releases_url": "https://github.com/Fliega/moodle-local_coursearchitect/releases",
+      "topics": [
+        "accessibility",
+        "course-design",
+        "instructional-design",
+        "moodle",
+        "moodle-local",
+        "moodle-plugin",
+        "question-bank",
+        "rubrics"
+      ],
+      "updated": "2026-12-25",
+      "icon": "assets/icons/moodle-local_coursearchitect.svg",
+      "icon_tile": false
+    },
+    {
       "slug": "moodle-local_oercourses",
       "component": "local_oercourses",
       "title": "OER course generator",
@@ -831,6 +862,36 @@
       "updated": "2026-12-23",
       "icon": "assets/icons/moodle-local_studenthub.svg",
       "icon_tile": true
+    },
+    {
+      "slug": "moodle-mod_studynote",
+      "component": "mod_studynote",
+      "title": "Studynote",
+      "category": "AI & Study Tools",
+      "summary": "Moodle activity module: a private notebook next to every page of a course, with quotes, video time stamps, flashcards, PDF export and teacher feedback",
+      "features": [
+        "Drawer next to the content with the text editor of the site; notes are saved 0.8 seconds after the last key",
+        "Quotes: select text in a page, book, lesson or assignment and choose Save quote to notebook",
+        "Time stamps for video and audio on the page (HTML5 players and Video.js, which Moodle also uses for YouTube); a click goes back to that second",
+        "Flashcards made from notes, repeated after 1, 3, 7, 16 and 35 days",
+        "Study guide with all notes in the order of the course, as PDF, Markdown or plain text"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_studynote",
+      "releases_url": "https://github.com/Fliega/moodle-mod_studynote/releases",
+      "topics": [
+        "annotation",
+        "flashcards",
+        "moodle",
+        "moodle-mod",
+        "moodle-plugin",
+        "note-taking"
+      ],
+      "updated": "2026-12-25",
+      "icon": "assets/icons/moodle-mod_studynote.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-format_pathway",
