@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-25T10:49:30Z",
+  "generated": "2026-12-25T10:58:27Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1152,6 +1152,37 @@
       "updated": "2026-12-24",
       "icon": "assets/icons/moodle-mod_certledger.svg",
       "icon_tile": true
+    },
+    {
+      "slug": "moodle-tool_siteguardian",
+      "component": "tool_siteguardian",
+      "title": "Site Guardian",
+      "category": "Admin & Dev Utilities",
+      "summary": "Shows what takes up space on a Moodle site, retires old courses step by step, and checks plugins, failed tasks and far-reaching rights. Nothing is deleted without a preview.",
+      "features": [
+        "Cleanup of old drafts, backups, recycle bin items and entries without a file",
+        "Policies that archive, announce and delete old courses, with a backup and time to object",
+        "Use of every additional plugin, and requirements of the next Moodle version",
+        "The same task error shown once, with an optional explanation by the AI provider of the site",
+        "New and unused far-reaching rights in one list"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-tool_siteguardian",
+      "releases_url": "https://github.com/Fliega/moodle-tool_siteguardian/releases",
+      "topics": [
+        "course-lifecycle",
+        "data-retention",
+        "moodle",
+        "moodle-admin-tool",
+        "moodle-plugin",
+        "moodle-tool",
+        "storage-cleanup"
+      ],
+      "updated": "2026-12-25",
+      "icon": "assets/icons/moodle-tool_siteguardian.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-tool_turbo",

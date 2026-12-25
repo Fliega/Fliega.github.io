@@ -130,6 +130,18 @@
         "AI drafts through the AI subsystem of Moodle, never required",
         "Health audit for accessibility, grading, completion and student workload"
       ]
+    },
+    "moodle-tool_siteguardian": {
+      "title": "Site Guardian",
+      "category": "Admin & Dev Utilities",
+      "summary": "Shows what takes up space on a Moodle site, retires old courses step by step, and checks plugins, failed tasks and far-reaching rights. Nothing is deleted without a preview.",
+      "features": [
+        "Cleanup of old drafts, backups, recycle bin items and entries without a file",
+        "Policies that archive, announce and delete old courses, with a backup and time to object",
+        "Use of every additional plugin, and requirements of the next Moodle version",
+        "The same task error shown once, with an optional explanation by the AI provider of the site",
+        "New and unused far-reaching rights in one list"
+      ]
     }
   }
 }
