@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-25T16:39:04Z",
+  "generated": "2026-12-25T22:43:56Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -906,8 +906,8 @@
         "Study plan that spreads the remaining activities and reviews over the days up to a target date",
         "Eight achievements, which can be linked to Moodle course badges"
       ],
-      "release": "v0.6.0",
-      "maturity": "alpha",
+      "release": "v1.0.0",
+      "maturity": "stable",
       "moodle": "5.0+",
       "repo_url": "https://github.com/Fliega/moodle-format_pathway",
       "releases_url": "https://github.com/Fliega/moodle-format_pathway/releases",
@@ -924,7 +924,7 @@
       ],
       "updated": "2026-12-25",
       "icon": "assets/icons/moodle-format_pathway.svg",
-      "icon_tile": true
+      "icon_tile": false
     },
     {
       "slug": "moodle-format_skilltree",

@@ -1,5 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Pathway map">
-  <defs><linearGradient id="g-moodleformatpathway" gradientTransform="rotate(74 .5 .5)"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#65a30d"/></linearGradient></defs>
-  <rect width="64" height="64" rx="14" fill="url(#g-moodleformatpathway)"/>
-  <text x="32" y="41" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="24" font-weight="700" fill="#fff">PM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d6fb8"/>
+      <stop offset="1" stop-color="#0b3a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M136 400 H296 A72 72 0 0 0 296 256 H216 A72 72 0 0 1 216 112 H376" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="36" stroke-linecap="round"/>
+  <path d="M136 400 H296 A72 72 0 0 0 296 256 H256" fill="none" stroke="#fff" stroke-width="36" stroke-linecap="round"/>
+  <circle cx="136" cy="400" r="54" fill="#38a35a" stroke="#fff" stroke-width="16"/>
+  <path d="M112 401 l17 17 31 -34" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="62" fill="#f98012" stroke="#fff" stroke-width="16"/>
+  <path d="M240 226 L286 256 L240 286 Z" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="376" cy="112" r="54" fill="#0b3a6b" stroke="#fff" stroke-width="16"/>
+  <path d="M376 80 l9.6 19.6 21.6 3.1 -15.6 15.2 3.7 21.5 -19.3 -10.2 -19.3 10.2 3.7 -21.5 -15.6 -15.2 21.6 -3.1 Z" fill="#ffd166"/>
 </svg>
