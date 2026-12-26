@@ -234,15 +234,24 @@ def readme_features(text: str, limit: int = 5) -> list[str]:
     if nxt:
         section = section[:nxt.start()]
     bullets = []
+    collecting = False
     for line in section.splitlines():
         bm = re.match(r"^[-*+]\s+(.+)$", line)
         if bm:
-            item = _strip_md(bm.group(1)).rstrip(".")
-            if item:
-                bullets.append(item)
-        if len(bullets) >= limit:
-            break
-    return bullets
+            bullets.append(bm.group(1))
+            collecting = True
+        elif collecting and re.match(r"^\s+(?![-*+]\s|\d+[.)]\s)\S", line):
+            # READMEs wrap long bullets: an indented line without a marker continues the one before.
+            bullets[-1] += " " + line.strip()
+        else:
+            collecting = False
+    items = [feature_text(_strip_md(bullet)) for bullet in bullets]
+    return [item for item in items if item][:limit]
+
+
+def feature_text(text: str, limit: int = 300) -> str:
+    """A bullet as it is shown on the page: whole, or its first sentences when it is very long."""
+    return two_line_summary(text, limit).rstrip(".")
 
 
 def two_line_summary(text: str, limit: int = 160) -> str:
