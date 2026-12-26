@@ -141,13 +141,14 @@
     "moodle-tool_siteguardian": {
       "title": "Site Guardian",
       "category": "Admin & Dev Utilities",
-      "summary": "Shows what takes up space on a Moodle site, retires old courses step by step, and checks plugins, failed tasks and far-reaching rights. Nothing is deleted without a preview.",
+      "summary": "Shows the state of a Moodle site on one page and what to do next: space, old courses, plugins, settings, exams, failed tasks and far-reaching rights. Nothing is deleted without a preview.",
       "features": [
-        "Cleanup of old drafts, backups, recycle bin items and entries without a file",
-        "Policies that archive, announce and delete old courses, with a backup and time to object",
-        "Use of every additional plugin, and requirements of the next Moodle version",
-        "The same task error shown once, with an optional explanation by the AI provider of the site",
-        "New and unused far-reaching rights in one list"
+        "One list of next steps, the most urgent first, each with a link to the place where it is solved",
+        "Cleanup of files, and policies that archive, announce and delete old courses, with a backup and time to object",
+        "Checks before an upgrade, and a command that does the upgrade in the right order",
+        "Changed settings, new far-reaching rights, slow caches and repeated task errors",
+        "Learners in quizzes at the same time in the next 72 hours",
+        "Metrics for Prometheus, messages to a chat, and results for build pipelines"
       ]
     },
     "moodle-mod_studynote": {
