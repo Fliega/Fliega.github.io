@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-26T11:22:49Z",
+  "generated": "2026-12-26T11:39:16Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -355,7 +355,7 @@
         "Study pack with the strongest responses as a page or PDF",
         "Report with the reliability of the ranking, separate groups, grades and completion"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_peercheck",
