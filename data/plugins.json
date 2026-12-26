@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-26T00:22:52Z",
+  "generated": "2026-12-26T11:22:49Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -340,6 +340,38 @@
       ],
       "updated": "2026-12-25",
       "icon": "assets/icons/moodle-qtype_multistage.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-mod_peercheck",
+      "component": "mod_peercheck",
+      "title": "PeerCheck",
+      "category": "Assessment & Question Types",
+      "summary": "Peer assessment by comparison: learners write a short response, compare anonymous pairs with reasons, and then see feedback, their position and a grade.",
+      "features": [
+        "Pairs drawn on the server, with a minimum reading time and written reasons",
+        "Calibration check: own confidence next to the view of the peers",
+        "Mode for schools with sentence starters, a time limit and a revision at the end",
+        "Study pack with the strongest responses as a page or PDF",
+        "Report with the reliability of the ranking, separate groups, grades and completion"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_peercheck",
+      "releases_url": "https://github.com/Fliega/moodle-mod_peercheck/releases",
+      "topics": [
+        "comparative-judgement",
+        "education",
+        "moodle",
+        "moodle-mod",
+        "moodle-plugin",
+        "peer-assessment",
+        "peer-feedback",
+        "peer-review"
+      ],
+      "updated": "2026-12-26",
+      "icon": "assets/icons/moodle-mod_peercheck.svg",
       "icon_tile": false
     },
     {
@@ -1107,7 +1139,7 @@
         "Expiry messages, grace period, renewal and revocation",
         "Alerts and a binder that auditors can check without the site"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_certledger",
