@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-26T14:17:42Z",
+  "generated": "2026-12-26T19:00:23Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -16,11 +16,11 @@
       "category": "Assessment & Question Types",
       "summary": "Moodle question type for randomised maths questions with response trees, live preview and STACK migration, evaluated in PHP without a CAS server",
       "features": [
-        "Live preview of typed answers as formatted mathematics (MathJax), with syntax messages in plain words, for example for",
+        "Live preview of typed answers as formatted mathematics (MathJax), with syntax messages in plain words, for example for brackets that do not match",
         "Implicit multiplication, sin^2(x), decimal commas and common function names",
         "Optional maths keypad that inserts fractions, roots, powers and functions at the cursor",
         "Matrix builder with a grid, size presets, raw syntax with copy, and a dimension check",
-        "17 answer tests: AlgEquiv, EqualComAss, CasEqual, Expanded, FacForm, Diff, Int, NumRelative, NumAbsolute, SigFigs, GT,"
+        "17 answer tests: AlgEquiv, EqualComAss, CasEqual, Expanded, FacForm, Diff, Int, NumRelative, NumAbsolute, SigFigs, GT, GTE, Units, UnitsStrict, MatrixEquiv, String and StringSloppy"
       ],
       "release": "v1.0.4",
       "maturity": "stable",
@@ -150,7 +150,7 @@
       "summary": "Moodle question type that combines a short answer with a confidence rating, with configurable scoring and calibration reports",
       "features": [
         "Confidence input with three levels, five levels or a percentage with a slider",
-        "Display of the possible gain and loss under the choice, in marks when marks are shown and as a share of the mark",
+        "Display of the possible gain and loss under the choice, in marks when marks are shown and as a share of the mark otherwise",
         "Review badge with the calibration group, the confidence used and the net multiplier of the mark",
         "Optional coaching tip in the feedback",
         "Payoff preview in the editing form, with the marks for right and wrong answers at every confidence level"
@@ -316,11 +316,11 @@
       "category": "Assessment & Question Types",
       "summary": "Moodle question type for branching, multi-step scenarios built from question bank questions, with variables and error carried forward",
       "features": [
-        "Flow map of the stages next to an inspector with title, weight, retries, narrative, question, error carried forward,",
+        "Flow map of the stages next to an inspector with title, weight, retries, narrative, question, error carried forward, exported variables and rules",
         "Stage questions from any question bank of the course, or created in place",
         "Presets, and JSON import and export",
-        "Validation while editing: empty or duplicated names, rules that are never reached, invalid values and patterns, loops",
-        "Rules: always, score at least or below a value, answer matches a pattern, or an expression over the variables. The"
+        "Validation while editing: empty or duplicated names, rules that are never reached, invalid values and patterns, loops and unreachable stages are marked next to the field and in the flow map. The server checks the same rules on save",
+        "Rules: always, score at least or below a value, answer matches a pattern, or an expression over the variables. The first match applies. Rules can set variables and carry a penalty"
       ],
       "release": "v1.0.12",
       "maturity": "beta",
@@ -382,7 +382,7 @@
       "summary": "Branching case simulations in quizzes: every decision reveals new evidence, costs time or money and has consequences. Graded on the server, with a full debrief on review.",
       "features": [
         "Four modes: investigation, sequential decision tree, limited resources, and dialogue with chosen and typed answers",
-        "Current state with the feedback on the last action, a log of everything found so far, and meters for resources such as",
+        "Current state with the feedback on the last action, a log of everything found so far, and meters for resources such as time or money",
         "Going back not allowed, allowed with a penalty, or allowed without penalty for practice",
         "Case profiles that give each attempt its own values, such as symptoms or error codes",
         "The browser receives only the states a student has reached. Media files of other states stay locked"
@@ -414,7 +414,7 @@
       "category": "Assessment & Question Types",
       "summary": "Moodle question type for vector drawings and diagrams with teacher annotations, model comparison and stroke replay",
       "features": [
-        "Pen with pressure for styluses, highlighter, rubber, object eraser, line, arrow, rectangle, ellipse, text labels and a",
+        "Pen with pressure for styluses, highlighter, rubber, object eraser, line, arrow, rectangle, ellipse, text labels and a symbol palette",
         "The rubber removes parts of strokes, shapes and labels drawn before it, without affecting what is drawn later",
         "Automatic correction of rough lines, boxes and circles to clean shapes, and snapping to a 25 px grid",
         "Blank, grid, dotted or lined paper, optionally with a background image provided by the teacher",
@@ -485,7 +485,7 @@
         "Periods: a card can have a start and an end, each with its own tolerance",
         "Distractor cards that should stay in the card bank, with a configurable penalty",
         "Images, audio and formulas on cards",
-        "Full credit within the tolerance and decreasing credit outside it, with optional credit for the right order and"
+        "Full credit within the tolerance and decreasing credit outside it, with optional credit for the right order and reduced credit for the wrong lane"
       ],
       "release": "v2.0.1",
       "maturity": "stable",
@@ -609,10 +609,10 @@
       "summary": "Moodle quiz access rule for integrity signals, anti-scraping, leak watermarking and live monitoring of quiz attempts",
       "features": [
         "Silent: telemetry and anti-scraping, without a visible sign for learners",
-        "Active proctor: adds the integrity notice, a signed heartbeat that makes interruptions visible, and",
-        "High security: also marks attempts with interrupted heartbeats for review and offers canvas rendering of",
-        "Extension and automation signals: interface elements added to the page, known solver extensions from a registry that the",
-        "Behaviour: copy, leave and paste sequences, large pastes into empty answers, typing that resembles transcription, answers"
+        "Active proctor: adds the integrity notice, a signed heartbeat that makes interruptions visible, and notifications about flagged attempts",
+        "High security: also marks attempts with interrupted heartbeats for review and offers canvas rendering of question text",
+        "Extension and automation signals: interface elements added to the page, known solver extensions from a registry that the institution maintains, browsers controlled by automation software, and answers selected by script",
+        "Behaviour: copy, leave and paste sequences, large pastes into empty answers, typing that resembles transcription, answers faster than reading, unusual pointer paths"
       ],
       "release": "v3.0.4-beta",
       "maturity": "beta",
@@ -674,9 +674,9 @@
       "category": "AI & Study Tools",
       "summary": "Moodle local plugin for self-hosted language models and learning analytics with pseudonymised data",
       "features": [
-        "AI studio: drafts of multiple-choice questions (Moodle XML or GIFT), rubrics and summaries from pasted text or from a",
-        "Tutor: guiding questions or a single hint on pages, books, lessons, files, assignments and labels, never in quizzes",
-        "Output checks: a tutor reply without a question is replaced, hints are cut to two sentences, and invalid JSON, GIFT",
+        "AI studio: drafts of multiple-choice questions (Moodle XML or GIFT), rubrics and summaries from pasted text or from a page, book, lesson, PDF, forum or assignment. Teachers review and edit a draft before they import or attach it",
+        "Tutor: guiding questions or a single hint on pages, books, lessons, files, assignments and labels, never in quizzes. Off by default",
+        "Output checks: a tutor reply without a question is replaced, hints are cut to two sentences, and invalid JSON, GIFT or Moodle XML is repaired and validated",
         "Request routing: rate limit, replacement of personal data, cache, a fast and a large model, and a fallback backend",
         "Cache: identical and nearly identical prompts are answered without another model call. Personal drafts are not cached"
       ],
@@ -710,7 +710,7 @@
       "features": [
         "Highlights in five colours with a meaning each; administrators can rename the meanings",
         "Private notes with labels, which other users, including teachers, cannot read",
-        "Study hub for each course with all highlights, filters by activity, colour, label and text, and links back to the",
+        "Study hub for each course with all highlights, filters by activity, colour, label and text, and links back to the passage",
         "Export as flashcards for Anki and Quizlet (CSV) and as Cornell notes (Markdown or PDF), created on the server",
         "Highlights that are found again after a text was edited; when a passage no longer exists, the note is kept and marked"
       ],
@@ -840,8 +840,8 @@
       "summary": "Moodle local plugin that builds courses from openly licensed GitHub repositories, with licence checks, quizzes and upstream updates",
       "features": [
         "Source registry with search, filters, download and an audit log for each source",
-        "Catalogue of twelve openly licensed AI and STEM repositories, added on installation; the plugin contains only",
-        "Automatic licence check: NoDerivatives licences are blocked, NonCommercial and unknown licences need a decision by an",
+        "Catalogue of twelve openly licensed AI and STEM repositories, added on installation; the plugin contains only references, no third-party content",
+        "Automatic licence check: NoDerivatives licences are blocked, NonCommercial and unknown licences need a decision by an administrator",
         "Resulting licence for courses with several sources; combinations that cannot be mixed are refused",
         "Licence scan before a repository is added, and weekly checks afterwards"
       ],
@@ -874,7 +874,7 @@
       "summary": "Moodle assignment feedback plugin for reusable snippets, voice notes and annotated screen clips",
       "features": [
         "Four libraries: personal, assignment, course and department (course category)",
-        "Category for each snippet (strength, needs work, critical error, resource), with an optional point adjustment, pinned",
+        "Category for each snippet (strength, needs work, critical error, resource), with an optional point adjustment, pinned key and link to a rubric or marking guide criterion",
         "Placeholders such as {{firstname}} and {{grade}}, filled in for the student being graded",
         "Fuzzy search, filters, keyboard shortcuts, and ordering by drag and drop or keyboard",
         "Export and import of libraries as files, with a summary of the changes before anything is imported"
@@ -939,9 +939,9 @@
       "category": "AI & Study Tools",
       "summary": "Moodle local plugin that provides a role-based start page for students, teachers and administrators in place of the Dashboard",
       "features": [
-        "Student: next incomplete activity with progress and estimated remaining time, next live session, study streak,",
-        "Teacher: grading queue across all courses, course cards with average progress and pending grades, engagement chart,",
-        "Administrator: active users, course completion, compliance rate of tagged courses, seat utilisation, daily logins,",
+        "Student: next incomplete activity with progress and estimated remaining time, next live session, study streak, courses as cards, list or pathway, progress per subject, timeline, badges and study groups",
+        "Teacher: grading queue across all courses, course cards with average progress and pending grades, engagement chart, messages to inactive students, and live sessions",
+        "Administrator: active users, course completion, compliance rate of tagged courses, seat utilisation, daily logins, completion by cohort, notices about updates, cron and backups, and export as CSV, Excel or PDF",
         "A switcher for people with more than one view",
         "Show, hide and reorder widgets by drag and drop or with buttons"
       ],
@@ -1068,7 +1068,7 @@
       "category": "Course Formats & Blocks",
       "summary": "Moodle block for spaced repetition with flashcards from quiz mistakes, teachers and the question bank, scheduled with FSRS",
       "features": [
-        "Review of up to five cards in the block, without leaving the course page, with the ratings Again, Hard, Good and Easy",
+        "Review of up to five cards in the block, without leaving the course page, with the ratings Again, Hard, Good and Easy and the next interval of each",
         "Focus session in a full-screen dialogue with filters for sections and tags, formulas and media, and keyboard shortcuts",
         "Exam readiness (the estimated chance of recalling each card of the course today), study streak and exam countdown",
         "On the Dashboard, one list of due cards across all enrolled courses",
@@ -1100,11 +1100,11 @@
       "category": "Admin & Dev Utilities",
       "summary": "Moodle question bank plugin for item quality checks, statistics, learning outcome coverage and exam assembly",
       "features": [
-        "Pre-flight checks on every saved question: missing alternative text, tables without headers, frames without",
-        "X-Ray: question text, answers with their grades and, once a quiz has been analysed, how often each option was",
+        "Pre-flight checks on every saved question: missing alternative text, tables without headers, frames without titles, vague link text, missing or duplicated answers, conspicuously long correct answers, absolute qualifiers, and feedback or question text that reveals the answer",
+        "X-Ray: question text, answers with their grades and, once a quiz has been analysed, how often each option was chosen",
         "Usage: the number of quizzes that use a question, and whether attempts are open",
-        "Item statistics: facility and discrimination from the quiz statistics report, stored for each question bank entry",
-        "Review workflow: drafts can be assigned to reviewers, approved, or returned with a comment. The keys J and K move"
+        "Item statistics: facility and discrimination from the quiz statistics report, stored for each question bank entry so that they are kept across versions. Weak items are listed for triage and can be moved to a revision category in bulk",
+        "Review workflow: drafts can be assigned to reviewers, approved, or returned with a comment. The keys J and K move through the queue"
       ],
       "release": "v1.0.2-beta",
       "maturity": "beta",
@@ -1329,10 +1329,10 @@
       "category": "Admin & Dev Utilities",
       "summary": "Moodle admin tool for performance analysis, cache optimisation, cache warming and preparation of online exams",
       "features": [
-        "Command Center: score out of 100 for caching, runtime, database, front end and media, with history, next actions,",
-        "Topology detection: five deployment profiles (shared hosting, all-in-one server, external database, load-balanced",
+        "Command Center: score out of 100 for caching, runtime, database, front end and media, with history, next actions, engine status and recent changes",
+        "Topology detection: five deployment profiles (shared hosting, all-in-one server, external database, load-balanced cluster, containers) with evidence and manual selection",
         "Benchmark: disk and dataroot access, database and Redis latency, CPU, OPcache hit rate, sampled server time",
-        "Bottleneck profiler: slowest page types and components from a sample of page views, by 95th percentile, database",
+        "Bottleneck profiler: slowest page types and components from a sample of page views, by 95th percentile, database time and memory",
         "Server blueprint: recommended php.ini, redis.conf and database settings, sized from the measured memory"
       ],
       "release": "v1.0.5",

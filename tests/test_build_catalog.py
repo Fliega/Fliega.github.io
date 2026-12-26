@@ -87,6 +87,24 @@ class ParsingTest(unittest.TestCase):
         )
         self.assertEqual(bc.readme_features("# Title\n\nNo sections here."), [])
 
+    def test_readme_features_wrapped_lines(self):
+        readme = (
+            "# T\n\n## Features\n\n"
+            "- Live preview of typed answers, for example for\n  missing brackets.\n"
+            "- Second\n  - nested bullet stays out\n"
+            "- Third\n\nA paragraph after the list.\n"
+            "- " + "A long first sentence. " + "Then many more words " * 20 + "\n"
+        )
+        self.assertEqual(
+            bc.readme_features(readme),
+            [
+                "Live preview of typed answers, for example for missing brackets",
+                "Second",
+                "Third",
+                "A long first sentence",
+            ],
+        )
+
     def test_two_line_summary(self):
         short = "Short summary."
         self.assertEqual(bc.two_line_summary(short), short)

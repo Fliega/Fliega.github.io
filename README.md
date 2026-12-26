@@ -14,6 +14,16 @@ Source of the static showcase for Fliega's open-source Moodle plugins, served wi
 | `tests/` | Unit tests for the catalog builder, static checks for the page, and tests for the front-end helpers. |
 | `.github/workflows/sync-catalog.yml` | Rebuilds the catalog daily, on demand, and when a plugin is published. |
 
+## Quality
+
+| What | How much |
+| --- | --- |
+| Catalog builder and page | 29 tests in Python |
+| Search, sorting, install command | 6 tests in Node.js |
+| Links in the catalog | 80 requested, none broken (26 December 2026) |
+
+There are no automatic browser tests. The [test plan](docs/TEST_PLAN.md) lists what to try by hand.
+
 ## Rebuilding the catalog
 
 The builder uses only the Python standard library (3.9+). A token is optional but avoids API rate limits.
