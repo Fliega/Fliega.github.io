@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-25T23:19:56Z",
+  "generated": "2026-12-26T00:22:52Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -488,7 +488,7 @@
         "Device information: Safe Exam Browser, own or exam room device, platform, battery, connection, browser freezes, restarts",
         "Operations center with all exams that are running, start within 24 hours or finished recently"
       ],
-      "release": "v1.4.4",
+      "release": "v1.4.5",
       "maturity": "beta",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_examheartbeat",
@@ -504,7 +504,7 @@
         "quiz",
         "safe-exam-browser"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-local_examheartbeat.svg",
       "icon_tile": true
     },
@@ -582,7 +582,7 @@
         "Extension and automation signals: interface elements added to the page, known solver extensions from a registry that the",
         "Behaviour: copy, leave and paste sequences, large pastes into empty answers, typing that resembles transcription, answers"
       ],
-      "release": "v3.0.3-beta",
+      "release": "v3.0.4-beta",
       "maturity": "beta",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-quizaccess_shield",
@@ -598,7 +598,7 @@
         "quiz",
         "watermarking"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-quizaccess_shield.svg",
       "icon_tile": true
     },
@@ -648,7 +648,7 @@
         "Request routing: rate limit, replacement of personal data, cache, a fast and a large model, and a fallback backend",
         "Cache: identical and nearly identical prompts are answered without another model call. Personal drafts are not cached"
       ],
-      "release": "v1.0.4",
+      "release": "v1.0.5",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_aibridge",
@@ -761,7 +761,7 @@
         "question-bank",
         "rubrics"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-local_coursearchitect.svg",
       "icon_tile": false
     },
@@ -1124,7 +1124,7 @@
         "sd-jwt",
         "verifiable-credentials"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-tool_certledger.svg",
       "icon_tile": false
     },
@@ -1141,7 +1141,7 @@
         "Export and import as a JSON file; secrets are included only when a passphrase is given",
         "Optional nightly snapshot, off by default"
       ],
-      "release": "v0.1.3",
+      "release": "v0.1.4",
       "maturity": "alpha",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_configkeeper",
@@ -1157,9 +1157,9 @@
         "staging",
         "sysadmin"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-tool_configkeeper.svg",
-      "icon_tile": true
+      "icon_tile": false
     },
     {
       "slug": "moodle-local_confluencebridge",
@@ -1174,7 +1174,7 @@
         "Dry run mode that reads from Confluence but writes nothing",
         "Activity log with the result of every sync and the reason for warnings and errors"
       ],
-      "release": "v0.1.3",
+      "release": "v0.1.4",
       "maturity": "alpha",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_confluencebridge",
@@ -1190,7 +1190,7 @@
         "oauth2",
         "permissions"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-local_confluencebridge.svg",
       "icon_tile": true
     },
@@ -1271,7 +1271,7 @@
         "The same task error shown once, with an optional explanation by the AI provider of the site",
         "New and unused far-reaching rights in one list"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_siteguardian",
@@ -1285,7 +1285,7 @@
         "moodle-tool",
         "storage-cleanup"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-tool_siteguardian.svg",
       "icon_tile": false
     },
@@ -1302,7 +1302,7 @@
         "Bottleneck profiler: slowest page types and components from a sample of page views, by 95th percentile, database",
         "Server blueprint: recommended php.ini, redis.conf and database settings, sized from the measured memory"
       ],
-      "release": "v1.0.3",
+      "release": "v1.0.5",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_turbo",
@@ -1318,7 +1318,7 @@
         "performance",
         "redis"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "icon": "assets/icons/moodle-tool_turbo.svg",
       "icon_tile": true
     }
