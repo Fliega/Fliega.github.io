@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-30T15:28:47Z",
+  "generated": "2026-12-30T16:14:43Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -831,6 +831,38 @@
       "source_url": "https://github.com/Fliega/MMSS/tree/main/courseforge",
       "icon": "assets/icons/moodle-local_courseforge.svg",
       "icon_tile": true
+    },
+    {
+      "slug": "moodle-mod_hotspot",
+      "component": "mod_hotspot",
+      "title": "Interactive Hotspot",
+      "category": "AI & Study Tools",
+      "summary": "Pins on images, PDF files, videos, recordings and source code: learners explore, follow a guided tour, answer questions and test whether they find the right place.",
+      "features": [
+        "Points, rectangles, polygons and line ranges in coloured layers, on one file or on two side by side",
+        "Self-test \"Test me\" with hints, decision paths, and a seminar with a heatmap",
+        "Private pins with notes and a printable study sheet with a picture of each place",
+        "Export to the question bank and import of H5P image hotspots",
+        "Report on the file itself: opened, skipped, answered wrongly, not found"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_hotspot",
+      "releases_url": "https://github.com/Fliega/moodle-mod_hotspot/releases",
+      "topics": [
+        "education",
+        "h5p",
+        "hotspot",
+        "interactive-image",
+        "moodle",
+        "moodle-mod",
+        "moodle-plugin",
+        "pdf"
+      ],
+      "updated": "2026-12-30",
+      "icon": "assets/icons/moodle-mod_hotspot.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-local_oercourses",

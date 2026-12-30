@@ -189,6 +189,18 @@
         "No model is trained; the figures are calculated on the Moodle server"
       ]
     },
+    "moodle-mod_hotspot": {
+      "title": "Interactive Hotspot",
+      "category": "AI & Study Tools",
+      "summary": "Pins on images, PDF files, videos, recordings and source code: learners explore, follow a guided tour, answer questions and test whether they find the right place.",
+      "features": [
+        "Points, rectangles, polygons and line ranges in coloured layers, on one file or on two side by side",
+        "Self-test \"Test me\" with hints, decision paths, and a seminar with a heatmap",
+        "Private pins with notes and a printable study sheet with a picture of each place",
+        "Export to the question bank and import of H5P image hotspots",
+        "Report on the file itself: opened, skipped, answered wrongly, not found"
+      ]
+    },
     "moodle-mod_peercheck": {
       "title": "PeerCheck",
       "category": "Assessment & Question Types",
