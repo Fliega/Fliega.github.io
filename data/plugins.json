@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-30T16:14:43Z",
+  "generated": "2026-12-30T17:36:02Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -274,6 +274,43 @@
       ],
       "updated": "2026-12-27",
       "icon": "assets/icons/moodle-qtype_graphplot.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-local_icpro",
+      "component": "local_icpro",
+      "title": "Interactive Content Pro for H5P",
+      "category": "Assessment & Question Types",
+      "summary": "Extends the H5P in Moodle: protected exams, grades on any page, grading with a rubric, live quizzes on phones and video heatmaps.",
+      "features": [
+        "Exams whose right answers stay on the server, with other numbers for each learner",
+        "One grade for all H5P in a Page, Book, Lesson or Label",
+        "Grading of essays and recordings with a rubric",
+        "Live quiz with phones, a QR code and a podium",
+        "Heatmap of videos and replay of attempts",
+        "Question bank to H5P and back, and test sheets as PDF"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-local_icpro",
+      "releases_url": "https://github.com/Fliega/moodle-local_icpro/releases",
+      "topics": [
+        "accessibility",
+        "exam",
+        "gradebook",
+        "h5p",
+        "h5p-moodle",
+        "learning-analytics",
+        "live-quiz",
+        "moodle",
+        "moodle-local",
+        "moodle-plugin",
+        "quiz",
+        "rubric"
+      ],
+      "updated": "2026-12-30",
+      "icon": "assets/icons/moodle-local_icpro.svg",
       "icon_tile": false
     },
     {
@@ -845,7 +882,7 @@
         "Export to the question bank and import of H5P image hotspots",
         "Report on the file itself: opened, skipped, answered wrongly, not found"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_hotspot",
@@ -1025,6 +1062,40 @@
       ],
       "updated": "2026-12-27",
       "icon": "assets/icons/moodle-mod_studynote.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-format_atlas",
+      "component": "format_atlas",
+      "title": "Atlas format",
+      "category": "Course Formats & Blocks",
+      "summary": "Moodle course format with six views, section rules based on mastery, spaced repetition, insights for teachers and a learner record",
+      "features": [
+        "Six views of the same course; the last one used is kept",
+        "A banner with the next activity, or with the live session that is running",
+        "Mastery of each section, estimated from quiz answers with Bayesian knowledge tracing",
+        "Review questions from own quiz answers, timed with the FSRS method for spaced repetition",
+        "After a weak quiz result, links to earlier activities on the same topic"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-format_atlas",
+      "releases_url": "https://github.com/Fliega/moodle-format_atlas/releases",
+      "topics": [
+        "competency-based-learning",
+        "course-format",
+        "learning-analytics",
+        "learning-path",
+        "mastery-learning",
+        "moodle",
+        "moodle-format",
+        "moodle-plugin",
+        "progress-tracking",
+        "spaced-repetition"
+      ],
+      "updated": "2026-12-30",
+      "icon": "assets/icons/moodle-format_atlas.svg",
       "icon_tile": false
     },
     {
@@ -1320,6 +1391,32 @@
       "path": "pulseboard",
       "source_url": "https://github.com/Fliega/MMSS/tree/main/pulseboard",
       "icon": "assets/icons/moodle-local_pulseboard.svg",
+      "icon_tile": true
+    },
+    {
+      "slug": "moodle-availability_icpro",
+      "component": "availability_icpro",
+      "title": "Restriction by H5P milestone",
+      "category": "Admin & Dev Utilities",
+      "summary": "Open the next activity after a result in an H5P, one right answer or a watched part of a video. Add-on for Interactive Content Pro.",
+      "features": [],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-availability_icpro",
+      "releases_url": "https://github.com/Fliega/moodle-availability_icpro/releases",
+      "topics": [
+        "conditional-access",
+        "h5p",
+        "interactive-video",
+        "learning-path",
+        "moodle",
+        "moodle-availability",
+        "moodle-plugin",
+        "restrict-access"
+      ],
+      "updated": "2026-12-30",
+      "icon": "assets/icons/moodle-availability_icpro.svg",
       "icon_tile": true
     },
     {
