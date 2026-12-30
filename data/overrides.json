@@ -21,16 +21,6 @@
         "Master courses, sealed audit log and learner records with a check code"
       ]
     },
-    "moodle-local_examheartbeat": {
-      "title": "Exam Heartbeat",
-      "category": "Exam Security & Proctoring",
-      "summary": "Mission control for Moodle exams: watch every learner live, catch problems before they become complaints and hand over a finished report when the room empties."
-    },
-    "moodle-quiz_examheartbeat": {
-      "title": "Exam Heartbeat report",
-      "category": "Exam Security & Proctoring",
-      "summary": "Quiz report companion to Exam Heartbeat: opens the live exam dashboard straight from each quiz's Results menu."
-    },
     "moodle-local_quiztimersync": {
       "category": "Exam Security & Proctoring",
       "summary": "Pushes user and group time extensions to the quiz timer of students mid-attempt, without a page reload."
