@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-30T21:59:38Z",
+  "generated": "2026-12-30T22:10:39Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -905,15 +905,16 @@
     {
       "slug": "moodle-mod_opencastvideo",
       "component": "mod_opencastvideo",
-      "title": "Opencastvideo",
+      "title": "Opencast Video",
       "category": "AI & Study Tools",
-      "summary": "Moodle activity for lecture recordings in Opencast: transcript search, notes with slides, questions, polls, chapters, watch report and upload",
+      "summary": "Lecture recordings from Opencast as a Moodle activity: search the spoken words, write notes beside the slide, ask questions at a moment, and see where learners stop.",
       "features": [
-        "Camera and slides side by side, one of them large, or sound only to save data",
-        "Transcript that follows the video; a click on a sentence jumps to it",
-        "One search over everything that was said or shown in the videos of the course",
-        "Private notes at a moment of the video, with the slide as a picture, to download as PDF or Markdown",
-        "Questions at a moment, with replies, votes and a message when somebody answers"
+        "Transcript that follows the video, and search in the words and slides of all recordings of a course",
+        "Private notes with the slide, exported as Markdown or PDF",
+        "Questions, polls and key moments at a time of the video",
+        "Completion by parts really watched, and a watch report for teachers",
+        "Upload of camera and slides from the browser, with chapters suggested from the slides",
+        "Podcast address, guest links with an end, and signed addresses for the video files"
       ],
       "release": "v1.0.0",
       "maturity": "stable",
