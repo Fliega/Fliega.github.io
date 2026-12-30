@@ -242,6 +242,19 @@
     "moodle-availability_icpro": {
       "title": "Restriction by H5P milestone",
       "summary": "Open the next activity after a result in an H5P, one right answer or a watched part of a video. Add-on for Interactive Content Pro."
+    },
+    "moodle-mod_opencastvideo": {
+      "title": "Opencast Video",
+      "category": "AI & Study Tools",
+      "summary": "Lecture recordings from Opencast as a Moodle activity: search the spoken words, write notes beside the slide, ask questions at a moment, and see where learners stop.",
+      "features": [
+        "Transcript that follows the video, and search in the words and slides of all recordings of a course",
+        "Private notes with the slide, exported as Markdown or PDF",
+        "Questions, polls and key moments at a time of the video",
+        "Completion by parts really watched, and a watch report for teachers",
+        "Upload of camera and slides from the browser, with chapters suggested from the slides",
+        "Podcast address, guest links with an end, and signed addresses for the video files"
+      ]
     }
   }
 }
