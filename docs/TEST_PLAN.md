@@ -23,7 +23,6 @@ Then open <http://localhost:8000/>. Opening `index.html` as a file does not work
 | Catalog with all public plugins | `data/plugins.json`, made by `scripts/build_catalog.py` |
 | Corrections by hand | `data/overrides.json` |
 | Suite with three plugins in one repository | `MMSS`: `local_courseforge`, `local_gradeflow`, `local_pulseboard` |
-| Plugin without a GitHub release | `moodle-quiz_examheartbeat` |
 | Plugin that starts at Moodle 5.1 | `moodle-qtype_multistage` |
 
 ## Automatic tests

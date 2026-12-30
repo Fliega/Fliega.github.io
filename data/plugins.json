@@ -545,35 +545,6 @@
       "icon_tile": false
     },
     {
-      "slug": "moodle-quiz_examheartbeat",
-      "component": "quiz_examheartbeat",
-      "title": "Exam Heartbeat report",
-      "category": "Exam Security & Proctoring",
-      "summary": "Quiz report companion to Exam Heartbeat: opens the live exam dashboard straight from each quiz's Results menu.",
-      "features": [
-        "Opens the live dashboard while learners are taking the quiz, and also when no monitoring data exists yet",
-        "Opens the exam report when monitored attempts exist and no unfinished attempt has reported within the last five minutes",
-        "Opens the dashboard instead of the report for users without the capability local/examheartbeat:report"
-      ],
-      "release": "v1.5.0",
-      "maturity": "stable",
-      "moodle": "5.0–5.3",
-      "repo_url": "https://github.com/Fliega/moodle-quiz_examheartbeat",
-      "releases_url": "https://github.com/Fliega/moodle-quiz_examheartbeat/releases",
-      "topics": [
-        "e-assessment",
-        "exam-monitoring",
-        "moodle",
-        "moodle-plugin",
-        "moodle-quiz-report",
-        "online-exams",
-        "quiz"
-      ],
-      "updated": "2026-12-27",
-      "icon": "assets/icons/moodle-quiz_examheartbeat.svg",
-      "icon_tile": true
-    },
-    {
       "slug": "moodle-local_quiztimersync",
       "component": "local_quiztimersync",
       "title": "Quiz timer sync",
