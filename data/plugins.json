@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-30T21:45:10Z",
+  "generated": "2026-12-30T21:59:38Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -545,39 +545,6 @@
       "icon_tile": false
     },
     {
-      "slug": "moodle-local_examheartbeat",
-      "component": "local_examheartbeat",
-      "title": "Exam Heartbeat",
-      "category": "Exam Security & Proctoring",
-      "summary": "Mission control for Moodle exams: watch every learner live, catch problems before they become complaints and hand over a finished report when the room empties.",
-      "features": [
-        "Status per learner: active, inactive, away, lost or finished, with progress, answered questions and time left",
-        "Four views: wall, table, timeline and devices, with search, filters and bulk selection",
-        "26 alert types with three severities for connection, identity, behaviour, device and screen sharing",
-        "Device information: Safe Exam Browser, own or exam room device, platform, battery, connection, browser freezes, restarts",
-        "Operations center with all exams that are running, start within 24 hours or finished recently"
-      ],
-      "release": "v1.5.0",
-      "maturity": "stable",
-      "moodle": "5.0–5.3",
-      "repo_url": "https://github.com/Fliega/moodle-local_examheartbeat",
-      "releases_url": "https://github.com/Fliega/moodle-local_examheartbeat/releases",
-      "topics": [
-        "e-assessment",
-        "exam-monitoring",
-        "moodle",
-        "moodle-local",
-        "moodle-plugin",
-        "online-exams",
-        "proctoring",
-        "quiz",
-        "safe-exam-browser"
-      ],
-      "updated": "2026-12-27",
-      "icon": "assets/icons/moodle-local_examheartbeat.svg",
-      "icon_tile": true
-    },
-    {
       "slug": "moodle-quiz_examheartbeat",
       "component": "quiz_examheartbeat",
       "title": "Exam Heartbeat report",
@@ -1112,7 +1079,7 @@
         "Course setup from an outline, a Word file or a PDF, with a preview",
         "Master courses, sealed audit log and learner records with a check code"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-format_atlas",
