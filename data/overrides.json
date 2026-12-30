@@ -212,6 +212,23 @@
         "Study pack with the strongest responses as a page or PDF",
         "Report with the reliability of the ranking, separate groups, grades and completion"
       ]
+    },
+    "moodle-local_icpro": {
+      "title": "Interactive Content Pro for H5P",
+      "category": "Assessment & Question Types",
+      "summary": "Extends the H5P in Moodle: protected exams, grades on any page, grading with a rubric, live quizzes on phones and video heatmaps.",
+      "features": [
+        "Exams whose right answers stay on the server, with other numbers for each learner",
+        "One grade for all H5P in a Page, Book, Lesson or Label",
+        "Grading of essays and recordings with a rubric",
+        "Live quiz with phones, a QR code and a podium",
+        "Heatmap of videos and replay of attempts",
+        "Question bank to H5P and back, and test sheets as PDF"
+      ]
+    },
+    "moodle-availability_icpro": {
+      "title": "Restriction by H5P milestone",
+      "summary": "Open the next activity after a result in an H5P, one right answer or a watched part of a video. Add-on for Interactive Content Pro."
     }
   }
 }
