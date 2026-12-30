@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-27T14:29:09Z",
+  "generated": "2026-12-30T15:28:47Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1106,7 +1106,7 @@
         "Item statistics: facility and discrimination from the quiz statistics report, stored for each question bank entry so that they are kept across versions. Weak items are listed for triage and can be moved to a revision category in bulk",
         "Review workflow: drafts can be assigned to reviewers, approved, or returned with a comment. The keys J and K move through the queue"
       ],
-      "release": "v1.1.0",
+      "release": "v1.1.1",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qbank_academictoolkit",
@@ -1122,7 +1122,7 @@
         "moodle-qbank",
         "question-bank"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-30",
       "icon": "assets/icons/moodle-qbank_academictoolkit.svg",
       "icon_tile": true
     },
