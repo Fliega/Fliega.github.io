@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-30T17:44:06Z",
+  "generated": "2026-12-30T21:45:10Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -290,7 +290,7 @@
         "Heatmap of videos and replay of attempts",
         "Question bank to H5P and back, and test sheets as PDF"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_icpro",
@@ -882,7 +882,7 @@
         "Export to the question bank and import of H5P image hotspots",
         "Report on the file itself: opened, skipped, answered wrongly, not found"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_hotspot",
@@ -934,6 +934,40 @@
       "updated": "2026-12-27",
       "icon": "assets/icons/moodle-local_oercourses.svg",
       "icon_tile": true
+    },
+    {
+      "slug": "moodle-mod_opencastvideo",
+      "component": "mod_opencastvideo",
+      "title": "Opencastvideo",
+      "category": "AI & Study Tools",
+      "summary": "Moodle activity for lecture recordings in Opencast: transcript search, notes with slides, questions, polls, chapters, watch report and upload",
+      "features": [
+        "Camera and slides side by side, one of them large, or sound only to save data",
+        "Transcript that follows the video; a click on a sentence jumps to it",
+        "One search over everything that was said or shown in the videos of the course",
+        "Private notes at a moment of the video, with the slide as a picture, to download as PDF or Markdown",
+        "Questions at a moment, with replies, votes and a message when somebody answers"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_opencastvideo",
+      "releases_url": "https://github.com/Fliega/moodle-mod_opencastvideo/releases",
+      "topics": [
+        "accessibility",
+        "learning-analytics",
+        "lecture-capture",
+        "lecture-recording",
+        "moodle",
+        "moodle-mod",
+        "moodle-plugin",
+        "opencast",
+        "transcript",
+        "video"
+      ],
+      "updated": "2026-12-30",
+      "icon": "assets/icons/moodle-mod_opencastvideo.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-assignfeedback_quickclip",
