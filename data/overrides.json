@@ -8,6 +8,19 @@
     ]
   },
   "plugins": {
+    "moodle-format_atlas": {
+      "title": "Atlas course format",
+      "category": "Course Formats & Blocks",
+      "summary": "One course in six views, from cards to a skill map: with rules between sections, mastery from quiz answers, spaced review, insights for teachers and learner records.",
+      "features": [
+        "Cards, syllabus, timeline, focus, skill map and topics, with the next activity on top",
+        "Sections that open after completion, mastery, a test or for a cohort",
+        "Review questions from own quiz answers, timed for spaced repetition",
+        "Insights that show where learners stop and who may fall behind",
+        "Course setup from an outline, a Word file or a PDF, with a preview",
+        "Master courses, sealed audit log and learner records with a check code"
+      ]
+    },
     "moodle-local_examheartbeat": {
       "title": "Exam Heartbeat",
       "category": "Exam Security & Proctoring",

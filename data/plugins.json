@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-30T17:36:02Z",
+  "generated": "2026-12-30T17:44:06Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1067,15 +1067,16 @@
     {
       "slug": "moodle-format_atlas",
       "component": "format_atlas",
-      "title": "Atlas format",
+      "title": "Atlas course format",
       "category": "Course Formats & Blocks",
-      "summary": "Moodle course format with six views, section rules based on mastery, spaced repetition, insights for teachers and a learner record",
+      "summary": "One course in six views, from cards to a skill map: with rules between sections, mastery from quiz answers, spaced review, insights for teachers and learner records.",
       "features": [
-        "Six views of the same course; the last one used is kept",
-        "A banner with the next activity, or with the live session that is running",
-        "Mastery of each section, estimated from quiz answers with Bayesian knowledge tracing",
-        "Review questions from own quiz answers, timed with the FSRS method for spaced repetition",
-        "After a weak quiz result, links to earlier activities on the same topic"
+        "Cards, syllabus, timeline, focus, skill map and topics, with the next activity on top",
+        "Sections that open after completion, mastery, a test or for a cohort",
+        "Review questions from own quiz answers, timed for spaced repetition",
+        "Insights that show where learners stop and who may fall behind",
+        "Course setup from an outline, a Word file or a PDF, with a preview",
+        "Master courses, sealed audit log and learner records with a check code"
       ],
       "release": "v1.0.0",
       "maturity": "stable",
