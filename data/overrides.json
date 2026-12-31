@@ -363,6 +363,15 @@
         "Evidence in the review: the passage that proves the answer",
         "Reading report with times and marked passages, and import of QTI packages"
       ]
+    },
+    "moodle-qtype_timeline": {
+      "features": [
+        "Axes with dates, exact times of day, numbers or steps, horizontal or upright",
+        "Periods: a card can have a start and an end, each with its own tolerance",
+        "Distractor cards that should stay in the card bank, with a configurable penalty",
+        "Images, audio and formulas on cards",
+        "Full credit within the tolerance and decreasing credit outside it, with optional credit for the right order and reduced credit for the wrong lane"
+      ]
     }
   }
 }
