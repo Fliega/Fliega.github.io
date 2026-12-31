@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T09:23:31Z",
+  "generated": "2026-12-31T09:44:40Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -409,6 +409,38 @@
       ],
       "updated": "2026-12-27",
       "icon": "assets/icons/moodle-mod_peercheck.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-quiz_psychometrics",
+      "component": "quiz_psychometrics",
+      "title": "Psychometrics",
+      "category": "Assessment & Question Types",
+      "summary": "Item analysis for Moodle quizzes: reliability, wrong answer keys, distractors, fairness and drift, with a regrade simulator and exports for R, SPSS, jamovi, JASP and Winsteps.",
+      "features": [
+        "Red, amber and green findings for each question, with the reason in plain words",
+        "Simulator that shows the effect of a corrected key or a dropped question before grades change",
+        "Comparison of groups with the same result, and of each question with earlier exams",
+        "Pass mark with several judges (Angoff) and students close to the limit",
+        "Export under codes with a ready R script, SPSS syntax, a Winsteps file and a PDF report",
+        "Optional worker for response models and curves, tried with 10,000 students"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-quiz_psychometrics",
+      "releases_url": "https://github.com/Fliega/moodle-quiz_psychometrics/releases",
+      "topics": [
+        "assessment",
+        "item-analysis",
+        "item-response-theory",
+        "moodle",
+        "moodle-plugin",
+        "psychometrics",
+        "quiz-report"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-quiz_psychometrics.svg",
       "icon_tile": false
     },
     {
@@ -1084,7 +1116,7 @@
         "Teacher: grading queue across all courses, course cards with average progress and pending grades, engagement chart, messages to inactive students, and live sessions",
         "Administrator: active users, course completion, compliance rate of tagged courses, seat utilisation, daily logins, completion by cohort, notices about updates, cron and backups, and export as CSV, Excel or PDF",
         "A switcher for people with more than one view",
-        "Show, hide and reorder widgets by drag and drop or with buttons"
+        "Students select Ask for more time at the deadline of an assignment in their timeline, choose a day and may add an explanation. The deadline then shows that the request is waiting, the new date, or that it was declined"
       ],
       "release": "v1.0.4",
       "maturity": "stable",
@@ -1102,7 +1134,7 @@
         "student-engagement",
         "user-interface"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_studenthub.svg",
       "icon_tile": true
     },
