@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-30T22:10:39Z",
+  "generated": "2026-12-31T01:25:28Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -742,6 +742,41 @@
       "icon_tile": false
     },
     {
+      "slug": "moodle-mod_collabspace",
+      "component": "mod_collabspace",
+      "title": "CollabSpace",
+      "category": "AI & Study Tools",
+      "summary": "Real-time group work as a Moodle activity: a shared document, whiteboard or code lab for each group, with class view, replay, contributions and grading. No further server needed.",
+      "features": [
+        "Document with tables, formulas and comments, whiteboard, and Python or JavaScript in the browser",
+        "Sections that belong to a role, and two phases: alone first, then together",
+        "Class view of all groups, spotlight with laser pointer, and push-to-talk",
+        "Replay of the work with the author of each step, and the share of each person",
+        "Rubric and feedback on a passage, one grade for the whole group, and hand-in with a receipt",
+        "Work goes on without a connection and is saved later"
+      ],
+      "release": "v1.0.1",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_collabspace",
+      "releases_url": "https://github.com/Fliega/moodle-mod_collabspace/releases",
+      "topics": [
+        "collaboration",
+        "group-work",
+        "learning-analytics",
+        "moodle",
+        "moodle-mod",
+        "moodle-plugin",
+        "real-time",
+        "webrtc",
+        "whiteboard",
+        "yjs"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-mod_collabspace.svg",
+      "icon_tile": false
+    },
+    {
       "slug": "moodle-local_coursearchitect",
       "component": "local_coursearchitect",
       "title": "Course Architect",
@@ -1101,7 +1136,7 @@
         "progress-tracking",
         "spaced-repetition"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-30",
       "icon": "assets/icons/moodle-format_pathway.svg",
       "icon_tile": false
     },
@@ -1134,7 +1169,7 @@
         "progress-tracking",
         "skill-tree"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-30",
       "icon": "assets/icons/moodle-format_skilltree.svg",
       "icon_tile": false
     },
