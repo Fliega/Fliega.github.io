@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T02:03:26Z",
+  "generated": "2026-12-31T08:46:28Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1520,6 +1520,37 @@
       "updated": "2026-12-30",
       "icon": "assets/icons/moodle-availability_icpro.svg",
       "icon_tile": true
+    },
+    {
+      "slug": "moodle-enrol_seatvoucher",
+      "component": "enrol_seatvoucher",
+      "title": "SeatVoucher",
+      "category": "Admin & Dev Utilities",
+      "summary": "Enrolment for training providers: sell seats to organisations, let their staff join by voucher code, email domain or invitation, and give each client a portal of its own.",
+      "features": [
+        "Seat pools for one course or a bundle, with a ledger of every movement",
+        "Batches of up to 20,000 voucher codes as CSV download",
+        "Seats that nobody uses return after the days you set",
+        "Client portal with progress, codes, invitations and completion report",
+        "Web services and events for a connection to a CRM or shop"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-enrol_seatvoucher",
+      "releases_url": "https://github.com/Fliega/moodle-enrol_seatvoucher/releases",
+      "topics": [
+        "b2b",
+        "corporate-training",
+        "enrolment",
+        "moodle",
+        "moodle-enrol",
+        "moodle-plugin",
+        "voucher"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-enrol_seatvoucher.svg",
+      "icon_tile": false
     },
     {
       "slug": "moodle-tool_siteguardian",
