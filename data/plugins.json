@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T02:03:26Z",
+  "generated": "2026-12-31T08:51:05Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1363,6 +1363,39 @@
       ],
       "updated": "2026-12-27",
       "icon": "assets/icons/moodle-tool_certledger.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-report_complianceplus",
+      "component": "report_complianceplus",
+      "title": "CompliancePlus",
+      "category": "Admin & Dev Utilities",
+      "summary": "Training reports without SQL: drag-and-drop builder, recertification and expiry tracking, signed audit packets as PDF and CSV, alerts, scheduled reports and webhooks.",
+      "features": [
+        "Builder for profile, course, completion, grade, certificate and seat time fields, with a preview of real data",
+        "Validity periods by course, with overdue status and renewals within 30, 60 or 90 days",
+        "Audit packets with checksums and a signature, and a page that finds later changes",
+        "Alerts for inactivity, late grading and expiry, and reports sent on fixed days",
+        "Signed JSON webhooks, only to hosts that an administrator allows",
+        "Assigned cohorts, so that a department or client manager reports on their own people only"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-report_complianceplus",
+      "releases_url": "https://github.com/Fliega/moodle-report_complianceplus/releases",
+      "topics": [
+        "audit",
+        "completion",
+        "compliance",
+        "moodle",
+        "moodle-plugin",
+        "moodle-report",
+        "recertification",
+        "reporting"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-report_complianceplus.svg",
       "icon_tile": false
     },
     {
