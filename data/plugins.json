@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T10:19:09Z",
+  "generated": "2026-12-31T10:44:46Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -209,6 +209,39 @@
       "icon_tile": false
     },
     {
+      "slug": "moodle-qtype_exhibit",
+      "component": "qtype_exhibit",
+      "title": "Exhibit",
+      "category": "Assessment & Question Types",
+      "summary": "Moodle question type: case material in tabs (texts, tables, PDF, pictures, film) with highlighter, notes, late tabs and watermark. Works with quizaccess_case.",
+      "features": [
+        "Choose a template or drop files on the page. A PDF file, pictures or a CSV file become tabs by themselves",
+        "Type straight into the text or the table. A table copied from a spreadsheet can be pasted",
+        "See each tab as learners see it with one click, and take back a deletion",
+        "Only the name of the question and the tabs are on the page. Everything else has a default and is under More options",
+        "Highlighter in three colours, striking out, and a note pad. Both are saved with the attempt, also by autosave"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-qtype_exhibit",
+      "releases_url": "https://github.com/Fliega/moodle-qtype_exhibit/releases",
+      "topics": [
+        "annotation",
+        "case-study",
+        "education",
+        "exam",
+        "moodle",
+        "moodle-plugin",
+        "moodle-qtype",
+        "pdf-viewer",
+        "quiz"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-qtype_exhibit.svg",
+      "icon_tile": false
+    },
+    {
       "slug": "moodle-local_gradeflow",
       "component": "local_gradeflow",
       "title": "GradeFlow",
@@ -256,7 +289,7 @@
         "Bar charts, box plots and pie charts",
         "Region and inequality shading with solid or dashed boundaries"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_graphplot",
@@ -272,7 +305,7 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_graphplot.svg",
       "icon_tile": false
     },
@@ -575,6 +608,39 @@
       "updated": "2026-12-27",
       "icon": "assets/icons/moodle-qtype_timeline.svg",
       "icon_tile": false
+    },
+    {
+      "slug": "moodle-quizaccess_case",
+      "component": "quizaccess_case",
+      "title": "Case study workspace",
+      "category": "Exam Security & Proctoring",
+      "summary": "Moodle quiz rule: exhibits next to the questions, time limits and locks for pages, evidence in the review, reading report and QTI import. Needs qtype_exhibit.",
+      "features": [
+        "Exhibit on the left, questions on the right. Learners move the line between them by mouse, touch or keyboard",
+        "An exhibit can stay for the following pages, for cases with one question on each screen",
+        "On a small screen, exhibit and questions take turns",
+        "Questions are never moved in the page, so editors, graphs, drawings and external tools keep working",
+        "Time limit for a page, with its own countdown. When it is over, the answers are saved and the next page opens"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-quizaccess_case",
+      "releases_url": "https://github.com/Fliega/moodle-quizaccess_case/releases",
+      "topics": [
+        "case-study",
+        "education",
+        "exam",
+        "moodle",
+        "moodle-plugin",
+        "moodle-quizaccess",
+        "qti",
+        "quiz",
+        "split-screen"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-quizaccess_case.svg",
+      "icon_tile": true
     },
     {
       "slug": "moodle-local_quiztimersync",
