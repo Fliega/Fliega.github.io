@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T09:44:40Z",
+  "generated": "2026-12-31T09:56:53Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1118,7 +1118,7 @@
         "A switcher for people with more than one view",
         "Students select Ask for more time at the deadline of an assignment in their timeline, choose a day and may add an explanation. The deadline then shows that the request is waiting, the new date, or that it was declined"
       ],
-      "release": "v1.0.4",
+      "release": "v1.1.0",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_studenthub",
