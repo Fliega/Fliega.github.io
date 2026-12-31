@@ -303,6 +303,19 @@
         "Client portal with progress, codes, invitations and completion report",
         "Web services and events for a connection to a CRM or shop"
       ]
+    },
+    "moodle-report_complianceplus": {
+      "title": "CompliancePlus",
+      "category": "Admin & Dev Utilities",
+      "summary": "Training reports without SQL: drag-and-drop builder, recertification and expiry tracking, signed audit packets as PDF and CSV, alerts, scheduled reports and webhooks.",
+      "features": [
+        "Builder for profile, course, completion, grade, certificate and seat time fields, with a preview of real data",
+        "Validity periods by course, with overdue status and renewals within 30, 60 or 90 days",
+        "Audit packets with checksums and a signature, and a page that finds later changes",
+        "Alerts for inactivity, late grading and expiry, and reports sent on fixed days",
+        "Signed JSON webhooks, only to hosts that an administrator allows",
+        "Assigned cohorts, so that a department or client manager reports on their own people only"
+      ]
     }
   }
 }
