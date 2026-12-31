@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T11:27:54Z",
+  "generated": "2026-12-31T11:57:24Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -120,7 +120,7 @@
         "Evidence in the review: the passage that proves the answer",
         "Reading report with times and marked passages, and import of QTI packages"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-quizaccess_case",
@@ -252,7 +252,7 @@
         "Tabs that open after a time or an answer, kept on the server until then",
         "Watermark that can be switched off for the site, a quiz or one exhibit"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_exhibit",
