@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T10:44:46Z",
+  "generated": "2026-12-31T11:01:36Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -109,6 +109,38 @@
       "icon_tile": false
     },
     {
+      "slug": "moodle-quizaccess_case",
+      "component": "quizaccess_case",
+      "title": "Case Study Workspace",
+      "category": "Assessment & Question Types",
+      "summary": "Split screen for the Moodle quiz: the exhibit on the left, its questions on the right. With time limits and locks for single pages. Needs Exhibit.",
+      "features": [
+        "Line between both panes that moves by mouse, touch or keyboard",
+        "Time limit for a page with extra time, and pages that close when they are left, checked by the server",
+        "Evidence in the review: the passage that proves the answer",
+        "Reading report with times and marked passages, and import of QTI packages"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-quizaccess_case",
+      "releases_url": "https://github.com/Fliega/moodle-quizaccess_case/releases",
+      "topics": [
+        "case-study",
+        "education",
+        "exam",
+        "moodle",
+        "moodle-plugin",
+        "moodle-quizaccess",
+        "qti",
+        "quiz",
+        "split-screen"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-quizaccess_case.svg",
+      "icon_tile": true
+    },
+    {
       "slug": "moodle-qtype_unichem",
       "component": "qtype_unichem",
       "title": "Chemistry",
@@ -213,13 +245,12 @@
       "component": "qtype_exhibit",
       "title": "Exhibit",
       "category": "Assessment & Question Types",
-      "summary": "Moodle question type: case material in tabs (texts, tables, PDF, pictures, film) with highlighter, notes, late tabs and watermark. Works with quizaccess_case.",
+      "summary": "Case material for quizzes in tabs: patient charts, tables, PDF files, pictures and film. Learners highlight and take notes, and any question type can follow. Works together with the Case Study Workspace.",
       "features": [
-        "Choose a template or drop files on the page. A PDF file, pictures or a CSV file become tabs by themselves",
-        "Type straight into the text or the table. A table copied from a spreadsheet can be pasted",
-        "See each tab as learners see it with one click, and take back a deletion",
-        "Only the name of the question and the tabs are on the page. Everything else has a default and is under More options",
-        "Highlighter in three colours, striking out, and a note pad. Both are saved with the attempt, also by autosave"
+        "Templates, dropped files and tables pasted from a spreadsheet",
+        "Highlighter, notes, calculator, reference ranges and reading aloud",
+        "Tabs that open after a time or an answer, kept on the server until then",
+        "Watermark that can be switched off for the site, a quiz or one exhibit"
       ],
       "release": "v1.0.0",
       "maturity": "stable",
@@ -608,39 +639,6 @@
       "updated": "2026-12-27",
       "icon": "assets/icons/moodle-qtype_timeline.svg",
       "icon_tile": false
-    },
-    {
-      "slug": "moodle-quizaccess_case",
-      "component": "quizaccess_case",
-      "title": "Case study workspace",
-      "category": "Exam Security & Proctoring",
-      "summary": "Moodle quiz rule: exhibits next to the questions, time limits and locks for pages, evidence in the review, reading report and QTI import. Needs qtype_exhibit.",
-      "features": [
-        "Exhibit on the left, questions on the right. Learners move the line between them by mouse, touch or keyboard",
-        "An exhibit can stay for the following pages, for cases with one question on each screen",
-        "On a small screen, exhibit and questions take turns",
-        "Questions are never moved in the page, so editors, graphs, drawings and external tools keep working",
-        "Time limit for a page, with its own countdown. When it is over, the answers are saved and the next page opens"
-      ],
-      "release": "v1.0.0",
-      "maturity": "stable",
-      "moodle": "4.5–5.3",
-      "repo_url": "https://github.com/Fliega/moodle-quizaccess_case",
-      "releases_url": "https://github.com/Fliega/moodle-quizaccess_case/releases",
-      "topics": [
-        "case-study",
-        "education",
-        "exam",
-        "moodle",
-        "moodle-plugin",
-        "moodle-quizaccess",
-        "qti",
-        "quiz",
-        "split-screen"
-      ],
-      "updated": "2026-12-31",
-      "icon": "assets/icons/moodle-quizaccess_case.svg",
-      "icon_tile": true
     },
     {
       "slug": "moodle-local_quiztimersync",
