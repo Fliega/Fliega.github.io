@@ -232,7 +232,7 @@ svg.fill { fill: currentColor; stroke: none; }
   animation: fade .2s var(--ease);
 }
 .drawer {
-  position: fixed; top: 0; right: 0; bottom: 0; z-index: 50; width: min(560px, 100%);
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 50; width: min(680px, 100%);
   display: flex; flex-direction: column;
   background: var(--surface); border-left: 1px solid var(--line);
   box-shadow: -24px 0 48px -24px rgba(0, 0, 0, .5);
@@ -244,6 +244,8 @@ svg.fill { fill: currentColor; stroke: none; }
 .drawer-head .close { margin-left: auto; }
 .drawer-body { padding: 24px; overflow-y: auto; }
 .drawer-body h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 28px 0 10px; }
+.drawing { display: block; width: 100%; height: auto; margin-bottom: 20px; }
+.drawing[hidden] { display: none; }
 .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .d-summary { font-size: 15.5px; color: var(--text); margin: 16px 0 0; }
 .features { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }

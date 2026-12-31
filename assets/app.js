@@ -187,6 +187,20 @@ function update(patch) {
 
 /* Drawer */
 
+let drawing = null;
+
+function showDrawing() {
+  const img = $('d-drawing');
+  img.hidden = !drawing;
+  if (!drawing) {
+    img.removeAttribute('src');
+    return;
+  }
+  img.width = drawing.width;
+  img.height = drawing.height;
+  img.src = drawing[document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'];
+}
+
 function featureItem(text) {
   const m = /^([^.:]{3,60})[.:]\s+(.+)$/.exec(text);
   return el('li', {}, m ? [el('strong', {}, m[1]), `. ${m[2]}`] : text);
@@ -201,6 +215,8 @@ function openDrawer(slug, { push = true } = {}) {
   const img = $('d-icon');
   img.src = p.icon;
   img.className = `icon lg${p.icon_tile ? ' tile' : ''}`;
+  drawing = p.drawing || null;
+  showDrawing();
   $('d-title').textContent = p.title;
   $('d-component').textContent = p.component;
   $('d-meta').replaceChildren(
@@ -279,6 +295,7 @@ function toggleTheme() {
   document.documentElement.dataset.theme = next;
   try { localStorage.setItem('theme', next); } catch { /* private mode */ }
   applyThemeLabel();
+  showDrawing();
 }
 
 /* Wiring */

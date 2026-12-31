@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T11:57:24Z",
+  "generated": "2026-12-31T13:26:10Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -38,9 +38,15 @@
         "randomised-questions",
         "stack"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_algebrapro.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_algebrapro-light.svg",
+        "dark": "assets/drawings/moodle-qtype_algebrapro-dark.svg",
+        "width": 1000,
+        "height": 536
+      }
     },
     {
       "slug": "moodle-qtype_annotate",
@@ -71,9 +77,15 @@
         "quiz",
         "text-annotation"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_annotate.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_annotate-light.svg",
+        "dark": "assets/drawings/moodle-qtype_annotate-dark.svg",
+        "width": 1000,
+        "height": 490
+      }
     },
     {
       "slug": "moodle-qtype_unibio",
@@ -104,9 +116,15 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_unibio.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_unibio-light.svg",
+        "dark": "assets/drawings/moodle-qtype_unibio-dark.svg",
+        "width": 1000,
+        "height": 548
+      }
     },
     {
       "slug": "moodle-quizaccess_case",
@@ -138,7 +156,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-quizaccess_case.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-quizaccess_case-light.svg",
+        "dark": "assets/drawings/moodle-quizaccess_case-dark.svg",
+        "width": 1000,
+        "height": 520
+      }
     },
     {
       "slug": "moodle-qtype_unichem",
@@ -170,9 +194,15 @@
         "spectroscopy",
         "stoichiometry"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_unichem.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_unichem-light.svg",
+        "dark": "assets/drawings/moodle-qtype_unichem-dark.svg",
+        "width": 1000,
+        "height": 556
+      }
     },
     {
       "slug": "moodle-qtype_confidence",
@@ -203,9 +233,15 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_confidence.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_confidence-light.svg",
+        "dark": "assets/drawings/moodle-qtype_confidence-dark.svg",
+        "width": 1000,
+        "height": 556
+      }
     },
     {
       "slug": "moodle-qtype_studylab",
@@ -238,7 +274,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_studylab.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_studylab-light.svg",
+        "dark": "assets/drawings/moodle-qtype_studylab-dark.svg",
+        "width": 1000,
+        "height": 548
+      }
     },
     {
       "slug": "moodle-qtype_exhibit",
@@ -270,7 +312,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_exhibit.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_exhibit-light.svg",
+        "dark": "assets/drawings/moodle-qtype_exhibit-dark.svg",
+        "width": 1000,
+        "height": 500
+      }
     },
     {
       "slug": "moodle-local_gradeflow",
@@ -301,11 +349,17 @@
         "moodle-plugin",
         "rubrics"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "path": "gradeflow",
       "source_url": "https://github.com/Fliega/MMSS/tree/main/gradeflow",
       "icon": "assets/icons/moodle-local_gradeflow.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_gradeflow-light.svg",
+        "dark": "assets/drawings/moodle-local_gradeflow-dark.svg",
+        "width": 1000,
+        "height": 500
+      }
     },
     {
       "slug": "moodle-qtype_graphplot",
@@ -338,7 +392,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_graphplot.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_graphplot-light.svg",
+        "dark": "assets/drawings/moodle-qtype_graphplot-dark.svg",
+        "width": 1000,
+        "height": 560
+      }
     },
     {
       "slug": "moodle-local_icpro",
@@ -373,9 +433,15 @@
         "quiz",
         "rubric"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_icpro.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_icpro-light.svg",
+        "dark": "assets/drawings/moodle-local_icpro-dark.svg",
+        "width": 1000,
+        "height": 566
+      }
     },
     {
       "slug": "moodle-qtype_mediatag",
@@ -406,9 +472,15 @@
         "video-annotation",
         "webvtt"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_mediatag.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_mediatag-light.svg",
+        "dark": "assets/drawings/moodle-qtype_mediatag-dark.svg",
+        "width": 1000,
+        "height": 510
+      }
     },
     {
       "slug": "moodle-qtype_multistage",
@@ -439,9 +511,15 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_multistage.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_multistage-light.svg",
+        "dark": "assets/drawings/moodle-qtype_multistage-dark.svg",
+        "width": 1000,
+        "height": 530
+      }
     },
     {
       "slug": "moodle-mod_peercheck",
@@ -471,9 +549,15 @@
         "peer-feedback",
         "peer-review"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_peercheck.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_peercheck-light.svg",
+        "dark": "assets/drawings/moodle-mod_peercheck-dark.svg",
+        "width": 1000,
+        "height": 540
+      }
     },
     {
       "slug": "moodle-quiz_psychometrics",
@@ -505,7 +589,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-quiz_psychometrics.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-quiz_psychometrics-light.svg",
+        "dark": "assets/drawings/moodle-quiz_psychometrics-dark.svg",
+        "width": 1000,
+        "height": 584
+      }
     },
     {
       "slug": "moodle-qtype_scenario",
@@ -536,9 +626,15 @@
         "quiz",
         "simulation"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_scenario.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_scenario-light.svg",
+        "dark": "assets/drawings/moodle-qtype_scenario-dark.svg",
+        "width": 1000,
+        "height": 560
+      }
     },
     {
       "slug": "moodle-qtype_sketch",
@@ -569,9 +665,15 @@
         "question-type",
         "quiz"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_sketch.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_sketch-light.svg",
+        "dark": "assets/drawings/moodle-qtype_sketch-dark.svg",
+        "width": 1000,
+        "height": 536
+      }
     },
     {
       "slug": "moodle-qtype_sandbox",
@@ -603,9 +705,15 @@
         "sqlite",
         "webassembly"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_sandbox.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_sandbox-light.svg",
+        "dark": "assets/drawings/moodle-qtype_sandbox-dark.svg",
+        "width": 1000,
+        "height": 596
+      }
     },
     {
       "slug": "moodle-qtype_timeline",
@@ -636,9 +744,15 @@
         "quiz",
         "timeline"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qtype_timeline.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-qtype_timeline-light.svg",
+        "dark": "assets/drawings/moodle-qtype_timeline-dark.svg",
+        "width": 1000,
+        "height": 570
+      }
     },
     {
       "slug": "moodle-local_quiztimersync",
@@ -668,9 +782,15 @@
         "quiz-overrides",
         "timer"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_quiztimersync.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_quiztimersync-light.svg",
+        "dark": "assets/drawings/moodle-local_quiztimersync-dark.svg",
+        "width": 1000,
+        "height": 450
+      }
     },
     {
       "slug": "moodle-quizaccess_shield",
@@ -701,9 +821,15 @@
         "quiz",
         "watermarking"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-quizaccess_shield.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-quizaccess_shield-light.svg",
+        "dark": "assets/drawings/moodle-quizaccess_shield-dark.svg",
+        "width": 1000,
+        "height": 540
+      }
     },
     {
       "slug": "moodle-mod_academicsurvey",
@@ -734,9 +860,15 @@
         "research",
         "survey"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_academicsurvey.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_academicsurvey-light.svg",
+        "dark": "assets/drawings/moodle-mod_academicsurvey-dark.svg",
+        "width": 1000,
+        "height": 554
+      }
     },
     {
       "slug": "moodle-local_aibridge",
@@ -768,9 +900,15 @@
         "self-hosted",
         "xapi"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_aibridge.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_aibridge-light.svg",
+        "dark": "assets/drawings/moodle-local_aibridge-dark.svg",
+        "width": 1000,
+        "height": 510
+      }
     },
     {
       "slug": "moodle-local_annotator",
@@ -801,9 +939,15 @@
         "note-taking",
         "social-annotation"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_annotator.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_annotator-light.svg",
+        "dark": "assets/drawings/moodle-local_annotator-dark.svg",
+        "width": 1000,
+        "height": 520
+      }
     },
     {
       "slug": "moodle-mod_collabwhiteboard",
@@ -833,9 +977,15 @@
         "sticky-notes",
         "whiteboard"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_collabwhiteboard.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_collabwhiteboard-light.svg",
+        "dark": "assets/drawings/moodle-mod_collabwhiteboard-dark.svg",
+        "width": 1000,
+        "height": 560
+      }
     },
     {
       "slug": "moodle-mod_collabspace",
@@ -870,7 +1020,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_collabspace.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_collabspace-light.svg",
+        "dark": "assets/drawings/moodle-mod_collabspace-dark.svg",
+        "width": 1000,
+        "height": 564
+      }
     },
     {
       "slug": "moodle-local_coursearchitect",
@@ -899,9 +1055,15 @@
         "question-bank",
         "rubrics"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_coursearchitect.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_coursearchitect-light.svg",
+        "dark": "assets/drawings/moodle-local_coursearchitect-dark.svg",
+        "width": 1000,
+        "height": 516
+      }
     },
     {
       "slug": "moodle-local_courseforge",
@@ -932,11 +1094,17 @@
         "moodle-plugin",
         "rubrics"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "path": "courseforge",
       "source_url": "https://github.com/Fliega/MMSS/tree/main/courseforge",
       "icon": "assets/icons/moodle-local_courseforge.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_courseforge-light.svg",
+        "dark": "assets/drawings/moodle-local_courseforge-dark.svg",
+        "width": 1000,
+        "height": 500
+      }
     },
     {
       "slug": "moodle-mod_hotspot",
@@ -966,9 +1134,15 @@
         "moodle-plugin",
         "pdf"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_hotspot.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_hotspot-light.svg",
+        "dark": "assets/drawings/moodle-mod_hotspot-dark.svg",
+        "width": 1000,
+        "height": 560
+      }
     },
     {
       "slug": "moodle-filter_lumina",
@@ -1000,7 +1174,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-filter_lumina.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-filter_lumina-light.svg",
+        "dark": "assets/drawings/moodle-filter_lumina-dark.svg",
+        "width": 1000,
+        "height": 490
+      }
     },
     {
       "slug": "moodle-mod_lumina",
@@ -1032,7 +1212,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_lumina.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_lumina-light.svg",
+        "dark": "assets/drawings/moodle-mod_lumina-dark.svg",
+        "width": 1000,
+        "height": 608
+      }
     },
     {
       "slug": "moodle-local_oercourses",
@@ -1064,9 +1250,15 @@
         "oer",
         "open-educational-resources"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_oercourses.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_oercourses-light.svg",
+        "dark": "assets/drawings/moodle-local_oercourses-dark.svg",
+        "width": 1000,
+        "height": 560
+      }
     },
     {
       "slug": "moodle-mod_opencastvideo",
@@ -1099,9 +1291,15 @@
         "transcript",
         "video"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_opencastvideo.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_opencastvideo-light.svg",
+        "dark": "assets/drawings/moodle-mod_opencastvideo-dark.svg",
+        "width": 1000,
+        "height": 520
+      }
     },
     {
       "slug": "moodle-assignfeedback_quickclip",
@@ -1131,9 +1329,15 @@
         "moodle-plugin",
         "screen-capture"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-assignfeedback_quickclip.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-assignfeedback_quickclip-light.svg",
+        "dark": "assets/drawings/moodle-assignfeedback_quickclip-dark.svg",
+        "width": 1000,
+        "height": 512
+      }
     },
     {
       "slug": "moodle-local_readassist",
@@ -1165,9 +1369,15 @@
         "text-to-speech",
         "wcag"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_readassist.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_readassist-light.svg",
+        "dark": "assets/drawings/moodle-local_readassist-dark.svg",
+        "width": 1000,
+        "height": 560
+      }
     },
     {
       "slug": "moodle-local_studenthub",
@@ -1200,7 +1410,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_studenthub.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_studenthub-light.svg",
+        "dark": "assets/drawings/moodle-local_studenthub-dark.svg",
+        "width": 1000,
+        "height": 546
+      }
     },
     {
       "slug": "moodle-mod_studynote",
@@ -1228,9 +1444,15 @@
         "moodle-plugin",
         "note-taking"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_studynote.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_studynote-light.svg",
+        "dark": "assets/drawings/moodle-mod_studynote-dark.svg",
+        "width": 1000,
+        "height": 530
+      }
     },
     {
       "slug": "moodle-format_atlas",
@@ -1263,9 +1485,15 @@
         "progress-tracking",
         "spaced-repetition"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-format_atlas.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-format_atlas-light.svg",
+        "dark": "assets/drawings/moodle-format_atlas-dark.svg",
+        "width": 1000,
+        "height": 612
+      }
     },
     {
       "slug": "moodle-format_lumina",
@@ -1294,7 +1522,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-format_lumina.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-format_lumina-light.svg",
+        "dark": "assets/drawings/moodle-format_lumina-dark.svg",
+        "width": 1000,
+        "height": 572
+      }
     },
     {
       "slug": "moodle-format_pathway",
@@ -1325,9 +1559,15 @@
         "progress-tracking",
         "spaced-repetition"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-format_pathway.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-format_pathway-light.svg",
+        "dark": "assets/drawings/moodle-format_pathway-dark.svg",
+        "width": 1000,
+        "height": 520
+      }
     },
     {
       "slug": "moodle-format_skilltree",
@@ -1358,9 +1598,15 @@
         "progress-tracking",
         "skill-tree"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-format_skilltree.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-format_skilltree-light.svg",
+        "dark": "assets/drawings/moodle-format_skilltree-dark.svg",
+        "width": 1000,
+        "height": 590
+      }
     },
     {
       "slug": "moodle-block_spacedeck",
@@ -1390,9 +1636,15 @@
         "retrieval-practice",
         "spaced-repetition"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-block_spacedeck.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-block_spacedeck-light.svg",
+        "dark": "assets/drawings/moodle-block_spacedeck-dark.svg",
+        "width": 1000,
+        "height": 550
+      }
     },
     {
       "slug": "moodle-qbank_academictoolkit",
@@ -1423,9 +1675,15 @@
         "moodle-qbank",
         "question-bank"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-qbank_academictoolkit.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-qbank_academictoolkit-light.svg",
+        "dark": "assets/drawings/moodle-qbank_academictoolkit-dark.svg",
+        "width": 1000,
+        "height": 560
+      }
     },
     {
       "slug": "moodle-tool_certledger",
@@ -1457,9 +1715,15 @@
         "sd-jwt",
         "verifiable-credentials"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-tool_certledger.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-tool_certledger-light.svg",
+        "dark": "assets/drawings/moodle-tool_certledger-dark.svg",
+        "width": 1000,
+        "height": 550
+      }
     },
     {
       "slug": "moodle-report_complianceplus",
@@ -1492,7 +1756,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-report_complianceplus.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-report_complianceplus-light.svg",
+        "dark": "assets/drawings/moodle-report_complianceplus-dark.svg",
+        "width": 1000,
+        "height": 532
+      }
     },
     {
       "slug": "moodle-tool_configkeeper",
@@ -1523,9 +1793,15 @@
         "staging",
         "sysadmin"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-tool_configkeeper.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-tool_configkeeper-light.svg",
+        "dark": "assets/drawings/moodle-tool_configkeeper-dark.svg",
+        "width": 1000,
+        "height": 520
+      }
     },
     {
       "slug": "moodle-local_confluencebridge",
@@ -1556,9 +1832,15 @@
         "oauth2",
         "permissions"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-local_confluencebridge.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_confluencebridge-light.svg",
+        "dark": "assets/drawings/moodle-local_confluencebridge-dark.svg",
+        "width": 1000,
+        "height": 510
+      }
     },
     {
       "slug": "moodle-mod_certledger",
@@ -1585,9 +1867,15 @@
         "moodle-mod",
         "moodle-plugin"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-mod_certledger.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-mod_certledger-light.svg",
+        "dark": "assets/drawings/moodle-mod_certledger-dark.svg",
+        "width": 1000,
+        "height": 548
+      }
     },
     {
       "slug": "moodle-local_pulseboard",
@@ -1618,11 +1906,17 @@
         "moodle-plugin",
         "rubrics"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "path": "pulseboard",
       "source_url": "https://github.com/Fliega/MMSS/tree/main/pulseboard",
       "icon": "assets/icons/moodle-local_pulseboard.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_pulseboard-light.svg",
+        "dark": "assets/drawings/moodle-local_pulseboard-dark.svg",
+        "width": 1000,
+        "height": 500
+      }
     },
     {
       "slug": "moodle-availability_icpro",
@@ -1646,9 +1940,15 @@
         "moodle-plugin",
         "restrict-access"
       ],
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-availability_icpro.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-availability_icpro-light.svg",
+        "dark": "assets/drawings/moodle-availability_icpro-dark.svg",
+        "width": 1000,
+        "height": 460
+      }
     },
     {
       "slug": "moodle-enrol_seatvoucher",
@@ -1679,7 +1979,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-enrol_seatvoucher.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-enrol_seatvoucher-light.svg",
+        "dark": "assets/drawings/moodle-enrol_seatvoucher-dark.svg",
+        "width": 1000,
+        "height": 496
+      }
     },
     {
       "slug": "moodle-tool_semesterprep",
@@ -1709,7 +2015,13 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-tool_semesterprep.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-tool_semesterprep-light.svg",
+        "dark": "assets/drawings/moodle-tool_semesterprep-dark.svg",
+        "width": 1000,
+        "height": 556
+      }
     },
     {
       "slug": "moodle-tool_siteguardian",
@@ -1739,9 +2051,15 @@
         "moodle-tool",
         "storage-cleanup"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-tool_siteguardian.svg",
-      "icon_tile": false
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-tool_siteguardian-light.svg",
+        "dark": "assets/drawings/moodle-tool_siteguardian-dark.svg",
+        "width": 1000,
+        "height": 540
+      }
     },
     {
       "slug": "moodle-tool_turbo",
@@ -1772,9 +2090,15 @@
         "performance",
         "redis"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "icon": "assets/icons/moodle-tool_turbo.svg",
-      "icon_tile": true
+      "icon_tile": true,
+      "drawing": {
+        "light": "assets/drawings/moodle-tool_turbo-light.svg",
+        "dark": "assets/drawings/moodle-tool_turbo-dark.svg",
+        "width": 1000,
+        "height": 516
+      }
     }
   ]
 }

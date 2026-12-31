@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- qtype_timeline icon. @copyright 2026 Fliega {@link https://github.com/Fliega} @license GPL v3 or later -->
+<!-- qtype_timeline icon. @copyright 2026 Fliega {@link http://fliega.com} @license GPL v3 or later -->
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f6cbf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" preserveAspectRatio="xMinYMid meet">
   <line x1="2" y1="19" x2="22" y2="19"/>
   <line x1="5" y1="17" x2="5" y2="21"/>

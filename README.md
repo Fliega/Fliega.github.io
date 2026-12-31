@@ -10,7 +10,8 @@ Source of the static showcase for Fliega's open-source Moodle plugins, served wi
 | `data/plugins.json` | Generated catalog: one entry per public plugin repository. |
 | `data/overrides.json` | Hand-maintained corrections (title, category, summary, features, featured, include/exclude). |
 | `assets/icons/` | Plugin icons, copied from each repository's `pix/icon.svg` or `pix/icon.png`, or generated. |
-| `scripts/build_catalog.py` | Rebuilds the catalog and icons from the GitHub API. |
+| `assets/drawings/` | Header drawings for the detail view, copied from `docs/images/hero-light.svg` and `hero-dark.svg` of each repository. |
+| `scripts/build_catalog.py` | Rebuilds the catalog, icons and drawings from the GitHub API. |
 | `tests/` | Unit tests for the catalog builder, static checks for the page, and tests for the front-end helpers. |
 | `.github/workflows/sync-catalog.yml` | Rebuilds the catalog daily, on demand, and when a plugin is published. |
 
@@ -65,7 +66,7 @@ a plugin's release process can send right after the repository goes public:
 gh api repos/Fliega/Fliega.github.io/dispatches -f event_type=plugin-published
 ```
 
-The workflow commits only when the catalog or an icon actually changed.
+The workflow commits only when the catalog or a picture actually changed.
 
 ## Local preview
 
