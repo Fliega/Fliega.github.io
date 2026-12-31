@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T13:26:10Z",
+  "generated": "2026-12-31T18:55:54Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -374,7 +374,7 @@
         "Bar charts, box plots and pie charts",
         "Region and inequality shading with solid or dashed boundaries"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_graphplot",
@@ -456,7 +456,7 @@
         "Penalty for stray markers, and distractor events with their own feedback",
         "Timeline with waveform and draggable markers, and a table for typing exact times"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_mediatag",
@@ -495,7 +495,7 @@
         "Validation while editing: empty or duplicated names, rules that are never reached, invalid values and patterns, loops and unreachable stages are marked next to the field and in the flow map. The server checks the same rules on save",
         "Rules: always, score at least or below a value, answer matches a pattern, or an expression over the variables. The first match applies. Rules can set variables and carry a penalty"
       ],
-      "release": "v1.1.0",
+      "release": "v1.1.1",
       "maturity": "stable",
       "moodle": "5.1–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_multistage",
@@ -805,7 +805,7 @@
         "Extension and automation signals: interface elements added to the page, known solver extensions from a registry that the institution maintains, browsers controlled by automation software, and answers selected by script",
         "Behaviour: copy, leave and paste sequences, large pastes into empty answers, typing that resembles transcription, answers faster than reading, unusual pointer paths"
       ],
-      "release": "v3.1.0",
+      "release": "v3.1.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-quizaccess_shield",
@@ -883,7 +883,7 @@
         "Request routing: rate limit, replacement of personal data, cache, a fast and a large model, and a fallback backend",
         "Cache: identical prompts, and tutor questions with the same meaning about the same page, are answered without another model call. Personal drafts are not cached"
       ],
-      "release": "v1.0.6",
+      "release": "v1.0.7",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_aibridge",
@@ -1078,7 +1078,7 @@
         "Redaction of personal data, and allowances for cost and items per role",
         "Audit ledger with verification and CSV export"
       ],
-      "release": "v1.1.0",
+      "release": "v1.1.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
@@ -1156,7 +1156,7 @@
         "Large view with zoom for every picture",
         "Readers see only what they may open themselves"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-filter_lumina",
@@ -1194,7 +1194,7 @@
         "Before and after: two pictures under one divider",
         "Location data removed from every photo; approval by teachers, groups, grades and completion"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_lumina",
@@ -1233,7 +1233,7 @@
         "Resulting licence for courses with several sources; combinations that cannot be mixed are refused",
         "Licence scan before a repository is added, and weekly checks afterwards"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_oercourses",
@@ -1352,7 +1352,7 @@
         "Reading player in the Moodle App",
         "Fonts for easier reading, wider text spacing, colour tints, bionic reading and a speed reader"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_readassist",
@@ -1392,7 +1392,7 @@
         "A switcher for people with more than one view",
         "Students select Ask for more time at the deadline of an assignment in their timeline, choose a day and may add an explanation. The deadline then shows that the request is waiting, the new date, or that it was declined"
       ],
-      "release": "v1.1.0",
+      "release": "v1.1.1",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_studenthub",
@@ -1739,7 +1739,7 @@
         "Signed JSON webhooks, only to hosts that an administrator allows",
         "Assigned cohorts, so that a department or client manager reports on their own people only"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-report_complianceplus",
@@ -1777,7 +1777,7 @@
         "Export and import as a JSON file; secrets are included only when a passphrase is given",
         "Optional nightly snapshot, off by default"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_configkeeper",
@@ -1816,7 +1816,7 @@
         "Dry run mode that reads from Confluence but writes nothing",
         "Activity log with the result of every sync and the reason for warnings and errors"
       ],
-      "release": "v0.2.0",
+      "release": "v0.2.1",
       "maturity": "beta",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_confluencebridge",
@@ -1890,7 +1890,7 @@
         "Dashboards for categories and the site, with PDF and CSV export",
         "No model is trained; the figures are calculated on the Moodle server"
       ],
-      "release": "v1.1.0",
+      "release": "v1.1.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
@@ -2074,7 +2074,7 @@
         "Bottleneck profiler: slowest page types and components from a sample of page views, by 95th percentile, database time and memory",
         "Server blueprint: recommended php.ini, redis.conf and database settings, sized from the measured memory"
       ],
-      "release": "v1.0.6",
+      "release": "v1.0.7",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_turbo",
