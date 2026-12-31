@@ -258,6 +258,39 @@
         "Upload of camera and slides from the browser, with chapters suggested from the slides",
         "Podcast address, guest links with an end, and signed addresses for the video files"
       ]
+    },
+    "moodle-mod_lumina": {
+      "title": "Lumina Gallery",
+      "category": "AI & Study Tools",
+      "summary": "A picture wall for the whole class: learners share photos, pin notes to the exact point of a picture and review the work of others. Works together with the Lumina course format and the Lumina filter.",
+      "features": [
+        "Shared gallery, gallery with peer reviews, or blind exhibition with names hidden until a date",
+        "Notes and answers pinned to a point of the picture, in a large view with zoom and slideshow",
+        "Before and after: two pictures under one divider",
+        "Location data removed from every photo; approval by teachers, groups, grades and completion"
+      ]
+    },
+    "moodle-format_lumina": {
+      "title": "Lumina course format",
+      "category": "Course Formats & Blocks",
+      "summary": "A course page with a banner, the progress of the learner and a picture card for each section. Shows the newest pictures of Lumina galleries, if the Lumina Gallery is installed.",
+      "features": [
+        "Banner with a picture or a silent video",
+        "One button that leads to the next activity",
+        "Card for each section with cover, description and progress",
+        "The usual Moodle editor for teachers, and back to any other format without losing anything"
+      ]
+    },
+    "moodle-filter_lumina": {
+      "title": "Lumina filter",
+      "category": "AI & Study Tools",
+      "summary": "A short code turns pictures in pages, books, labels and forum posts into a gallery. Needs the Lumina Gallery.",
+      "features": [
+        "Wall, carousel with depth, or before and after",
+        "Pictures of the text itself, of a folder or of a Lumina gallery",
+        "Large view with zoom for every picture",
+        "Readers see only what they may open themselves"
+      ]
     }
   }
 }

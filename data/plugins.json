@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T01:25:28Z",
+  "generated": "2026-12-31T02:03:26Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -875,6 +875,70 @@
       "icon_tile": false
     },
     {
+      "slug": "moodle-filter_lumina",
+      "component": "filter_lumina",
+      "title": "Lumina filter",
+      "category": "AI & Study Tools",
+      "summary": "A short code turns pictures in pages, books, labels and forum posts into a gallery. Needs the Lumina Gallery.",
+      "features": [
+        "Wall, carousel with depth, or before and after",
+        "Pictures of the text itself, of a folder or of a Lumina gallery",
+        "Large view with zoom for every picture",
+        "Readers see only what they may open themselves"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-filter_lumina",
+      "releases_url": "https://github.com/Fliega/moodle-filter_lumina/releases",
+      "topics": [
+        "before-after",
+        "carousel",
+        "education",
+        "gallery",
+        "masonry",
+        "moodle",
+        "moodle-filter",
+        "moodle-plugin",
+        "shortcode"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-filter_lumina.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-mod_lumina",
+      "component": "mod_lumina",
+      "title": "Lumina Gallery",
+      "category": "AI & Study Tools",
+      "summary": "A picture wall for the whole class: learners share photos, pin notes to the exact point of a picture and review the work of others. Works together with the Lumina course format and the Lumina filter.",
+      "features": [
+        "Shared gallery, gallery with peer reviews, or blind exhibition with names hidden until a date",
+        "Notes and answers pinned to a point of the picture, in a large view with zoom and slideshow",
+        "Before and after: two pictures under one divider",
+        "Location data removed from every photo; approval by teachers, groups, grades and completion"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-mod_lumina",
+      "releases_url": "https://github.com/Fliega/moodle-mod_lumina/releases",
+      "topics": [
+        "annotation",
+        "education",
+        "gallery",
+        "lightbox",
+        "moodle",
+        "moodle-mod",
+        "moodle-plugin",
+        "peer-review",
+        "photography"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-mod_lumina.svg",
+      "icon_tile": false
+    },
+    {
       "slug": "moodle-local_oercourses",
       "component": "local_oercourses",
       "title": "OER course generator",
@@ -1105,6 +1169,35 @@
       ],
       "updated": "2026-12-30",
       "icon": "assets/icons/moodle-format_atlas.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-format_lumina",
+      "component": "format_lumina",
+      "title": "Lumina course format",
+      "category": "Course Formats & Blocks",
+      "summary": "A course page with a banner, the progress of the learner and a picture card for each section. Shows the newest pictures of Lumina galleries, if the Lumina Gallery is installed.",
+      "features": [
+        "Banner with a picture or a silent video",
+        "One button that leads to the next activity",
+        "Card for each section with cover, description and progress",
+        "The usual Moodle editor for teachers, and back to any other format without losing anything"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-format_lumina",
+      "releases_url": "https://github.com/Fliega/moodle-format_lumina/releases",
+      "topics": [
+        "cards",
+        "course-format",
+        "education",
+        "moodle",
+        "moodle-format",
+        "moodle-plugin"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-format_lumina.svg",
       "icon_tile": false
     },
     {
