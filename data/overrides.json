@@ -316,6 +316,18 @@
         "Signed JSON webhooks, only to hosts that an administrator allows",
         "Assigned cohorts, so that a department or client manager reports on their own people only"
       ]
+    },
+    "moodle-tool_semesterprep": {
+      "title": "Semester Prep",
+      "category": "Admin & Dev Utilities",
+      "summary": "Prepares courses for a new term: finds broken links and accessibility issues, moves all dates around holidays, and changes many activities on one page. Every change can be undone.",
+      "features": [
+        "13 rules for links, accessibility, structure and dates, with a score and a next step",
+        "Dates moved to a new term with a preview and academic calendars",
+        "Visibility, completion, late work, maximum grades and weights in one table",
+        "Undo for every change, without touching what somebody changed since then",
+        "List of all courses of a category, and reminders to teachers before the start"
+      ]
     }
   }
 }

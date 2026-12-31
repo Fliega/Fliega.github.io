@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T08:56:24Z",
+  "generated": "2026-12-31T09:23:31Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1583,6 +1583,36 @@
       ],
       "updated": "2026-12-31",
       "icon": "assets/icons/moodle-enrol_seatvoucher.svg",
+      "icon_tile": false
+    },
+    {
+      "slug": "moodle-tool_semesterprep",
+      "component": "tool_semesterprep",
+      "title": "Semester Prep",
+      "category": "Admin & Dev Utilities",
+      "summary": "Prepares courses for a new term: finds broken links and accessibility issues, moves all dates around holidays, and changes many activities on one page. Every change can be undone.",
+      "features": [
+        "13 rules for links, accessibility, structure and dates, with a score and a next step",
+        "Dates moved to a new term with a preview and academic calendars",
+        "Visibility, completion, late work, maximum grades and weights in one table",
+        "Undo for every change, without touching what somebody changed since then",
+        "List of all courses of a category, and reminders to teachers before the start"
+      ],
+      "release": "v1.0.0",
+      "maturity": "stable",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-tool_semesterprep",
+      "releases_url": "https://github.com/Fliega/moodle-tool_semesterprep/releases",
+      "topics": [
+        "accessibility",
+        "course-management",
+        "link-checker",
+        "moodle",
+        "moodle-plugin",
+        "moodle-tool"
+      ],
+      "updated": "2026-12-31",
+      "icon": "assets/icons/moodle-tool_semesterprep.svg",
       "icon_tile": false
     },
     {
