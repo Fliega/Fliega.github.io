@@ -341,6 +341,28 @@
         "Export under codes with a ready R script, SPSS syntax, a Winsteps file and a PDF report",
         "Optional worker for response models and curves, tried with 10,000 students"
       ]
+    },
+    "moodle-qtype_exhibit": {
+      "title": "Exhibit",
+      "category": "Assessment & Question Types",
+      "summary": "Case material for quizzes in tabs: patient charts, tables, PDF files, pictures and film. Learners highlight and take notes, and any question type can follow. Works together with the Case Study Workspace.",
+      "features": [
+        "Templates, dropped files and tables pasted from a spreadsheet",
+        "Highlighter, notes, calculator, reference ranges and reading aloud",
+        "Tabs that open after a time or an answer, kept on the server until then",
+        "Watermark that can be switched off for the site, a quiz or one exhibit"
+      ]
+    },
+    "moodle-quizaccess_case": {
+      "title": "Case Study Workspace",
+      "category": "Assessment & Question Types",
+      "summary": "Split screen for the Moodle quiz: the exhibit on the left, its questions on the right. With time limits and locks for single pages. Needs Exhibit.",
+      "features": [
+        "Line between both panes that moves by mouse, touch or keyboard",
+        "Time limit for a page with extra time, and pages that close when they are left, checked by the server",
+        "Evidence in the review: the passage that proves the answer",
+        "Reading report with times and marked passages, and import of QTI packages"
+      ]
     }
   }
 }
