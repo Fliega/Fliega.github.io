@@ -29,6 +29,7 @@ const MATURITY_RANK = { stable: 0, rc: 1, beta: 2, alpha: 3 };
 const $ = (id) => document.getElementById(id);
 const state = { category: 'all', q: '', sort: 'featured' };
 let plugins = [];
+let loaded = false;
 let lastFocus = null;
 
 function el(tag, props = {}, ...children) {
@@ -181,7 +182,8 @@ function readUrl() {
 
 function update(patch) {
   Object.assign(state, patch);
-  render();
+  // Before the catalog is there, the choice is only kept: "no plugins match" would be wrong.
+  if (loaded) render();
   syncUrl();
 }
 
@@ -253,6 +255,17 @@ function closeDrawer() {
   if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
 }
 
+// Slug in an address of the form #plugin=<slug>, which other sites link to. A cut address opens nothing.
+function slugFromHash() {
+  const m = /^#plugin=(.+)$/.exec(location.hash);
+  if (!m) return null;
+  try {
+    return decodeURIComponent(m[1]);
+  } catch {
+    return null;
+  }
+}
+
 function trapFocus(e) {
   const items = [...$('drawer').querySelectorAll('button, a[href]')].filter((n) => !n.closest('[hidden]'));
   if (!items.length) return;
@@ -269,16 +282,18 @@ function trapFocus(e) {
 
 async function copyCommand() {
   const text = $('d-cmd').textContent;
+  let done = true;
   try {
     await navigator.clipboard.writeText(text);
   } catch {
+    // Without the right to the clipboard the command stays selected, ready for the keyboard.
     const range = document.createRange();
     range.selectNodeContents($('d-cmd'));
     getSelection().removeAllRanges();
     getSelection().addRange(range);
-    document.execCommand('copy');
+    done = document.execCommand('copy');
   }
-  $('d-copy').textContent = 'Copied';
+  $('d-copy').textContent = done ? 'Copied' : 'Selected';
   setTimeout(() => { $('d-copy').textContent = 'Copy'; }, 1600);
 }
 
@@ -362,8 +377,8 @@ function bind() {
     }
   });
   window.addEventListener('hashchange', () => {
-    const m = /^#plugin=(.+)$/.exec(location.hash);
-    if (m) openDrawer(decodeURIComponent(m[1]), { push: false });
+    const slug = slugFromHash();
+    if (slug) openDrawer(slug, { push: false });
     else closeDrawer();
   });
 
@@ -374,8 +389,9 @@ async function init() {
   applyThemeLabel();
   bind();
   readUrl();
+  $('result-line').textContent = 'Loading the catalog…';
   try {
-    const res = await fetch('data/plugins.json', { cache: 'no-cache' });
+    const res = await fetch('data/plugins.json', { cache: 'no-cache', signal: AbortSignal.timeout(20000) });
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
     plugins = data.plugins.map((p, i) => ({ ...p, _i: i }));
@@ -387,11 +403,12 @@ async function init() {
     $('result-line').textContent = 'The plugin catalog could not be loaded. Please reload the page.';
     return;
   }
+  loaded = true;
   render();
   const pill = $('pills').querySelector('[aria-selected="true"]');
   if (pill) $('pills').scrollLeft = pill.offsetLeft - 14;
-  const m = /^#plugin=(.+)$/.exec(location.hash);
-  if (m) openDrawer(decodeURIComponent(m[1]), { push: false });
+  const slug = slugFromHash();
+  if (slug) openDrawer(slug, { push: false });
 }
 
 if (typeof document !== 'undefined') init();

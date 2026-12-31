@@ -2,7 +2,7 @@
 
 Tester: ______  Date: ______  Commit: ______  Browser: ______  Device: ______
 
-The showcase at <https://fliega.github.io/> is a static page. Two things can go wrong: the catalog holds wrong or
+The showcase at <https://fliega.com/> is a static page. Two things can go wrong: the catalog holds wrong or
 incomplete data, or the page shows it badly.
 
 ## Setup
@@ -31,7 +31,8 @@ Then open <http://localhost:8000/>. Opening `index.html` as a file does not work
 |---|---|---|
 | Catalog builder and page | `python3 -m unittest discover -s tests` | the last line is `OK` |
 | One test | `python3 -m unittest tests.test_build_catalog.ParsingTest.test_readme_features` | `OK` |
-| Search, sorting, install command | `node --test tests/*.test.mjs` | `fail 0` |
+| Search, sorting, install command, and the whole page with the real catalog | `node --test tests/*.test.mjs` | `fail 0` |
+| One of them | `node --test --test-name-pattern="theme" tests/page.test.mjs` | `fail 0` |
 | Catalog fits the overrides | `python3 scripts/build_catalog.py --offline`, then `git diff --exit-code -- data` | no difference |
 
 ## Short round
@@ -73,6 +74,14 @@ Then open <http://localhost:8000/>. Opening `index.html` as a file does not work
 - [ ] TP-26 The install command of a normal plugin clones into the right folder. The one of a suite plugin copies only its
   own folder.
 - [ ] TP-27 "Copy" puts the whole command on the clipboard.
+- [ ] TP-28 Forbid the clipboard for the page, then press "Copy": the button says "Selected", the command is marked, and
+  Command C or Control C copies it.
+- [ ] TP-29 Open `#plugin=moodle%`, a link that was cut in a mail: the catalog appears, and the next good link works
+  without a reload.
+- [ ] TP-35 Block `data/plugins.json` in the network tab: a message asks to reload, and typing into the search field
+  does not replace it with "0 plugins".
+- [ ] TP-36 Throttle the network to "slow 3G" and type a word while "Loading the catalog" stands there: when the cards
+  arrive, only those that fit the word are shown.
 
 ## Keyboard and screen reader
 
@@ -88,7 +97,7 @@ Then open <http://localhost:8000/>. Opening `index.html` as a file does not work
 2. Request every address in `data/plugins.json`. Each one has to answer with 200.
 3. Compare the release of every plugin with its `version.php`.
 4. Look at the page at 390, 768, 1366 and 1920 pixels, light and dark, with the panel open and closed.
-5. After the merge, compare <https://fliega.github.io/data/plugins.json> with the file on `main`. GitHub Pages needs a
+5. After the merge, compare <https://fliega.com/data/plugins.json> with the file on `main`. GitHub Pages needs a
    minute or two.
 
 | Figure | Value | Limit |
