@@ -23,30 +23,79 @@
     },
     "moodle-local_quiztimersync": {
       "category": "Exam Security & Proctoring",
-      "summary": "Pushes user and group time extensions to the quiz timer of students mid-attempt, without a page reload."
+      "summary": "Pushes user and group time extensions to the quiz timer of students mid-attempt, without a page reload.",
+      "features": [
+        "Extra time from user and group overrides appears in the running countdown",
+        "Shortened time is applied in the same way",
+        "The countdown disappears when an override removes the time limit",
+        "Works for all quizzes of the site, without settings in the individual quiz",
+        "Site settings to switch the synchronisation off and to change the polling interval"
+      ]
     },
     "moodle-local_confluencebridge": {
       "category": "Admin & Dev Utilities",
-      "summary": "Connects Moodle to one or more Confluence Cloud sites and keeps course content in step with the pages it is built from."
+      "summary": "Connects Moodle to one or more Confluence Cloud sites and keeps course content in step with the pages it is built from.",
+      "features": [
+        "Several Confluence Cloud sites, each with its own credentials, account matching and permission records",
+        "Sign-in with an API token or with OAuth 2.0 (3LO) through a Moodle OAuth 2 service",
+        "Rules for the whole site, a category or one course; the most specific rule applies",
+        "Dry run mode that reads from Confluence but writes nothing",
+        "Activity log with the result of every sync and the reason for warnings and errors"
+      ]
     },
     "moodle-tool_configkeeper": {
-      "summary": "Remembers which settings belong to a system, so a Moodle site can move between environments without carrying the wrong configuration along."
+      "summary": "Remembers which settings belong to a system, so a Moodle site can move between environments without carrying the wrong configuration along.",
+      "features": [
+        "Site settings, plugin settings, OAuth 2 services with their endpoints, and external tools (LTI)",
+        "Detection of environment specific settings, such as addresses, host names, client ids, e-mail senders and secrets",
+        "Own patterns for settings to include, to exclude or to treat as secrets",
+        "Export and import as a JSON file; secrets are included only when a passphrase is given",
+        "Optional nightly snapshot, off by default"
+      ]
     },
     "moodle-mod_collabwhiteboard": {
-      "title": "Collaborative whiteboard"
+      "title": "Collaborative whiteboard",
+      "features": [
+        "Sticky notes, text, shapes, connectors, frames, pen and marker drawings, images, links and stamps",
+        "Connectors stay attached to shapes, and frames move together with their content",
+        "Mind map handles that add a connected note in one step",
+        "Alignment, distribution, grouping, locking, ordering, and copy and paste between boards",
+        "Several pages per board, a minimap, and zoom with trackpad, mouse wheel or touch"
+      ]
     },
     "moodle-local_aibridge": {
-      "title": "AIBridge"
+      "title": "AIBridge",
+      "features": [
+        "AI studio: drafts of multiple-choice questions (Moodle XML or GIFT), rubrics and summaries from pasted text or from a page, book, lesson, PDF, forum or assignment. Teachers review and edit a draft before they import or attach it",
+        "Tutor: guiding questions or a single hint on pages, books, lessons, files, assignments and labels, never in quizzes. Off by default",
+        "Output checks: a tutor reply without a question is replaced, hints are cut to two sentences, and invalid JSON, GIFT or Moodle XML is repaired and validated",
+        "Request routing: rate limit, replacement of personal data, cache, a fast and a large model, and a fallback backend",
+        "Cache: identical prompts, and tutor questions with the same meaning about the same page, are answered without another model call. Personal drafts are not cached"
+      ]
     },
     "moodle-qtype_graphplot": {
       "title": "Graph plot",
       "category": "Assessment & Question Types",
-      "summary": "Interactive graph questions graded on the server: students plot points, vectors, segments and rays, reshape or sketch curves, build bar charts, box plots and pie charts, or shade regions."
+      "summary": "Interactive graph questions graded on the server: students plot points, vectors, segments and rays, reshape or sketch curves, build bar charts, box plots and pie charts, or shade regions.",
+      "features": [
+        "Points, vectors, segments and rays, in any combination per question",
+        "Curve manipulation by dragging, with sliders or by typing parameter values",
+        "Freehand sketch, also with straight segments and an eraser",
+        "Bar charts, box plots and pie charts",
+        "Region and inequality shading with solid or dashed boundaries"
+      ]
     },
     "moodle-qtype_scenario": {
       "title": "Scenario",
       "category": "Assessment & Question Types",
-      "summary": "Branching case simulations in quizzes: every decision reveals new evidence, costs time or money and has consequences. Graded on the server, with a full debrief on review."
+      "summary": "Branching case simulations in quizzes: every decision reveals new evidence, costs time or money and has consequences. Graded on the server, with a full debrief on review.",
+      "features": [
+        "Four modes: investigation, sequential decision tree, limited resources, and dialogue with chosen and typed answers",
+        "Current state with the feedback on the last action, a log of everything found so far, and meters for resources such as time or money",
+        "Going back not allowed, allowed with a penalty, or allowed without penalty for practice",
+        "Case profiles that give each attempt its own values, such as symptoms or error codes",
+        "The browser receives only the states a student has reached. Media files of other states stay locked"
+      ]
     },
     "moodle-qtype_sandbox": {
       "title": "SQL and terminal sandbox",
@@ -157,7 +206,14 @@
     "moodle-mod_studynote": {
       "title": "Study notebook",
       "category": "AI & Study Tools",
-      "summary": "A private notebook next to every page of a course: learners quote, stamp videos and study with flashcards, teachers set prompts, comment on shared notes and grade them."
+      "summary": "A private notebook next to every page of a course: learners quote, stamp videos and study with flashcards, teachers set prompts, comment on shared notes and grade them.",
+      "features": [
+        "Drawer next to the content with the text editor of the site; notes are saved 0.8 seconds after the last key",
+        "Quotes: select text in a page, book, lesson or assignment and choose Save quote to notebook",
+        "Time stamps for video and audio on the page (HTML5 players and Video.js, which Moodle also uses for YouTube); a click goes back to that second",
+        "Flashcards made from notes, repeated after 1, 3, 7, 16 and 35 days",
+        "Study guide with all notes in the order of the course, as PDF, Markdown or plain text"
+      ]
     },
     "moodle-local_courseforge": {
       "category": "AI & Study Tools",
@@ -371,6 +427,159 @@
         "Distractor cards that should stay in the card bank, with a configurable penalty",
         "Images, audio and formulas on cards",
         "Full credit within the tolerance and decreasing credit outside it, with optional credit for the right order and reduced credit for the wrong lane"
+      ]
+    },
+    "moodle-qtype_algebrapro": {
+      "features": [
+        "Live preview of typed answers as formatted mathematics (MathJax), with syntax messages in plain words, for example for brackets that do not match",
+        "Implicit multiplication, sin^2(x), decimal commas and common function names",
+        "Optional maths keypad that inserts fractions, roots, powers and functions at the cursor",
+        "Matrix builder with a grid, size presets, raw syntax with copy, and a dimension check",
+        "17 answer tests: AlgEquiv, EqualComAss, CasEqual, Expanded, FacForm, Diff, Int, NumRelative, NumAbsolute, SigFigs, GT, GTE, Units, UnitsStrict, MatrixEquiv, String and StringSloppy"
+      ]
+    },
+    "moodle-qtype_annotate": {
+      "features": [
+        "Highlight by dragging, by tapping the first and last word, or with the keyboard alone",
+        "Highlights that snap to words, whole lines or characters",
+        "Undo, redo, resizing and a plain list of all highlights below the text",
+        "Review that marks and explains each highlight in the text, or shows it side by side with the model answer",
+        "Answering and review in the Moodle app, see Moodle app"
+      ]
+    },
+    "moodle-qtype_confidence": {
+      "features": [
+        "Confidence input with three levels, five levels or a percentage with a slider",
+        "Display of the possible gain and loss under the choice, in marks when marks are shown and as a share of the mark otherwise",
+        "Review badge with the calibration group, the confidence used and the net multiplier of the mark",
+        "Optional coaching tip in the feedback",
+        "Payoff preview in the editing form, with the marks for right and wrong answers at every confidence level"
+      ]
+    },
+    "moodle-qtype_mediatag": {
+      "features": [
+        "Four interaction modes: range and tag, point events, ranges without tags, and annotate, tag and critique",
+        "Four grading methods: temporal overlap (t-IoU), point proximity, K of N, and hybrid automatic and teacher grading",
+        "Grace buffers and weights per event, and partial credit for the right moment with the wrong tag",
+        "Penalty for stray markers, and distractor events with their own feedback",
+        "Timeline with waveform and draggable markers, and a table for typing exact times"
+      ]
+    },
+    "moodle-qtype_multistage": {
+      "features": [
+        "Flow map of the stages next to an inspector with title, weight, retries, narrative, question, error carried forward, exported variables and rules",
+        "Stage questions from any question bank of the course, or created in place",
+        "Presets, and JSON import and export",
+        "Validation while editing: empty or duplicated names, rules that are never reached, invalid values and patterns, loops and unreachable stages are marked next to the field and in the flow map. The server checks the same rules on save",
+        "Rules: always, score at least or below a value, answer matches a pattern, or an expression over the variables. The first match applies. Rules can set variables and carry a penalty"
+      ]
+    },
+    "moodle-qtype_sketch": {
+      "features": [
+        "Pen with pressure for styluses, highlighter, rubber, object eraser, line, arrow, rectangle, ellipse, text labels and a symbol palette",
+        "The rubber removes parts of strokes, shapes and labels drawn before it, without affecting what is drawn later",
+        "Automatic correction of rough lines, boxes and circles to clean shapes, and snapping to a 25 px grid",
+        "Blank, grid, dotted or lined paper, optionally with a background image provided by the teacher",
+        "Drawing areas from 200 to 4000 px in width and height, with zoom from 25% to 300%, a navigator and full screen"
+      ]
+    },
+    "moodle-quizaccess_shield": {
+      "features": [
+        "Silent: telemetry and anti-scraping, without a visible sign for learners",
+        "Active proctor: adds the integrity notice, a signed heartbeat that makes interruptions visible, and notifications about flagged attempts",
+        "High security: also marks attempts with interrupted heartbeats for review and offers canvas rendering of question text",
+        "Extension and automation signals: interface elements added to the page, known solver extensions from a registry that the institution maintains, browsers controlled by automation software, and answers selected by script",
+        "Behaviour: copy, leave and paste sequences, large pastes into empty answers, typing that resembles transcription, answers faster than reading, unusual pointer paths"
+      ]
+    },
+    "moodle-local_annotator": {
+      "features": [
+        "Highlights in five colours with a meaning each; administrators can rename the meanings",
+        "Private notes with labels, which other users, including teachers, cannot read",
+        "Study hub for each course with all highlights, filters by activity, colour, label and text, and links back to the passage",
+        "Export as flashcards for Anki and Quizlet (CSV) and as Cornell notes (Markdown or PDF), created on the server",
+        "Highlights that are found again after a text was edited; when a passage no longer exists, the note is kept and marked"
+      ]
+    },
+    "moodle-local_oercourses": {
+      "features": [
+        "Source registry with search, filters, download and an audit log for each source",
+        "Catalogue of twelve openly licensed AI and STEM repositories, added on installation; the plugin contains only references, no third-party content",
+        "Automatic licence check: NoDerivatives licences are blocked, NonCommercial and unknown licences need a decision by an administrator",
+        "Resulting licence for courses with several sources; combinations that cannot be mixed are refused",
+        "Licence scan before a repository is added, and weekly checks afterwards"
+      ]
+    },
+    "moodle-assignfeedback_quickclip": {
+      "features": [
+        "Four libraries: personal, assignment, course and department (course category)",
+        "Category for each snippet (strength, needs work, critical error, resource), with an optional point adjustment, pinned key and link to a rubric or marking guide criterion",
+        "Placeholders such as {{firstname}} and {{grade}}, filled in for the student being graded",
+        "Fuzzy search, filters, keyboard shortcuts, and ordering by drag and drop or keyboard",
+        "Export and import of libraries as files, with a summary of the changes before anything is imported"
+      ]
+    },
+    "moodle-local_readassist": {
+      "features": [
+        "Reading toolbar with sentence and word highlighting, five speeds, voice selection and a line spotlight",
+        "Pronunciation rules for the site and for courses",
+        "Reader for quiz questions, and a Book reader that continues with the next chapter",
+        "Reading player in the Moodle App",
+        "Fonts for easier reading, wider text spacing, colour tints, bionic reading and a speed reader"
+      ]
+    },
+    "moodle-local_studenthub": {
+      "features": [
+        "Student: next incomplete activity with progress and estimated remaining time, next live session, study streak, courses as cards, list or pathway, progress per subject, timeline, badges and study groups",
+        "Teacher: grading queue across all courses, course cards with average progress and pending grades, engagement chart, messages to inactive students, and live sessions",
+        "Administrator: active users, course completion, compliance rate of tagged courses, seat utilisation, daily logins, completion by cohort, notices about updates, cron and backups, and export as CSV, Excel or PDF",
+        "A switcher for people with more than one view",
+        "Students select Ask for more time at the deadline of an assignment in their timeline, choose a day and may add an explanation. The deadline then shows that the request is waiting, the new date, or that it was declined"
+      ]
+    },
+    "moodle-format_pathway": {
+      "features": [
+        "One path through the course that distinguishes completed, next, available, locked and to be reviewed activities",
+        "Experience points (XP), levels, streaks and a daily goal",
+        "Review queue (\"weak spots\") with intervals of 1, 3, 7, 14 and 30 days; learners can also add activities themselves",
+        "Study plan that spreads the remaining activities and reviews over the days up to a target date",
+        "Eight achievements, which can be linked to Moodle course badges"
+      ]
+    },
+    "moodle-format_skilltree": {
+      "features": [
+        "Skill map with overall mastery, completed skills, experience points (XP) and the next recommended skill",
+        "Details for each skill: summary, prerequisites, activities with their completion, and the skills it unlocks",
+        "Search, zoom, and a structured list with the same content as the map. The choice of view is remembered",
+        "Tiers (foundation, core, elective, capstone) that are recorded as achievements when every visible skill is mastered",
+        "Side-quests: optional skills with bonus XP that never block the main path"
+      ]
+    },
+    "moodle-block_spacedeck": {
+      "features": [
+        "Review of up to five cards in the block, without leaving the course page, with the ratings Again, Hard, Good and Easy and the next interval of each",
+        "Focus session in a full-screen dialogue with filters for sections and tags, formulas and media, and keyboard shortcuts",
+        "Exam readiness (the estimated chance of recalling each card of the course today), study streak and exam countdown",
+        "On the Dashboard, one list of due cards across all enrolled courses",
+        "Card view in the Moodle App; swiping left rates a card Again, swiping right rates it Good"
+      ]
+    },
+    "moodle-qbank_academictoolkit": {
+      "features": [
+        "Pre-flight checks on every saved question: missing alternative text, tables without headers, frames without titles, vague link text, missing or duplicated answers, conspicuously long correct answers, absolute qualifiers, and feedback or question text that reveals the answer",
+        "X-Ray: question text, answers with their grades and, once a quiz has been analysed, how often each option was chosen",
+        "Usage: the number of quizzes that use a question, and whether attempts are open",
+        "Item statistics: facility and discrimination from the quiz statistics report, stored for each question bank entry so that they are kept across versions. Weak items are listed for triage and can be moved to a revision category in bulk",
+        "Review workflow: drafts can be assigned to reviewers, approved, or returned with a comment. The keys J and K move through the queue"
+      ]
+    },
+    "moodle-tool_turbo": {
+      "features": [
+        "Command Center: score out of 100 for caching, runtime, database, front end and media, with history, next actions, engine status and recent changes",
+        "Topology detection: five deployment profiles (shared hosting, all-in-one server, external database, load-balanced cluster, containers) with evidence and manual selection",
+        "Benchmark: disk and dataroot access, database and Redis latency, CPU, OPcache hit rate, sampled server time",
+        "Bottleneck profiler: slowest page types and components from a sample of page views, by 95th percentile, database time and memory",
+        "Server blueprint: recommended php.ini, redis.conf and database settings, sized from the measured memory"
       ]
     }
   }
