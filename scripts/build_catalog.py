@@ -30,6 +30,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 ICON_DIR = ROOT / "assets" / "icons"
+DRAWING_DIR = ROOT / "assets" / "drawings"
 CATALOG_PATH = DATA_DIR / "plugins.json"
 OVERRIDES_PATH = DATA_DIR / "overrides.json"
 
@@ -436,6 +437,35 @@ def icon_is_tile(icon: str) -> bool:
     return path.suffix == ".svg" and path.exists() and b'<linearGradient id="g-' in path.read_bytes()
 
 
+def drawing_files(slug: str) -> dict[str, Path]:
+    return {theme: DRAWING_DIR / f"{slug}-{theme}.svg" for theme in ("light", "dark")}
+
+
+def resolve_drawing(gh: GitHub | None, owner: str, entry: dict) -> dict | None:
+    """The header drawing of the README, one file for each theme. None when the repository has no complete pair."""
+    files = drawing_files(entry["slug"])
+    if gh is not None:
+        repo = entry["repo_url"].rsplit("/", 1)[-1]
+        # A plugin of a suite without a drawing of its own shows the one of the suite.
+        for base in dict.fromkeys((f"{entry['path']}/" if entry.get("path") else "", "")):
+            data = {t: gh.raw(owner, repo, entry.get("_ref", "main"), f"{base}docs/images/hero-{t}.svg") for t in files}
+            if all(d and is_safe_svg(d) for d in data.values()):
+                DRAWING_DIR.mkdir(parents=True, exist_ok=True)
+                for theme, path in files.items():
+                    if not path.exists() or path.read_bytes() != data[theme]:
+                        path.write_bytes(data[theme])
+                break
+        else:
+            for path in files.values():
+                path.unlink(missing_ok=True)
+    if not all(path.is_file() for path in files.values()):
+        return None
+    box = re.search(r'viewBox="0 0 (\d+) (\d+)"', files["light"].read_text(encoding="utf-8"))
+    if not box:
+        return None
+    return {**{t: f"assets/drawings/{p.name}" for t, p in files.items()}, "width": int(box[1]), "height": int(box[2])}
+
+
 def suite_paths(repo: dict, suites: dict) -> list[str]:
     """Plugin folders of a repository; a repository with a single plugin has the empty path."""
     return suites.get(repo["name"]) or [""]
@@ -473,6 +503,9 @@ def build(owner: str, offline: bool) -> dict:
             e = apply_overrides(dict(e), overrides.get(e["slug"], {}))
             e["icon"] = resolve_icon(None, owner, e)
             e["icon_tile"] = icon_is_tile(e["icon"])
+            e.pop("drawing", None)
+            if drawing := resolve_drawing(None, owner, e):
+                e["drawing"] = drawing
             entries.append(e)
     else:
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -488,13 +521,18 @@ def build(owner: str, offline: bool) -> dict:
                 e = apply_overrides(e, overrides.get(e["slug"], {}))
                 e["icon"] = resolve_icon(gh, owner, e)
                 e["icon_tile"] = icon_is_tile(e["icon"])
+                if drawing := resolve_drawing(gh, owner, e):
+                    e["drawing"] = drawing
                 e.pop("_ref", None)
                 entries.append(e)
-        # Drop icons of repos that are no longer public.
+        # Drop pictures of repos that are no longer public.
         keep = {e["slug"] for e in entries}
         for icon in ICON_DIR.glob("*.*"):
             if icon.stem not in keep:
                 icon.unlink()
+        for drawing in DRAWING_DIR.glob("*.svg"):
+            if drawing.stem.rsplit("-", 1)[0] not in keep:
+                drawing.unlink()
 
     entries.sort(key=sort_key)
     return {

@@ -2,8 +2,10 @@
 
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -155,6 +157,45 @@ class IconTest(unittest.TestCase):
         self.assertFalse(bc.is_safe_svg(b"not an svg"))
 
 
+class DrawingTest(unittest.TestCase):
+    SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570"></svg>'
+
+    class FakeGitHub:
+        def __init__(self, files):
+            self.files = files
+
+        def raw(self, owner, repo, ref, path):
+            return self.files.get(path)
+
+    def resolve(self, files, **entry):
+        gh = self.FakeGitHub(files)
+        return bc.resolve_drawing(gh, "Fliega", {"slug": "moodle-local_a", "repo_url": "https://github.com/Fliega/moodle-local_a", **entry})
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        patch = mock.patch.object(bc, "DRAWING_DIR", Path(folder.name) / "drawings")
+        patch.start()
+        self.addCleanup(patch.stop)
+
+    def test_pair_is_copied_with_its_size(self):
+        pair = {f"docs/images/hero-{t}.svg": self.SVG for t in ("light", "dark")}
+        self.assertEqual(self.resolve(pair), {"light": "assets/drawings/moodle-local_a-light.svg",
+                                              "dark": "assets/drawings/moodle-local_a-dark.svg", "width": 1000, "height": 570})
+
+    def test_incomplete_or_unsafe_pair_is_left_out_and_removed(self):
+        pair = {f"docs/images/hero-{t}.svg": self.SVG for t in ("light", "dark")}
+        self.resolve(pair)
+        bad = {**pair, "docs/images/hero-dark.svg": self.SVG.replace(b"></svg>", b"><script/></svg>")}
+        self.assertIsNone(self.resolve(bad))
+        self.assertEqual(list(bc.DRAWING_DIR.glob("*")), [])
+        self.assertIsNone(self.resolve({"docs/images/hero-light.svg": self.SVG}))
+
+    def test_plugin_of_a_suite_uses_the_drawing_of_the_suite(self):
+        pair = {f"docs/images/hero-{t}.svg": self.SVG for t in ("light", "dark")}
+        self.assertIsNotNone(self.resolve(pair, path="a"))
+
+
 class SelectionTest(unittest.TestCase):
     def repo(self, name, **kw):
         base = {"name": name, "private": False, "visibility": "public", "fork": False, "archived": False}
@@ -252,6 +293,13 @@ class DataFilesTest(unittest.TestCase):
     def test_featured_override_is_applied(self):
         entry = {"slug": "s", "title": "A", "category": bc.CATEGORIES[0]}
         self.assertTrue(bc.apply_overrides(dict(entry), {"featured": True})["featured"])
+
+    def test_drawings_exist_and_are_safe(self):
+        catalog = json.loads((ROOT / "data" / "plugins.json").read_text(encoding="utf-8"))
+        for p in catalog["plugins"]:
+            for theme in ("light", "dark") if p.get("drawing") else ():
+                path = ROOT / p["drawing"][theme]
+                self.assertTrue(path.is_file() and bc.is_safe_svg(path.read_bytes()), path.name)
 
     def test_icons_are_safe(self):
         for icon in (ROOT / "assets" / "icons").glob("*.svg"):
