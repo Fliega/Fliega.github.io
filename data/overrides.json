@@ -233,6 +233,19 @@
       "title": "Restriction by H5P milestone",
       "summary": "Open the next activity after a result in an H5P, one right answer or a watched part of a video. Add-on for Interactive Content Pro."
     },
+    "moodle-mod_collabspace": {
+      "title": "CollabSpace",
+      "category": "AI & Study Tools",
+      "summary": "Real-time group work as a Moodle activity: a shared document, whiteboard or code lab for each group, with class view, replay, contributions and grading. No further server needed.",
+      "features": [
+        "Document with tables, formulas and comments, whiteboard, and Python or JavaScript in the browser",
+        "Sections that belong to a role, and two phases: alone first, then together",
+        "Class view of all groups, spotlight with laser pointer, and push-to-talk",
+        "Replay of the work with the author of each step, and the share of each person",
+        "Rubric and feedback on a passage, one grade for the whole group, and hand-in with a receipt",
+        "Work goes on without a connection and is saved later"
+      ]
+    },
     "moodle-mod_opencastvideo": {
       "title": "Opencast Video",
       "category": "AI & Study Tools",
