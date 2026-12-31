@@ -291,6 +291,18 @@
         "Large view with zoom for every picture",
         "Readers see only what they may open themselves"
       ]
+    },
+    "moodle-enrol_seatvoucher": {
+      "title": "SeatVoucher",
+      "category": "Admin & Dev Utilities",
+      "summary": "Enrolment for training providers: sell seats to organisations, let their staff join by voucher code, email domain or invitation, and give each client a portal of its own.",
+      "features": [
+        "Seat pools for one course or a bundle, with a ledger of every movement",
+        "Batches of up to 20,000 voucher codes as CSV download",
+        "Seats that nobody uses return after the days you set",
+        "Client portal with progress, codes, invitations and completion report",
+        "Web services and events for a connection to a CRM or shop"
+      ]
     }
   }
 }
