@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2027-01-01T05:05:44Z",
+  "generated": "2027-01-01T12:33:54Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -22,7 +22,7 @@
         "Matrix builder with a grid, size presets, raw syntax with copy, and a dimension check",
         "17 answer tests: AlgEquiv, EqualComAss, CasEqual, Expanded, FacForm, Diff, Int, NumRelative, NumAbsolute, SigFigs, GT, GTE, Units, UnitsStrict, MatrixEquiv, String and StringSloppy"
       ],
-      "release": "v1.0.5",
+      "release": "v1.0.6",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_algebrapro",
@@ -38,7 +38,7 @@
         "randomised-questions",
         "stack"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_algebrapro.svg",
       "icon_tile": false,
       "drawing": {
@@ -61,7 +61,7 @@
         "Review that marks and explains each highlight in the text, or shows it side by side with the model answer",
         "Answering and review in the Moodle app, see Moodle app"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_annotate",
@@ -77,7 +77,7 @@
         "quiz",
         "text-annotation"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_annotate.svg",
       "icon_tile": false,
       "drawing": {
@@ -100,7 +100,7 @@
         "Visual editor with a live student view",
         "Works with the keyboard and makes no calls to other sites"
       ],
-      "release": "v1.0.4",
+      "release": "v1.0.5",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_unibio",
@@ -333,7 +333,7 @@
         "Calibration report that compares the graders per rubric criterion",
         "Support for blind marking; AI drafts of feedback are optional"
       ],
-      "release": "v1.2.0",
+      "release": "v1.2.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
@@ -495,7 +495,7 @@
         "Validation while editing: empty or duplicated names, rules that are never reached, invalid values and patterns, loops and unreachable stages are marked next to the field and in the flow map. The server checks the same rules on save",
         "Rules: always, score at least or below a value, answer matches a pattern, or an expression over the variables. The first match applies. Rules can set variables and carry a penalty"
       ],
-      "release": "v1.1.1",
+      "release": "v1.1.2",
       "maturity": "stable",
       "moodle": "5.1–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_multistage",
@@ -511,7 +511,7 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_multistage.svg",
       "icon_tile": false,
       "drawing": {
@@ -1040,7 +1040,7 @@
         "AI drafts through the AI subsystem of Moodle, never required",
         "Health audit for accessibility, grading, completion and student workload"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_coursearchitect",
@@ -1055,7 +1055,7 @@
         "question-bank",
         "rubrics"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_coursearchitect.svg",
       "icon_tile": false,
       "drawing": {
@@ -1078,7 +1078,7 @@
         "Redaction of personal data, and allowances for cost and items per role",
         "Audit ledger with verification and CSV export"
       ],
-      "release": "v1.1.3",
+      "release": "v1.1.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
@@ -1102,6 +1102,42 @@
       "drawing": {
         "light": "assets/drawings/moodle-local_courseforge-light.svg",
         "dark": "assets/drawings/moodle-local_courseforge-dark.svg",
+        "width": 1000,
+        "height": 500
+      }
+    },
+    {
+      "slug": "moodle-local_docmender",
+      "component": "local_docmender",
+      "title": "Docmender",
+      "category": "AI & Study Tools",
+      "summary": "Moodle accessibility checker that repairs: alt text, titles, language, table headers and headings in Word, PowerPoint, Excel, OpenDocument and PDF files",
+      "features": [],
+      "release": "v0.1.0",
+      "maturity": "beta",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-local_docmender",
+      "releases_url": "https://github.com/Fliega/moodle-local_docmender/releases",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "accessible-pdf",
+        "alt-text",
+        "docx",
+        "moodle",
+        "moodle-local",
+        "moodle-plugin",
+        "pdf-accessibility",
+        "pptx",
+        "screen-reader",
+        "wcag"
+      ],
+      "updated": "2027-01-01",
+      "icon": "assets/icons/moodle-local_docmender.svg",
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_docmender-light.svg",
+        "dark": "assets/drawings/moodle-local_docmender-dark.svg",
         "width": 1000,
         "height": 500
       }
@@ -1172,7 +1208,7 @@
         "moodle-plugin",
         "shortcode"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-filter_lumina.svg",
       "icon_tile": false,
       "drawing": {
@@ -1194,7 +1230,7 @@
         "Before and after: two pictures under one divider",
         "Location data removed from every photo; approval by teachers, groups, grades and completion"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_lumina",
@@ -1210,7 +1246,7 @@
         "peer-review",
         "photography"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_lumina.svg",
       "icon_tile": false,
       "drawing": {
@@ -1233,7 +1269,7 @@
         "Resulting licence for courses with several sources; combinations that cannot be mixed are refused",
         "Licence scan before a repository is added, and weekly checks afterwards"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_oercourses",
@@ -1250,7 +1286,7 @@
         "oer",
         "open-educational-resources"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_oercourses.svg",
       "icon_tile": true,
       "drawing": {
@@ -1274,7 +1310,7 @@
         "Upload of camera and slides from the browser, with chapters suggested from the slides",
         "Podcast address, guest links with an end, and signed addresses for the video files"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_opencastvideo",
@@ -1291,7 +1327,7 @@
         "transcript",
         "video"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_opencastvideo.svg",
       "icon_tile": false,
       "drawing": {
@@ -1314,7 +1350,7 @@
         "Fuzzy search, filters, keyboard shortcuts, and ordering by drag and drop or keyboard",
         "Export and import of libraries as files, with a summary of the changes before anything is imported"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5+",
       "repo_url": "https://github.com/Fliega/moodle-assignfeedback_quickclip",
@@ -1468,7 +1504,7 @@
         "Course setup from an outline, a Word file or a PDF, with a preview",
         "Master courses, sealed audit log and learner records with a check code"
       ],
-      "release": "v1.1.0",
+      "release": "v1.1.1",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-format_atlas",
@@ -1507,7 +1543,7 @@
         "Card for each section with cover, description and progress",
         "The usual Moodle editor for teachers, and back to any other format without losing anything"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-format_lumina",
@@ -1520,7 +1556,7 @@
         "moodle-format",
         "moodle-plugin"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-format_lumina.svg",
       "icon_tile": false,
       "drawing": {
@@ -1621,7 +1657,7 @@
         "On the Dashboard, one list of due cards across all enrolled courses",
         "Card view in the Moodle App; swiping left rates a card Again, swiping right rates it Good"
       ],
-      "release": "v1.0.4",
+      "release": "v1.1.0",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-block_spacedeck",
@@ -1890,7 +1926,7 @@
         "Dashboards for categories and the site, with PDF and CSV export",
         "No model is trained; the figures are calculated on the Moodle server"
       ],
-      "release": "v1.1.3",
+      "release": "v1.1.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
