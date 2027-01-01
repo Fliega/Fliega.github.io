@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2027-01-01T12:33:54Z",
+  "generated": "2027-01-01T12:37:17Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -1107,42 +1107,6 @@
       }
     },
     {
-      "slug": "moodle-local_docmender",
-      "component": "local_docmender",
-      "title": "Docmender",
-      "category": "AI & Study Tools",
-      "summary": "Moodle accessibility checker that repairs: alt text, titles, language, table headers and headings in Word, PowerPoint, Excel, OpenDocument and PDF files",
-      "features": [],
-      "release": "v0.1.0",
-      "maturity": "beta",
-      "moodle": "4.5–5.3",
-      "repo_url": "https://github.com/Fliega/moodle-local_docmender",
-      "releases_url": "https://github.com/Fliega/moodle-local_docmender/releases",
-      "topics": [
-        "a11y",
-        "accessibility",
-        "accessible-pdf",
-        "alt-text",
-        "docx",
-        "moodle",
-        "moodle-local",
-        "moodle-plugin",
-        "pdf-accessibility",
-        "pptx",
-        "screen-reader",
-        "wcag"
-      ],
-      "updated": "2027-01-01",
-      "icon": "assets/icons/moodle-local_docmender.svg",
-      "icon_tile": false,
-      "drawing": {
-        "light": "assets/drawings/moodle-local_docmender-light.svg",
-        "dark": "assets/drawings/moodle-local_docmender-dark.svg",
-        "width": 1000,
-        "height": 500
-      }
-    },
-    {
       "slug": "moodle-mod_hotspot",
       "component": "mod_hotspot",
       "title": "Interactive Hotspot",
@@ -1911,6 +1875,50 @@
         "dark": "assets/drawings/moodle-mod_certledger-dark.svg",
         "width": 1000,
         "height": 548
+      }
+    },
+    {
+      "slug": "moodle-local_docmender",
+      "component": "local_docmender",
+      "title": "Docmender",
+      "category": "Admin & Dev Utilities",
+      "summary": "Accessibility checker that mends documents: finds pictures without description, missing titles, wrong languages and tables without headers in the files of a course, asks the teacher and repairs the file.",
+      "features": [
+        "List of all files of a course, those that matter to most learners on top",
+        "Repairs in Word, PowerPoint, Excel, OpenDocument, EPUB and web pages, title and language in PDF",
+        "A diagram in twelve files is described once",
+        "Listen like a screen reader, before and after mending",
+        "Replacing with a list of all changes, and the original back with one click",
+        "Many files at once, with a trial of three",
+        "Learners can ask for a better version, with or without their name"
+      ],
+      "release": "v0.9.0",
+      "maturity": "beta",
+      "moodle": "4.5–5.3",
+      "repo_url": "https://github.com/Fliega/moodle-local_docmender",
+      "releases_url": "https://github.com/Fliega/moodle-local_docmender/releases",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "accessible-pdf",
+        "alt-text",
+        "docx",
+        "moodle",
+        "moodle-local",
+        "moodle-plugin",
+        "pdf-accessibility",
+        "pptx",
+        "screen-reader",
+        "wcag"
+      ],
+      "updated": "2027-01-01",
+      "icon": "assets/icons/moodle-local_docmender.svg",
+      "icon_tile": false,
+      "drawing": {
+        "light": "assets/drawings/moodle-local_docmender-light.svg",
+        "dark": "assets/drawings/moodle-local_docmender-dark.svg",
+        "width": 1000,
+        "height": 500
       }
     },
     {
