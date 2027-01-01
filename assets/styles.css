@@ -164,6 +164,15 @@ svg.fill { fill: currentColor; stroke: none; }
 }
 .card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
 .card:hover::before { opacity: 1; }
+/* One shape for all drawings, so that the titles of a row line up. The negative margin reaches the edge of the card. */
+.card-drawing {
+  display: block; width: calc(100% + 40px); height: auto; aspect-ratio: 1000 / 540; margin: -20px -20px 0;
+  object-fit: cover; background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.card-drawing.whole { object-fit: contain; }
+/* Many drawings side by side: quieter colours, and the full ones for the card in use. */
+.card-drawing { filter: saturate(.7); transition: filter .25s; }
+.card:hover .card-drawing, .card:focus-within .card-drawing { filter: none; }
 .card-head { display: flex; gap: 14px; align-items: flex-start; }
 .icon {
   width: 48px; height: 48px; flex: none; padding: 9px; border-radius: 12px;

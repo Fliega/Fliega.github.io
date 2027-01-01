@@ -105,6 +105,10 @@ function icon(p, cls) {
   });
 }
 
+function themed(drawing) {
+  return drawing[document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'];
+}
+
 function versionChips(p) {
   const pre = p.release && /-|^v?0\./.test(p.release);
   return [
@@ -113,12 +117,33 @@ function versionChips(p) {
   ];
 }
 
-function card(p, i) {
-  const c = catOf(p);
-  const node = el('article', {
-    class: 'card', style: `--c: var(--c-${c.color}); animation-delay: ${Math.min(i, 12) * 25}ms`,
-    'data-slug': p.slug,
-  },
+// Drawings fill the top of the card. These few have text so near to an edge that filling would cut it.
+const WHOLE = new Set(['moodle-qtype_annotate', 'moodle-local_quiztimersync', 'moodle-filter_lumina',
+  'moodle-availability_icpro', 'moodle-enrol_seatvoucher', 'moodle-format_skilltree']);
+
+// Cards are kept between searches: a new image would play the animation of its drawing again at every key.
+const cards = new Map();
+
+function cardAt(p, i) {
+  if (!cards.has(p.slug)) cards.set(p.slug, card(p));
+  const node = cards.get(p.slug);
+  node.style.cssText = `--c: var(--c-${catOf(p).color}); animation-delay: ${Math.min(i, 12) * 25}ms`;
+  return node;
+}
+
+function showCardDrawings() {
+  for (const p of plugins) {
+    const img = p.drawing && cards.get(p.slug)?.querySelector('.card-drawing');
+    if (img) img.src = themed(p.drawing);
+  }
+}
+
+function card(p) {
+  const node = el('article', { class: 'card', 'data-slug': p.slug },
+  p.drawing && el('img', {
+    class: `card-drawing${WHOLE.has(p.slug) ? ' whole' : ''}`, alt: '', width: p.drawing.width, height: p.drawing.height,
+    loading: 'lazy', decoding: 'async', src: themed(p.drawing),
+  }),
   el('div', { class: 'card-head' },
     icon(p, ''),
     el('div', {},
@@ -153,7 +178,7 @@ function render() {
     state.sort,
   );
   renderPills(searched);
-  $('grid').replaceChildren(...shown.map(card));
+  $('grid').replaceChildren(...shown.map(cardAt));
   $('empty').hidden = shown.length > 0;
   const where = state.category === 'all' ? '' : ` in ${BY_KEY.get(state.category).name}`;
   const what = state.q ? ` matching “${state.q}”` : '';
@@ -200,7 +225,7 @@ function showDrawing() {
   }
   img.width = drawing.width;
   img.height = drawing.height;
-  img.src = drawing[document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'];
+  img.src = themed(drawing);
 }
 
 function featureItem(text) {
@@ -311,6 +336,7 @@ function toggleTheme() {
   try { localStorage.setItem('theme', next); } catch { /* private mode */ }
   applyThemeLabel();
   showDrawing();
+  showCardDrawings();
 }
 
 /* Wiring */
