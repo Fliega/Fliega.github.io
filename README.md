@@ -21,7 +21,7 @@ Source of the static showcase for Fliega's open-source Moodle plugins, served wi
 | --- | --- |
 | Catalog builder and page | 33 tests in Python |
 | Search, sorting, install command | 6 tests in Node.js |
-| Visitors using the whole page: search, categories, links from other sites, panel, keyboard, copy, theme, drawings, a server that refuses or hangs | 16 tests in Node.js, on a simulated page without layout |
+| Visitors using the whole page: search, categories, links from other sites, panel, keyboard, copy, theme, drawings, visit counts, a server that refuses or hangs | 19 tests in Node.js, on a simulated page without layout |
 | Links in the catalog | 80 requested, none broken (26 December 2026) |
 
 No automatic test runs in a real browser. The [test plan](docs/TEST_PLAN.md) lists what to try by hand.
@@ -79,6 +79,12 @@ python3 -m http.server 8000
 
 Filters live in the query string (`?category=security&q=examguard&sort=updated`) and an open plugin in
 the hash (`#plugin=moodle-qtype_timeline`), so any view can be linked.
+
+## Visit counts
+
+[GoatCounter](https://www.goatcounter.com) counts visits, and each opened plugin as the event `plugin/<component>`.
+Nothing is counted on `localhost`. To leave out your own visits, open `https://fliega.com/#toggle-goatcounter` once in
+each browser.
 
 ## Tests
 

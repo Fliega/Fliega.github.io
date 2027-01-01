@@ -237,3 +237,35 @@ test('a server that hangs is given up', async () => {
     AbortSignal.timeout = usual;
   }
 });
+
+test('each opened plugin is counted, from a card and from a link', async () => {
+  await open();
+  const counted = [];
+  window.goatcounter = { count: (view) => counted.push(view) };
+  send($('grid').querySelector('[data-open="moodle-qtype_timeline"]'), 'click');
+  location.hash = '#plugin=moodle-local_gradeflow';
+  send(window, 'hashchange');
+  assert.deepEqual(counted.map((v) => [v.path, v.event]), [['plugin/qtype_timeline', true], ['plugin/local_gradeflow', true]]);
+});
+
+test('a plugin opened before the counter has loaded is counted once it is there', async () => {
+  await open();
+  const script = document.createElement('script');
+  script.setAttribute('data-goatcounter', 'https://example.com/count');
+  document.head.append(script);
+  send($('grid').querySelector('[data-open="moodle-qtype_timeline"]'), 'click');
+  const counted = [];
+  window.goatcounter = { count: (view) => counted.push(view.path) };
+  send(script, 'load');
+  send(script, 'load');
+  assert.deepEqual(counted, ['plugin/qtype_timeline']);
+});
+
+test('a blocked or failing counter does not disturb the page', async () => {
+  await open({ hash: '#plugin=moodle-tool_turbo' });
+  assert.equal($('drawer').hidden, false);
+  await open();
+  window.goatcounter = { count() { throw new Error('SecurityError'); } };
+  send($('grid').querySelector('[data-open="moodle-qtype_timeline"]'), 'click');
+  assert.equal($('drawer').hidden, false);
+});

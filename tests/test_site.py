@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BUNDLE = ["index.html", "assets/styles.css", "assets/app.js"]
+COUNTER = "https://gc.zgo.at/count.js"
 
 
 class _Refs(HTMLParser):
@@ -50,11 +51,11 @@ class SiteTest(unittest.TestCase):
         self.assertLess(len(raw), 48 * 1024, f"{len(raw)} bytes unminified")
 
     def test_no_third_party_requests(self):
-        # Fonts, scripts and styles are served locally: no CDNs, no trackers.
+        # Fonts, scripts and styles are served locally. The visit counter is the only exception.
         for f in BUNDLE:
             text = (ROOT / f).read_text(encoding="utf-8")
             for url in re.findall(r"""(?:src|href)=["'](https?://[^"']+)""", text):
-                self.assertTrue(url.startswith("https://github.com/"), f"{f}: {url}")
+                self.assertTrue(url.startswith("https://github.com/") or url == COUNTER, f"{f}: {url}")
             self.assertNotIn("@import", text)
 
     def test_catalog_text_is_never_parsed_as_html(self):

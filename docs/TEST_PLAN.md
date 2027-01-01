@@ -86,6 +86,11 @@ Then open <http://localhost:8000/>. Opening `index.html` as a file does not work
   does not replace it with "0 plugins".
 - [ ] TP-36 Throttle the network to "slow 3G" and type a word while "Loading the catalog" stands there: when the cards
   arrive, only those that fit the word are shown.
+- [ ] TP-39 On <https://fliega.com/>, with the network tab open: loading the page sends one request to
+  `fliega.goatcounter.com/count` with `p=/`, also when the address has a search in it. Opening Timeline sends one more with
+  `p=plugin/qtype_timeline`. Both appear in the GoatCounter dashboard. On `localhost` nothing is counted.
+- [ ] TP-40 Open `#plugin=moodle-local_gradeflow` in a new tab: the visit and `plugin/local_gradeflow` are both counted.
+- [ ] TP-41 Block `gc.zgo.at`, then block all site data in the browser: the page and the panels work as usual.
 
 ## Keyboard and screen reader
 
