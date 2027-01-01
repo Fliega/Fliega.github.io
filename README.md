@@ -10,7 +10,7 @@ Source of the static showcase for Fliega's open-source Moodle plugins, served wi
 | `data/plugins.json` | Generated catalog: one entry per public plugin repository. |
 | `data/overrides.json` | Hand-maintained corrections (title, category, summary, features, featured, include/exclude). |
 | `assets/icons/` | Plugin icons, copied from each repository's `pix/icon.svg` or `pix/icon.png`, or generated. |
-| `assets/drawings/` | Header drawings for the detail view, copied from `docs/images/hero-light.svg` and `hero-dark.svg` of each repository. |
+| `assets/drawings/` | Header drawings for the cards and the detail view, copied from `docs/images/hero-light.svg` and `hero-dark.svg` of each repository. |
 | `scripts/build_catalog.py` | Rebuilds the catalog, icons and drawings from the GitHub API. |
 | `tests/` | Unit tests for the catalog builder, static checks for the page, and tests of the page in Node.js without packages. |
 | `.github/workflows/sync-catalog.yml` | Rebuilds the catalog daily, on demand, and when a plugin is published. |
@@ -21,7 +21,7 @@ Source of the static showcase for Fliega's open-source Moodle plugins, served wi
 | --- | --- |
 | Catalog builder and page | 33 tests in Python |
 | Search, sorting, install command | 6 tests in Node.js |
-| Visitors using the whole page: search, categories, links from other sites, panel, keyboard, copy, theme, a server that refuses or hangs | 14 tests in Node.js, on a simulated page without layout |
+| Visitors using the whole page: search, categories, links from other sites, panel, keyboard, copy, theme, drawings, a server that refuses or hangs | 16 tests in Node.js, on a simulated page without layout |
 | Links in the catalog | 80 requested, none broken (26 December 2026) |
 
 No automatic test runs in a real browser. The [test plan](docs/TEST_PLAN.md) lists what to try by hand.

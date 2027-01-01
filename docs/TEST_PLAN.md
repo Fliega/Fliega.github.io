@@ -46,6 +46,10 @@ Then open <http://localhost:8000/>. Opening `index.html` as a file does not work
 - [ ] TP-07 "GitHub" on a card opens the repository of that plugin.
 - [ ] TP-08 The button for the dark theme changes the whole page, and the choice is kept after a reload.
 - [ ] TP-09 On a phone (390 pixels) nothing has to be scrolled sideways.
+- [ ] TP-37 Every card starts with the drawing of its plugin, the same one as in its panel, and no text in it is cut off.
+  The titles of a row stand at one height. After a change of the theme all drawings have the new colours, also those of
+  cards that a search had hidden. The colours are quieter than in the panel, and full while the mouse is on the card.
+- [ ] TP-38 Type a word letter by letter: the drawings of the cards that stay do not disappear and draw themselves again.
 
 ## Catalog
 

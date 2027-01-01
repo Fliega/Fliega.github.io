@@ -167,6 +167,34 @@ test('the theme changes and is remembered', async () => {
   assert.equal($('theme').getAttribute('aria-label'), 'Switch to dark theme');
 });
 
+test('each card shows the drawing of its plugin, in the colours of the theme', async () => {
+  await open();
+  const check = (theme) => {
+    for (const p of catalog.plugins) {
+      const img = $('grid').querySelector(`[data-slug="${p.slug}"]`).querySelector('.card-drawing');
+      if (p.drawing) assert.equal(img.getAttribute('src') ?? img.src, p.drawing[theme], p.slug);
+      else assert.equal(img, null, p.slug);
+    }
+  };
+  check('dark');
+  send($('theme'), 'click');
+  check('light');
+});
+
+test('a theme chosen during a search also reaches the cards that come back after it', async () => {
+  await open();
+  const slug = 'moodle-qtype_algebrapro';
+  const before = $('grid').querySelector(`[data-slug="${slug}"]`);
+  await search('atlas');
+  assert.ok(!cards().includes(slug));
+  send($('theme'), 'click');
+  await search('');
+  const after = $('grid').querySelector(`[data-slug="${slug}"]`);
+  assert.equal(after, before);
+  const img = after.querySelector('.card-drawing');
+  assert.equal(img.getAttribute('src') ?? img.src, `assets/drawings/${slug}-light.svg`);
+});
+
 test('a refused, a broken and a missing catalog give a message', async () => {
   const answers = [() => ({ ok: false, status: 503 }), () => ({ ok: true, json: async () => JSON.parse('<html>') }), () => { throw new TypeError('offline'); }];
   for (const answer of answers) {
