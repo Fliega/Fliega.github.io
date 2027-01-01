@@ -233,6 +233,18 @@ function featureItem(text) {
   return el('li', {}, m ? [el('strong', {}, m[1]), `. ${m[2]}`] : text);
 }
 
+// Counts an opened plugin as an event in GoatCounter. Its script loads on its own: a link with #plugin= can open the
+// panel first, and a blocker may keep the script away. Counting must never disturb the page.
+function countView(p) {
+  const send = () => {
+    try {
+      window.goatcounter.count({ path: `plugin/${p.component}`, title: p.title, event: true });
+    } catch { /* the script reads localStorage, which a browser can refuse */ }
+  };
+  if (window.goatcounter?.count) send();
+  else document.querySelector('script[data-goatcounter]')?.addEventListener('load', send, { once: true });
+}
+
 function openDrawer(slug, { push = true } = {}) {
   const p = plugins.find((x) => x.slug === slug);
   if (!p) return;
@@ -269,6 +281,7 @@ function openDrawer(slug, { push = true } = {}) {
   drawer.querySelector('.drawer-body').scrollTop = 0;
   drawer.focus();
   if (push) history.replaceState(null, '', `${location.pathname}${location.search}#plugin=${p.slug}`);
+  countView(p);
 }
 
 function closeDrawer() {
