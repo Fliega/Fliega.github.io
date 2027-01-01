@@ -581,6 +581,20 @@
         "Bottleneck profiler: slowest page types and components from a sample of page views, by 95th percentile, database time and memory",
         "Server blueprint: recommended php.ini, redis.conf and database settings, sized from the measured memory"
       ]
+    },
+    "moodle-local_docmender": {
+      "title": "Docmender",
+      "category": "Admin & Dev Utilities",
+      "summary": "Accessibility checker that mends documents: finds pictures without description, missing titles, wrong languages and tables without headers in the files of a course, asks the teacher and repairs the file.",
+      "features": [
+        "List of all files of a course, those that matter to most learners on top",
+        "Repairs in Word, PowerPoint, Excel, OpenDocument, EPUB and web pages, title and language in PDF",
+        "A diagram in twelve files is described once",
+        "Listen like a screen reader, before and after mending",
+        "Replacing with a list of all changes, and the original back with one click",
+        "Many files at once, with a trial of three",
+        "Learners can ask for a better version, with or without their name"
+      ]
     }
   }
 }
