@@ -1,6 +1,6 @@
 {
   "owner": "Fliega",
-  "generated": "2026-12-31T18:55:54Z",
+  "generated": "2027-01-01T05:05:44Z",
   "categories": [
     "Assessment & Question Types",
     "Exam Security & Proctoring",
@@ -100,7 +100,7 @@
         "Visual editor with a live student view",
         "Works with the keyboard and makes no calls to other sites"
       ],
-      "release": "v1.0.3",
+      "release": "v1.0.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_unibio",
@@ -116,7 +116,7 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_unibio.svg",
       "icon_tile": false,
       "drawing": {
@@ -138,7 +138,7 @@
         "Evidence in the review: the passage that proves the answer",
         "Reading report with times and marked passages, and import of QTI packages"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-quizaccess_case",
@@ -154,7 +154,7 @@
         "quiz",
         "split-screen"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-quizaccess_case.svg",
       "icon_tile": true,
       "drawing": {
@@ -177,7 +177,7 @@
         "Random variants with calculated values",
         "Review that marks what differs from the right answer"
       ],
-      "release": "v1.0.4",
+      "release": "v1.0.5",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_unichem",
@@ -194,7 +194,7 @@
         "spectroscopy",
         "stoichiometry"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_unichem.svg",
       "icon_tile": false,
       "drawing": {
@@ -217,7 +217,7 @@
         "Optional coaching tip in the feedback",
         "Payoff preview in the editing form, with the marks for right and wrong answers at every confidence level"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_confidence",
@@ -233,7 +233,7 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_confidence.svg",
       "icon_tile": false,
       "drawing": {
@@ -256,7 +256,7 @@
         "20 templates from medicine to engineering, ready to use",
         "Review with the real effect and the study repeated many times"
       ],
-      "release": "v1.0.3",
+      "release": "v1.0.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_studylab",
@@ -272,7 +272,7 @@
         "statistics",
         "study-design"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_studylab.svg",
       "icon_tile": false,
       "drawing": {
@@ -294,7 +294,7 @@
         "Tabs that open after a time or an answer, kept on the server until then",
         "Watermark that can be switched off for the site, a quiz or one exhibit"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_exhibit",
@@ -333,7 +333,7 @@
         "Calibration report that compares the graders per rubric criterion",
         "Support for blind marking; AI drafts of feedback are optional"
       ],
-      "release": "v1.1.0",
+      "release": "v1.2.0",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
@@ -349,7 +349,7 @@
         "moodle-plugin",
         "rubrics"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "path": "gradeflow",
       "source_url": "https://github.com/Fliega/MMSS/tree/main/gradeflow",
       "icon": "assets/icons/moodle-local_gradeflow.svg",
@@ -374,7 +374,7 @@
         "Bar charts, box plots and pie charts",
         "Region and inequality shading with solid or dashed boundaries"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_graphplot",
@@ -390,7 +390,7 @@
         "moodle-qtype",
         "quiz"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_graphplot.svg",
       "icon_tile": false,
       "drawing": {
@@ -414,7 +414,7 @@
         "Heatmap of videos and replay of attempts",
         "Question bank to H5P and back, and test sheets as PDF"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_icpro",
@@ -433,7 +433,7 @@
         "quiz",
         "rubric"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_icpro.svg",
       "icon_tile": false,
       "drawing": {
@@ -456,7 +456,7 @@
         "Penalty for stray markers, and distractor events with their own feedback",
         "Timeline with waveform and draggable markers, and a table for typing exact times"
       ],
-      "release": "v1.0.3",
+      "release": "v1.0.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_mediatag",
@@ -472,7 +472,7 @@
         "video-annotation",
         "webvtt"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_mediatag.svg",
       "icon_tile": false,
       "drawing": {
@@ -534,7 +534,7 @@
         "Study pack with the strongest responses as a page or PDF",
         "Report with the reliability of the ranking, separate groups, grades and completion"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_peercheck",
@@ -549,7 +549,7 @@
         "peer-feedback",
         "peer-review"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_peercheck.svg",
       "icon_tile": false,
       "drawing": {
@@ -573,7 +573,7 @@
         "Export under codes with a ready R script, SPSS syntax, a Winsteps file and a PDF report",
         "Optional worker for response models and curves, tried with 10,000 students"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-quiz_psychometrics",
@@ -587,7 +587,7 @@
         "psychometrics",
         "quiz-report"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-quiz_psychometrics.svg",
       "icon_tile": false,
       "drawing": {
@@ -610,7 +610,7 @@
         "Case profiles that give each attempt its own values, such as symptoms or error codes",
         "The browser receives only the states a student has reached. Media files of other states stay locked"
       ],
-      "release": "v1.0.3",
+      "release": "v1.0.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_scenario",
@@ -626,7 +626,7 @@
         "quiz",
         "simulation"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_scenario.svg",
       "icon_tile": false,
       "drawing": {
@@ -649,7 +649,7 @@
         "Blank, grid, dotted or lined paper, optionally with a background image provided by the teacher",
         "Drawing areas from 200 to 4000 px in width and height, with zoom from 25% to 300%, a navigator and full screen"
       ],
-      "release": "v1.0.6",
+      "release": "v1.0.7",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_sketch",
@@ -665,7 +665,7 @@
         "question-type",
         "quiz"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_sketch.svg",
       "icon_tile": false,
       "drawing": {
@@ -688,7 +688,7 @@
         "SQL editor with name completion, line numbers, sortable results and query plans",
         "Structural rules, random variables and three grading strategies"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_sandbox",
@@ -705,7 +705,7 @@
         "sqlite",
         "webassembly"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_sandbox.svg",
       "icon_tile": false,
       "drawing": {
@@ -728,7 +728,7 @@
         "Images, audio and formulas on cards",
         "Full credit within the tolerance and decreasing credit outside it, with optional credit for the right order and reduced credit for the wrong lane"
       ],
-      "release": "v2.0.2",
+      "release": "v2.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qtype_timeline",
@@ -744,7 +744,7 @@
         "quiz",
         "timeline"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qtype_timeline.svg",
       "icon_tile": false,
       "drawing": {
@@ -767,7 +767,7 @@
         "Works for all quizzes of the site, without settings in the individual quiz",
         "Site settings to switch the synchronisation off and to change the polling interval"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_quiztimersync",
@@ -782,7 +782,7 @@
         "quiz-overrides",
         "timer"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_quiztimersync.svg",
       "icon_tile": true,
       "drawing": {
@@ -805,7 +805,7 @@
         "Extension and automation signals: interface elements added to the page, known solver extensions from a registry that the institution maintains, browsers controlled by automation software, and answers selected by script",
         "Behaviour: copy, leave and paste sequences, large pastes into empty answers, typing that resembles transcription, answers faster than reading, unusual pointer paths"
       ],
-      "release": "v3.1.1",
+      "release": "v3.1.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-quizaccess_shield",
@@ -821,7 +821,7 @@
         "quiz",
         "watermarking"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-quizaccess_shield.svg",
       "icon_tile": true,
       "drawing": {
@@ -844,7 +844,7 @@
         "Templates for many courses, with results compared across them",
         "Export as an Excel workbook, CSV or PDF summary"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_academicsurvey",
@@ -860,7 +860,7 @@
         "research",
         "survey"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_academicsurvey.svg",
       "icon_tile": false,
       "drawing": {
@@ -883,7 +883,7 @@
         "Request routing: rate limit, replacement of personal data, cache, a fast and a large model, and a fallback backend",
         "Cache: identical prompts, and tutor questions with the same meaning about the same page, are answered without another model call. Personal drafts are not cached"
       ],
-      "release": "v1.0.7",
+      "release": "v1.0.8",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_aibridge",
@@ -900,7 +900,7 @@
         "self-hosted",
         "xapi"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_aibridge.svg",
       "icon_tile": true,
       "drawing": {
@@ -923,7 +923,7 @@
         "Export as flashcards for Anki and Quizlet (CSV) and as Cornell notes (Markdown or PDF), created on the server",
         "Highlights that are found again after a text was edited; when a passage no longer exists, the note is kept and marked"
       ],
-      "release": "v1.0.9",
+      "release": "v1.0.10",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_annotator",
@@ -939,7 +939,7 @@
         "note-taking",
         "social-annotation"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_annotator.svg",
       "icon_tile": true,
       "drawing": {
@@ -962,7 +962,7 @@
         "Alignment, distribution, grouping, locking, ordering, and copy and paste between boards",
         "Several pages per board, a minimap, and zoom with trackpad, mouse wheel or touch"
       ],
-      "release": "v1.1.0",
+      "release": "v1.1.1",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_collabwhiteboard",
@@ -977,7 +977,7 @@
         "sticky-notes",
         "whiteboard"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_collabwhiteboard.svg",
       "icon_tile": false,
       "drawing": {
@@ -1001,7 +1001,7 @@
         "Rubric and feedback on a passage, one grade for the whole group, and hand-in with a receipt",
         "Work goes on without a connection and is saved later"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_collabspace",
@@ -1018,7 +1018,7 @@
         "whiteboard",
         "yjs"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_collabspace.svg",
       "icon_tile": false,
       "drawing": {
@@ -1078,7 +1078,7 @@
         "Redaction of personal data, and allowances for cost and items per role",
         "Audit ledger with verification and CSV export"
       ],
-      "release": "v1.1.1",
+      "release": "v1.1.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
@@ -1094,7 +1094,7 @@
         "moodle-plugin",
         "rubrics"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "path": "courseforge",
       "source_url": "https://github.com/Fliega/MMSS/tree/main/courseforge",
       "icon": "assets/icons/moodle-local_courseforge.svg",
@@ -1119,7 +1119,7 @@
         "Export to the question bank and import of H5P image hotspots",
         "Report on the file itself: opened, skipped, answered wrongly, not found"
       ],
-      "release": "v1.0.3",
+      "release": "v1.0.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_hotspot",
@@ -1134,7 +1134,7 @@
         "moodle-plugin",
         "pdf"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_hotspot.svg",
       "icon_tile": false,
       "drawing": {
@@ -1314,7 +1314,7 @@
         "Fuzzy search, filters, keyboard shortcuts, and ordering by drag and drop or keyboard",
         "Export and import of libraries as files, with a summary of the changes before anything is imported"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5+",
       "repo_url": "https://github.com/Fliega/moodle-assignfeedback_quickclip",
@@ -1329,7 +1329,7 @@
         "moodle-plugin",
         "screen-capture"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-assignfeedback_quickclip.svg",
       "icon_tile": true,
       "drawing": {
@@ -1352,7 +1352,7 @@
         "Reading player in the Moodle App",
         "Fonts for easier reading, wider text spacing, colour tints, bionic reading and a speed reader"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_readassist",
@@ -1369,7 +1369,7 @@
         "text-to-speech",
         "wcag"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_readassist.svg",
       "icon_tile": true,
       "drawing": {
@@ -1392,7 +1392,7 @@
         "A switcher for people with more than one view",
         "Students select Ask for more time at the deadline of an assignment in their timeline, choose a day and may add an explanation. The deadline then shows that the request is waiting, the new date, or that it was declined"
       ],
-      "release": "v1.1.1",
+      "release": "v1.1.3",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_studenthub",
@@ -1408,7 +1408,7 @@
         "student-engagement",
         "user-interface"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_studenthub.svg",
       "icon_tile": true,
       "drawing": {
@@ -1431,7 +1431,7 @@
         "Flashcards made from notes, repeated after 1, 3, 7, 16 and 35 days",
         "Study guide with all notes in the order of the course, as PDF, Markdown or plain text"
       ],
-      "release": "v1.0.1",
+      "release": "v1.1.0",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_studynote",
@@ -1444,7 +1444,7 @@
         "moodle-plugin",
         "note-taking"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_studynote.svg",
       "icon_tile": false,
       "drawing": {
@@ -1468,9 +1468,9 @@
         "Course setup from an outline, a Word file or a PDF, with a preview",
         "Master courses, sealed audit log and learner records with a check code"
       ],
-      "release": "v1.0.1",
+      "release": "v1.1.0",
       "maturity": "stable",
-      "moodle": "4.5–5.3",
+      "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-format_atlas",
       "releases_url": "https://github.com/Fliega/moodle-format_atlas/releases",
       "topics": [
@@ -1485,7 +1485,7 @@
         "progress-tracking",
         "spaced-repetition"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-format_atlas.svg",
       "icon_tile": false,
       "drawing": {
@@ -1543,7 +1543,7 @@
         "Study plan that spreads the remaining activities and reviews over the days up to a target date",
         "Eight achievements, which can be linked to Moodle course badges"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "5.0+",
       "repo_url": "https://github.com/Fliega/moodle-format_pathway",
@@ -1559,7 +1559,7 @@
         "progress-tracking",
         "spaced-repetition"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-format_pathway.svg",
       "icon_tile": false,
       "drawing": {
@@ -1582,7 +1582,7 @@
         "Tiers (foundation, core, elective, capstone) that are recorded as achievements when every visible skill is mastered",
         "Side-quests: optional skills with bonus XP that never block the main path"
       ],
-      "release": "v2.1.1",
+      "release": "v2.1.2",
       "maturity": "stable",
       "moodle": "4.5+",
       "repo_url": "https://github.com/Fliega/moodle-format_skilltree",
@@ -1598,7 +1598,7 @@
         "progress-tracking",
         "skill-tree"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-format_skilltree.svg",
       "icon_tile": false,
       "drawing": {
@@ -1621,7 +1621,7 @@
         "On the Dashboard, one list of due cards across all enrolled courses",
         "Card view in the Moodle App; swiping left rates a card Again, swiping right rates it Good"
       ],
-      "release": "v1.0.3",
+      "release": "v1.0.4",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-block_spacedeck",
@@ -1636,7 +1636,7 @@
         "retrieval-practice",
         "spaced-repetition"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-block_spacedeck.svg",
       "icon_tile": true,
       "drawing": {
@@ -1659,7 +1659,7 @@
         "Item statistics: facility and discrimination from the quiz statistics report, stored for each question bank entry so that they are kept across versions. Weak items are listed for triage and can be moved to a revision category in bulk",
         "Review workflow: drafts can be assigned to reviewers, approved, or returned with a comment. The keys J and K move through the queue"
       ],
-      "release": "v1.1.1",
+      "release": "v1.1.2",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-qbank_academictoolkit",
@@ -1675,7 +1675,7 @@
         "moodle-qbank",
         "question-bank"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-qbank_academictoolkit.svg",
       "icon_tile": true,
       "drawing": {
@@ -1698,7 +1698,7 @@
         "Expiry messages, grace period, renewal and revocation",
         "Alerts and a binder that auditors can check without the site"
       ],
-      "release": "v1.0.4",
+      "release": "v1.0.6",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_certledger",
@@ -1715,7 +1715,7 @@
         "sd-jwt",
         "verifiable-credentials"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-tool_certledger.svg",
       "icon_tile": false,
       "drawing": {
@@ -1739,7 +1739,7 @@
         "Signed JSON webhooks, only to hosts that an administrator allows",
         "Assigned cohorts, so that a department or client manager reports on their own people only"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-report_complianceplus",
@@ -1754,7 +1754,7 @@
         "recertification",
         "reporting"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-report_complianceplus.svg",
       "icon_tile": false,
       "drawing": {
@@ -1777,7 +1777,7 @@
         "Export and import as a JSON file; secrets are included only when a passphrase is given",
         "Optional nightly snapshot, off by default"
       ],
-      "release": "v1.0.1",
+      "release": "v1.0.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_configkeeper",
@@ -1793,7 +1793,7 @@
         "staging",
         "sysadmin"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-tool_configkeeper.svg",
       "icon_tile": false,
       "drawing": {
@@ -1816,7 +1816,7 @@
         "Dry run mode that reads from Confluence but writes nothing",
         "Activity log with the result of every sync and the reason for warnings and errors"
       ],
-      "release": "v0.2.1",
+      "release": "v0.2.2",
       "maturity": "beta",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-local_confluencebridge",
@@ -1832,7 +1832,7 @@
         "oauth2",
         "permissions"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-local_confluencebridge.svg",
       "icon_tile": true,
       "drawing": {
@@ -1853,7 +1853,7 @@
         "List of learners with a valid credential for teachers",
         "Activity completion while the credential is valid"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-mod_certledger",
@@ -1867,7 +1867,7 @@
         "moodle-mod",
         "moodle-plugin"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-mod_certledger.svg",
       "icon_tile": true,
       "drawing": {
@@ -1890,7 +1890,7 @@
         "Dashboards for categories and the site, with PDF and CSV export",
         "No model is trained; the figures are calculated on the Moodle server"
       ],
-      "release": "v1.1.1",
+      "release": "v1.1.3",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/MMSS",
@@ -1906,7 +1906,7 @@
         "moodle-plugin",
         "rubrics"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "path": "pulseboard",
       "source_url": "https://github.com/Fliega/MMSS/tree/main/pulseboard",
       "icon": "assets/icons/moodle-local_pulseboard.svg",
@@ -1925,7 +1925,7 @@
       "category": "Admin & Dev Utilities",
       "summary": "Open the next activity after a result in an H5P, one right answer or a watched part of a video. Add-on for Interactive Content Pro.",
       "features": [],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-availability_icpro",
@@ -1940,7 +1940,7 @@
         "moodle-plugin",
         "restrict-access"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-availability_icpro.svg",
       "icon_tile": true,
       "drawing": {
@@ -1963,7 +1963,7 @@
         "Client portal with progress, codes, invitations and completion report",
         "Web services and events for a connection to a CRM or shop"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-enrol_seatvoucher",
@@ -1977,7 +1977,7 @@
         "moodle-plugin",
         "voucher"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-enrol_seatvoucher.svg",
       "icon_tile": false,
       "drawing": {
@@ -2000,7 +2000,7 @@
         "Undo for every change, without touching what somebody changed since then",
         "List of all courses of a category, and reminders to teachers before the start"
       ],
-      "release": "v1.0.0",
+      "release": "v1.0.1",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_semesterprep",
@@ -2013,7 +2013,7 @@
         "moodle-plugin",
         "moodle-tool"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-tool_semesterprep.svg",
       "icon_tile": false,
       "drawing": {
@@ -2037,7 +2037,7 @@
         "Learners in quizzes at the same time in the next 72 hours",
         "Metrics for Prometheus, messages to a chat, and results for build pipelines"
       ],
-      "release": "v1.1.1",
+      "release": "v1.1.2",
       "maturity": "stable",
       "moodle": "4.5–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_siteguardian",
@@ -2051,7 +2051,7 @@
         "moodle-tool",
         "storage-cleanup"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-tool_siteguardian.svg",
       "icon_tile": false,
       "drawing": {
@@ -2074,7 +2074,7 @@
         "Bottleneck profiler: slowest page types and components from a sample of page views, by 95th percentile, database time and memory",
         "Server blueprint: recommended php.ini, redis.conf and database settings, sized from the measured memory"
       ],
-      "release": "v1.0.7",
+      "release": "v1.0.8",
       "maturity": "stable",
       "moodle": "5.0–5.3",
       "repo_url": "https://github.com/Fliega/moodle-tool_turbo",
@@ -2090,7 +2090,7 @@
         "performance",
         "redis"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "icon": "assets/icons/moodle-tool_turbo.svg",
       "icon_tile": true,
       "drawing": {
